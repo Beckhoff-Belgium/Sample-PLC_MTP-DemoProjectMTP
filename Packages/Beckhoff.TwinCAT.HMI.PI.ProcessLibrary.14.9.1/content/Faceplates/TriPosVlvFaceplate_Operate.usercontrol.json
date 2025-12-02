@@ -1,0 +1,58 @@
+{
+  "parameters": [
+    {
+      "name": "data-tchmi-datasymbol",
+      "displayName": "DataSymbol",
+      "allowSymbolExpressionsInObject": true,
+      "visible": true,
+      "type": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.PI.ProcessLibrary.IMTPTriPosVlv",
+      "category": "",
+      "description": "",
+      "requiredOnCompile": false,
+      "readOnly": false,
+      "bindable": true,
+      "heritable": true,
+      "propertyName": "DataSymbol",
+      "propertySetterName": "setDataSymbol",
+      "propertyGetterName": "getDataSymbol",
+      "refTo": ""
+    },
+    {
+      "name": "data-tchmi-valveangle",
+      "displayName": "ValveAngle",
+      "allowSymbolExpressionsInObject": false,
+      "visible": true,
+      "type": "tchmi:framework#/definitions/MeasurementValue",
+      "category": "",
+      "description": "",
+      "requiredOnCompile": false,
+      "readOnly": false,
+      "bindable": true,
+      "heritable": true,
+      "propertyName": "ValveAngle",
+      "propertySetterName": "setValveAngle",
+      "propertyGetterName": "getValveAngle",
+      "refTo": ""
+    },
+    {
+      "name": "data-tchmi-valveangleunit",
+      "displayName": "ValveAngleUnit",
+      "allowSymbolExpressionsInObject": false,
+      "visible": true,
+      "type": "tchmi:general#/definitions/String",
+      "category": "",
+      "description": "\"deg\" | \"rad\" | \"turn\" | \"grad\"",
+      "requiredOnCompile": false,
+      "readOnly": false,
+      "bindable": true,
+      "heritable": true,
+      "propertyName": "ValveAngleUnit",
+      "propertySetterName": "setValveAngleUnit",
+      "propertyGetterName": "getValveAngleUnit",
+      "refTo": ""
+    }
+  ],
+  "virtualRights": [],
+  "$schema": "../Packages/Beckhoff.TwinCAT.HMI.Framework.12.742.0/runtimes/native1.12-tchmi/Schema/UserControlConfig.Schema.json",
+  "description": ""
+}

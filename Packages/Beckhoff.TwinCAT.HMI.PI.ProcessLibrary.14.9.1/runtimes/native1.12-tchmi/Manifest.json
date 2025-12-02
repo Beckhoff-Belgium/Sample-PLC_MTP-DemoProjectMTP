@@ -1,0 +1,650 @@
+{
+  "modules": [
+    {
+      "type": "Package",
+      "nugetId": "Beckhoff.TwinCAT.HMI.Framework"
+    },
+    {
+      "type": "Resource",
+      "path": "./Enums/MTP/MTPEnums.js"
+    },
+    {
+      "type": "Resource",
+      "path": "./Enums/LabelEnums.js"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/baseProcessObject",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/ProcessObject",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/Service",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/baseAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Blowers/baseBlower",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/baseTank",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Columns/baseColumn",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/baseCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Conveyors/baseConveyor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/baseDrive",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Filters/baseFilter",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/baseTermination",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/baseHeatExchanger",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/baseLiquidPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/baseValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/baseFourWayValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/baseThreeWayTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": ""
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/TankDishedEnds",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/GeneralValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/LiquidPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/PIDController",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:200"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/ValueView",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:200"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/GeneralHeatExchanger",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/GeneralTank",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/GeneralAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/PropellerAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/GeneralMotor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/ACMotor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/DirectedTermination",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:200"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/Termination",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:200"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/DCMotor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/GeneralGenerator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/ACGenerator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/DCGenerator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/GeneralTurbine",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Drives/Gear",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:210"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/AnchorAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/CrossBeamAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/DiskAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/FlateBladePaddleAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/GatPaddleAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/HelicalAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/ImpellerAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Agitators/TurbineAgitator",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:220"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/MShapeHeatExchanger",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/Container",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/SphericalVessel",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/VesselDishedEndsOnLegs",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/VesselDishedRoofConicalBottom",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Tanks/SphericalVesselOnLegs",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:260"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions",
+      "descriptionFile": "AnalogValueFormatter.function.json"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions",
+      "descriptionFile": "BinaryValueFormatter.function.json"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions",
+      "descriptionFile": "TernaryValueFormatter.function.json"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions/MTP",
+      "descriptionFile": "MTPUnitValueFormatter.function.json"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions/MTP",
+      "descriptionFile": "MTPStateValueFormatter.function.json"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions",
+      "descriptionFile": "AnalogCompressionValueFormatter.function.json"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/AngleBallTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/AngleGlobeTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/AngleTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/BallTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/ButterflyTypeForm1Valve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/ControlTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/GateTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/GlobeTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/NeedleTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/ThreeWayTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/ThreeWayBallTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/ThreeWayGlobeTypeValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/ElectricalHeaterForVessel",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/HeatingCoolingJacketForVessel",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/GeneralCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Blowers/GeneralBlower",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:280"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Columns/GeneralColumn",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:290"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Columns/GeneralTrayColumn",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:290"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/HeatingCoolingJacketForVesselDished",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions/MTP",
+      "descriptionFile": "MTPIsCommandEnabled.function.json"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/GlobeTypeSafetyValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/AngleGlobeTypeSafetyValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Control",
+      "basePath": "./General/LockView",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:200"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/CentrifugalPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/GearPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/ScrewPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/ProgressiveCavityPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/ReciprocatingPistonPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/DiaphragmPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./LiquidPumps/JetPump",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:250"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/CentrifugalCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/ReciprocatingPistonCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/DiaphragmCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/TurboCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/RollerVaneCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/RotaryCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/ScrewCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/LiquidRingCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Compressors/JetCompressor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:240"
+    },
+    {
+      "type": "Function",
+      "basePath": "./Functions",
+      "descriptionFile": "MapValueFormatter.function.json"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Filters/GeneralLiquidFilter",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:300"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Filters/BagLiquidFilter",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:300"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Conveyors/ScrewConveyor",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:310"
+    },
+    {
+      "type": "Control",
+      "basePath": "./HeatExchangers/StraightTubesHeatExchanger",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:270"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/FourWayValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    },
+    {
+      "type": "Language",
+      "locale": "en",
+      "files": "./Lang/en.json"
+    },
+    {
+      "type": "Language",
+      "locale": "de",
+      "files": "./Lang/de.json"
+    },
+    {
+      "type": "Control",
+      "basePath": "./Valves/DiaphragmValve",
+      "descriptionFile": "Description.json",
+      "toolboxCategory": "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary:230"
+    }
+  ],
+  "provideMetadata": {
+    "toolbox": {
+      "Beckhoff.TwinCAT.HMI.Controls.PI.ProcessLibrary": {
+        "200": "General",
+        "210": "Drives",
+        "220": "Agitators",
+        "230": "Valves",
+        "240": "Compressors, Vacuum Pumps",
+        "250": "Liquid Pumps",
+        "260": "Vessels and Tanks",
+        "270": "Heating and Cooling",
+        "280": "Blowers, Fans",
+        "290": "Columns",
+        "300": "Filters",
+        "310": "Conveyors"
+      }
+    }
+  },
+  "$schema": ".hmiframework/Schema/Manifest.Schema.json",
+  "apiVersion": 1
+}

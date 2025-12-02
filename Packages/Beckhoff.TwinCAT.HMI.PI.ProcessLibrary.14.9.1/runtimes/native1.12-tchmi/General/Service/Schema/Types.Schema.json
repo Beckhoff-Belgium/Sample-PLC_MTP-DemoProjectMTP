@@ -1,0 +1,164 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema",
+  "definitions": {
+    "TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service": {
+      "type": "object",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkControlType": "Service",
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff.PI.ProcessLibrary"
+    },
+    "TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service.Configuration.ProcedureMappingItem": {
+      "type": "object",
+      "required": [
+        "ProcedureID",
+        "ParametersIdx",
+        "ReportValuesIdx"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ProcedureID": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ParametersIdx": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 0
+        },
+        "ReportValuesIdx": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service.Configuration.InteractionItem": {
+      "type": "object",
+      "required": [
+        "question",
+        "answers"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "question": {
+          "type": "string"
+        },
+        "answers": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[0-9]+$": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service.Configuration": {
+      "type": "object",
+      "required": [
+        "Procedures",
+        "ConfigurationParameters",
+        "ProcedureParameters",
+        "ReportValues",
+        "ProcedureMapping",
+        "Positions",
+        "Interactions"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "Procedures": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "ConfigurationParameters": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "ProcedureParameters": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "ReportValues": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object"
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "ProcedureMapping": {
+          "type": "array",
+          "items": {
+            "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service.Configuration.ProcedureMappingItem"
+          },
+          "minItems": 0
+        },
+        "Positions": {
+          "type": "object",
+          "items": {},
+          "additionalProperties": false,
+          "minProperties": 0,
+          "patternProperties": {
+            "^[0-9]+$": {
+              "type": "string"
+            }
+          }
+        },
+        "Interactions": {
+          "type": "object",
+          "minProperties": 0,
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[0-9]+$": {
+              "$ref": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service.Configuration.InteractionItem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

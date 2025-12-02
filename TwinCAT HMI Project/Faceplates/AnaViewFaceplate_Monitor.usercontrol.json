@@ -1,0 +1,49 @@
+{
+  "parameters": [
+    {
+      "allowSymbolExpressionsInObject": true,
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setDataSymbol",
+      "propertyGetterName": "getDataSymbol",
+      "refTo": "",
+      "name": "data-tchmi-datasymbol",
+      "displayName": "DataSymbol",
+      "visible": true,
+      "type": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.PI.ProcessLibrary.IMTPAnaView",
+      "category": "",
+      "description": "",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "DataSymbol"
+    },
+    {
+      "allowSymbolExpressionsInObject": false,
+      "defaultValue": {
+        "1": "Custom unit 1",
+        "2": "Custom unit 2"
+      },
+      "defaultValueInternal": {
+        "1": "Custom unit 1",
+        "2": "Custom unit 2"
+      },
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setCustomUnits",
+      "propertyGetterName": "getCustomUnits",
+      "refTo": "",
+      "name": "data-tchmi-customunits",
+      "displayName": "CustomUnits",
+      "visible": true,
+      "type": "tchmi:general#/definitions/Object",
+      "category": "",
+      "description": "Adds customized units or overrides standard ones.",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "CustomUnits"
+    }
+  ],
+  "virtualRights": [],
+  "$schema": "../Packages/Beckhoff.TwinCAT.HMI.Framework.12.742.0/runtimes/native1.12-tchmi/Schema/UserControlConfig.Schema.json",
+  "description": ""
+}

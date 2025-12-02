@@ -1,0 +1,11 @@
+<div id="LockView4_Interlocks" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-width="390" data-tchmi-height="195" data-tchmi-width-unit="px" data-tchmi-height-unit="px" data-tchmi-creator-viewport-width="500" data-tchmi-creator-viewport-height="500">
+    <div id="TcHmi_PL_LockView4_LockView" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LockView" data-tchmi-left="50" data-tchmi-left-unit="px" data-tchmi-top="50" data-tchmi-top-unit="px" data-tchmi-bottom="50" data-tchmi-right="50" data-tchmi-logic="%pp%DataSymbol::Logic%/pp%" data-tchmi-out="%pp%DataSymbol::Out%/pp%" data-tchmi-showin2="true" data-tchmi-showin6="true" data-tchmi-showin10="true" data-tchmi-showin14="true" data-tchmi-in2en="%pp%DataSymbol::In1En%/pp%" data-tchmi-in2="%pp%DataSymbol::In1%/pp%" data-tchmi-in2inv="%pp%DataSymbol::In1Inv%/pp%" data-tchmi-in2txt="%pp%DataSymbol::In1Txt%/pp%" data-tchmi-in6en="%pp%DataSymbol::In2En%/pp%" data-tchmi-in6="%pp%DataSymbol::In2%/pp%" data-tchmi-in6inv="%pp%DataSymbol::In2Inv%/pp%" data-tchmi-in6txt="%pp%DataSymbol::In2Txt%/pp%" data-tchmi-in10en="%pp%DataSymbol::In3En%/pp%" data-tchmi-in10="%pp%DataSymbol::In3%/pp%" data-tchmi-in10inv="%pp%DataSymbol::In3Inv%/pp%" data-tchmi-in10txt="%pp%DataSymbol::In3Txt%/pp%" data-tchmi-in14en="%pp%DataSymbol::In4En%/pp%" data-tchmi-in14="%pp%DataSymbol::In4%/pp%" data-tchmi-in14inv="%pp%DataSymbol::In4Inv%/pp%" data-tchmi-in14txt="%pp%DataSymbol::In4Txt%/pp%">
+    </div>
+    <div id="TcHmiTextblock_PL_LockView4_TagName" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-height="25" data-tchmi-height-unit="px" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="25" data-tchmi-top-unit="px" data-tchmi-word-wrap="true" data-tchmi-right="0" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-text="%pp%DataSymbol::TagName%/pp%">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+    </div>
+</div>

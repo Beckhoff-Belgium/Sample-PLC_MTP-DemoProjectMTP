@@ -1,0 +1,33 @@
+<div class="TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template tchmi-box TcHmi_Controls_Beckhoff_PI_ProcessLibrary_AngleGlobeTypeValve-Template">
+    <svg class="SVG" width="100%" height="100%" viewBox="0 0 30 30">
+        <defs>
+            <linearGradient id="SVGBackground_{Id}" x1="0" y1="1" x2="0" y2="0" 
+                            class="tchmi-styleprovider-linear-gradient SVGGradient-Rotate" gradientTransform="rotate(135, 0.5, 0.5)">
+                <stop class="Color0" offset="0%" />
+                <stop class="Color100" offset="100%" />
+            </linearGradient>
+        </defs>
+        <defs>
+            <clipPath id="SVGBorderPath_{Id}">
+                <path d="M 0,0 30,0 30,30 10,30 10,20 0,20 Z" />
+            </clipPath>
+            <clipPath id="SVGBorderPathCircle_{Id}">
+                <circle cx="20" cy="10" r="5" />
+            </clipPath>
+        </defs>
+        <!--Shape without strokes-->
+        <path class="SVGElement-Rotate" d="M 0,0 20,10 30,30 10,30 20,10 0,20 Z"
+              fill="url(#SVGBackground_{Id})" transform-origin="center" />
+        <!--Strokes-->
+        <path class="SVGElement" d="M 0,0 20,10 0,20 M 10,30 20,10 30,30"
+              fill="none" transform-origin="center" clip-path="url(#SVGBorderPath_{Id})" />
+        <path class="SVGElement SVGElement-Border" d="M 0,0 0,20 M 10,30 30,30"
+              transform-origin="center" clip-path="url(#SVGBorderPath_{Id})" />
+
+        <circle class="SVGElement SVGElement-Border" cx="20" cy="10" r="5"
+                fill="var(--tchmi-process-library-stroke-color)" transform-origin="center" clip-path="url(#SVGBorderPathCircle_{Id})" />
+    </svg>
+    <div class="ContentContainer"
+         id="ContentContainer_{Id}"
+         data-tchmi-type="TcHmi.Controls.System.TcHmiContainer" />
+</div>

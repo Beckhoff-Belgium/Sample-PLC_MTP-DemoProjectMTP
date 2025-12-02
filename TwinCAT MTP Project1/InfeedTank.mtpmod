@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MTPData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" IsThirdPartyModule="false" ID="5c0d2208-371c-4cf5-b972-caccb9035e1c" ModuleName="InfeedTank" Version="1.0.0" OPCUANamespace="urn:BeckhoffAutomation:Ua:PLC1" OPCUAMaxSessions="10" Endpoint="opc.tcp://127.0.0.1:4840" PLCReference="TwinCAT Project.InfeedTank" HMIReference="TwinCAT HMI Project" UseProjectHMIReference="true" DefaultLanguage="en-US">
+  <PeaData ID="53705bb6-1a17-4103-955d-1b83890ae8a5" TagName="PeaInformationLabel" TagDescription="List of product- and instance-specific information for the PEA handling within a modular plant environment." AssetId="" ComponentName="" DeviceClass="" DeviceHealth="255" DeviceRevision="1.0.0" HardwareRevision="1.0.0" Manufacturer="" ManufacturerUri="" Model="" ProductCode="" ProductInstanceUri="" RevisionCounter="0" SerialNumber="" SoftwareRevision="1.0.0" />
+  <WebServerData ID="b367ffc9-96d4-4cff-93e7-00d92ae65b25" TagName="WebServerUrlInfo" TagDescription="Web Server Online Endpoint Information Access" Url="https://127.0.0.1:2020" />
+  <LastSavedBy>0.9.25.0</LastSavedBy>
+</MTPData>

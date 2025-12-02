@@ -1,0 +1,41 @@
+<div class="TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template tchmi-box TcHmi_Controls_Beckhoff_PI_ProcessLibrary_AngleGlobeTypeSafetyValve-Template">
+    <svg class="SVG" width="100%" height="100%" viewBox="0 0 30 70">
+        <defs>
+            <linearGradient id="SVGBackground_{Id}" x1="0" y1="1" x2="0" y2="0"
+                            class="tchmi-styleprovider-linear-gradient SVGGradient-Rotate" gradientTransform="rotate(135, 0.5, 0.5)">
+                <stop class="Color0" offset="0%" />
+                <stop class="Color100" offset="100%" />
+            </linearGradient>
+        </defs>
+        <defs>
+            <clipPath id="SVGBorderPath_{Id}">
+                <path d="M 30,40 0,40 0,70 20,70 20,60 30,60 Z" />
+            </clipPath>
+            <clipPath id="SVGBorderPathCircle_{Id}">
+                <circle cx="10" cy="50" r="5" />
+            </clipPath>
+            <clipPath id="SVGBorderPathLine_{Id}">
+                <path d="M 23,40 25,40 25,60 23,60 Z" />
+            </clipPath>
+        </defs>
+        <!--Shape without strokes-->
+        <path class="SVGElement-Rotate" d="M 30,40 10,50 0,70 20,70 10,50 30,60 Z"
+              fill="url(#SVGBackground_{Id})" transform-origin="center" />
+        <!--Strokes-->
+        <path class="SVGElement" d="M 30,40 10,50 30,60 M 20,70 10,50 0,70"
+              fill="none" transform-origin="center" clip-path="url(#SVGBorderPath_{Id})" />
+        <path class="SVGElement SVGElement-Border" d="M 30,40 30,60 M 20,70 0,70"
+              transform-origin="center" clip-path="url(#SVGBorderPath_{Id})" />
+
+        <circle class="SVGElement SVGElement-Border" cx="10" cy="50" r="5"
+                fill="var(--tchmi-process-library-stroke-color)" transform-origin="center" clip-path="url(#SVGBorderPathCircle_{Id})" />
+        <!--Spring-->
+        <path class="SVGElement" d="M 10,0 10,5 20,10 0,19 20,28 0,37 10,40 10,50" fill="none" transform-origin="center" />
+        <!--Line-->
+        <path class="SVGElement" d="M 23,40 25,40 25,60 23,60 Z" transform-origin="center" fill="var(--tchmi-process-library-stroke-color)" />
+
+    </svg>
+    <div class="ContentContainer"
+         id="ContentContainer_{Id}"
+         data-tchmi-type="TcHmi.Controls.System.TcHmiContainer" />
+</div>

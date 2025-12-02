@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ValveIO" Id="{b3e7d6b8-bcf7-4903-b380-dcdacb3b32a1}">
+    <Declaration><![CDATA[TYPE ValveIO :
+STRUCT
+		
+	OpenFbk 			AT%I* : BOOL;
+	CloseFbk			AT%I*: BOOL;
+	Ctrl	   			AT%Q*: BOOL;
+			
+
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

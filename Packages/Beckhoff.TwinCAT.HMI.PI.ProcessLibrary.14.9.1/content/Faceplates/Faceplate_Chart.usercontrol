@@ -1,0 +1,298 @@
+<div id="Faceplate_Chart" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-creator-viewport-width="500" data-tchmi-creator-viewport-height="500" data-tchmi-left-unit="px" data-tchmi-top-unit="px" data-tchmi-right-unit="px" data-tchmi-bottom-unit="px" data-tchmi-opacity="1" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-min-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-zindex="1" data-tchmi-creator-locked="False" data-tchmi-background-image-width="100" data-tchmi-background-image-width-unit="%" data-tchmi-background-image-height="100" data-tchmi-background-image-height-unit="%" data-tchmi-min-width="250" data-tchmi-min-height="150" data-tchmi-width="100" data-tchmi-width-unit="%" data-tchmi-height="100" data-tchmi-height-unit="%">
+
+
+    <script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+        {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "leftUnit": "px",
+          "rightUnit": "px",
+          "topUnit": "px",
+          "bottomUnit": "px"
+        }
+    </script>>PosIntPosInt
+
+
+
+
+
+
+    <script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+        {
+          "topLeft": 0.0,
+          "topRight": 0.0,
+          "bottomLeft": 0.0,
+          "bottomRight": 0.0,
+          "topLeftUnit": "px",
+          "topRightUnit": "px",
+          "bottomLeftUnit": "px",
+          "bottomRightUnit": "px"
+        }
+    </script>
+    <div id="TcHmiTrendLineChart_PL_Common_Chart" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTrendLineChart" data-tchmi-end="Latest" data-tchmi-height="100" data-tchmi-height-unit="%" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-width="100" data-tchmi-width-unit="%" data-tchmi-x-axis-name="x-axis 1" data-tchmi-y-sub-tick-steps="4" data-tchmi-show-legend="true" data-tchmi-show-menu-bar="false" data-tchmi-x-show-labels="false" data-tchmi-interval="100" data-tchmi-x-sub-tick-steps="4" data-tchmi-show-x-axis="false" data-tchmi-y-main-tick-steps="5" data-tchmi-start="First" data-tchmi-reference-lines-position="Background">
+
+
+
+
+
+
+
+        <script data-tchmi-target-attribute="data-tchmi-y-axis" type="application/json">
+[
+  {
+    "id": 1,
+    "showAxis": true,
+    "position": "Left",
+    "logarithmicScale": false,
+    "axisLabeling": "Number",
+    "labelFontColor": {
+      "color": "rgba(71, 148, 218, 1)"
+    },
+    "showLabels": true,
+    "axisColor": {
+      "color": "rgba(71, 148, 218, 1)"
+    },
+    "showAxisName": false,
+    "axisName": "y-axis",
+    "axisNameFontSize": 15,
+    "axisNameFontSizeUnit": "px",
+    "axisNameFontWeight": "Bold",
+    "axisNameFontColor": {
+      "color": "rgba(71, 148, 218, 1)"
+    },
+    "decimalPlaces": 2,
+    "autoScaling": false,
+    "unit": "%f%(%pp%Unit%/pp%!=0)?TcHmi.Functions.Beckhoff.PI.ProcessLibrary.MTPUnitValueFormatter(%pp%Unit%/pp% , %pp%CustomUnits%/pp%):\"\"%/f%",
+    "mainTickMinValue": "%pp%SclMin%/pp%",
+    "mainTickMaxValue": "%pp%SclMax%/pp%"
+  }
+]
+</script>
+
+        <script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+            [
+              {
+                "event": "TcHmiTrendLineChart_PL_Common_Chart.onAttached",
+                "actions": [
+                  {
+                    "objectType": "WriteToSymbol",
+                    "active": true,
+                    "symbolExpression": "%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%",
+                    "value": {
+                      "objectType": "StaticValue",
+                      "valueType": "tchmi:framework#/definitions/TcHmi.Controls.Beckhoff.TcHmiTrendLineChart.ChartLineGraphDescriptionDefinitionList",
+                      "value": [
+                        {
+                          "yAxisId": 1,
+                          "symbol": "%f%%pp%DataSymbolPath1%/pp%%/f%",
+                          "lineWidth": 1,
+                          "scaleFactor": 1.0,
+                          "legendName": "%f%%pp%DataSymbolPath1%/pp%.split('.').reverse()[0]%/f%",
+                          "pointDot": false,
+                          "pointDotRadius": 3,
+                          "pointDotStrokeWidth": 1,
+                          "pointDotInStopMode": true,
+                          "fillMode": "None",
+                          "fillTransparency": 50.0,
+                          "lineColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionLineColor%/tr%",
+                          "pointDotFillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotFillColor%/tr%",
+                          "pointDotStrokeColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotStrokeColor%/tr%",
+                          "fillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionFillColor%/tr%"
+                        },
+                        {
+                          "yAxisId": 1,
+                          "symbol": "%f%%pp%DataSymbolPath2%/pp%%/f%",
+                          "lineWidth": 1,
+                          "scaleFactor": 1.0,
+                          "legendName": "%f%%pp%DataSymbolPath2%/pp%.split('.').reverse()[0]%/f%",
+                          "pointDot": false,
+                          "pointDotRadius": 3,
+                          "pointDotStrokeWidth": 1,
+                          "lineColor": {
+                            "color": "rgba(155, 167, 176, 1)"
+                          },
+                          "pointDotInStopMode": true,
+                          "fillMode": "None",
+                          "fillTransparency": 50.0,
+                          "pointDotFillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotFillColor%/tr%",
+                          "pointDotStrokeColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotStrokeColor%/tr%",
+                          "fillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionFillColor%/tr%"
+                        },
+                        {
+                          "yAxisId": 1,
+                          "symbol": "%f%%pp%DataSymbolPath3%/pp%%/f%",
+                          "lineWidth": 1,
+                          "scaleFactor": 1.0,
+                          "legendName": "%f%%pp%DataSymbolPath3%/pp%.split('.').reverse()[0]%/f%",
+                          "pointDot": false,
+                          "pointDotRadius": 3,
+                          "pointDotStrokeWidth": 1,
+                          "lineColor": {
+                            "color": "rgba(102, 141, 111, 1)"
+                          },
+                          "pointDotInStopMode": true,
+                          "fillMode": "None",
+                          "fillTransparency": 50.0,
+                          "pointDotFillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotFillColor%/tr%",
+                          "pointDotStrokeColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionPointDotStrokeColor%/tr%",
+                          "fillColor": "%tr%Control::TcHmi.Controls.Beckhoff.TcHmiLineChart::LineGraphDescriptionFillColor%/tr%"
+                        }
+                      ]
+                    },
+                    "asyncWait": true
+                  },
+                  {
+                    "objectType": "WriteToSymbol",
+                    "active": true,
+                    "symbolExpression": "%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%",
+                    "value": {
+                      "objectType": "Symbol",
+                      "valueType": "tchmi:general#/definitions/String",
+                      "symbolExpression": "%f%[...(%pp%DataSymbolPath1%/pp%== \"\" || %pp%DataSymbolPath1%/pp%== null) ?[]:%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%.slice(0,1), ...(%pp%DataSymbolPath2%/pp%== \"\" || %pp%DataSymbolPath2%/pp%== null) ?[]:%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%.slice(1,2) , ...(%pp%DataSymbolPath3%/pp%== \"\" || %pp%DataSymbolPath3%/pp%== null) ?[]:%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%.slice(2,3)]%/f%"
+                    },
+                    "asyncWait": true
+                  },
+                  {
+                    "objectType": "Function",
+                    "active": false,
+                    "fn": "TcHmi.Functions.Beckhoff.Log",
+                    "fnParams": [
+                      {
+                        "objectType": "StaticValue",
+                        "valueType": "tchmi:framework#/definitions/TcHmi.Functions.Beckhoff.Log.Level",
+                        "value": "Warning"
+                      },
+                      {
+                        "objectType": "StaticValue",
+                        "valueType": "tchmi:general#/definitions/String",
+                        "value": ""
+                      },
+                      {
+                        "objectType": "Symbol",
+                        "valueType": "tchmi:general#/definitions/String",
+                        "symbolExpression": "%ctrl%TcHmiTrendLineChart_PL_Common_Chart::LineGraphDescription%/ctrl%"
+                      }
+                    ],
+                    "asyncWait": true
+                  }
+                ]
+              }
+            ]
+        </script>
+
+        <script data-tchmi-target-attribute="data-tchmi-reference-lines" type="application/json">
+            [
+              {
+                "yAxisId": 1,
+                "show": "%pp%HHHEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%HHH%/pp%",
+                "color": {
+                  "color": "rgba(235, 0, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              },
+              {
+                "yAxisId": 1,
+                "show": "%pp%HHEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%HH%/pp%",
+                "color": {
+                  "color": "rgba(239, 100, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              },
+              {
+                "yAxisId": 1,
+                "show": "%pp%HEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%H%/pp%",
+                "color": {
+                  "color": "rgba(239, 200, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              },
+              {
+                "yAxisId": 1,
+                "show": "%pp%LEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%L%/pp%",
+                "color": {
+                  "color": "rgba(239, 200, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              },
+              {
+                "yAxisId": 1,
+                "show": "%pp%LLEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%LL%/pp%",
+                "color": {
+                  "color": "rgba(239, 100, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              },
+              {
+                "yAxisId": 1,
+                "show": "%pp%LLLEn%/pp%",
+                "name": "",
+                "orientation": "Horizontal",
+                "value": "%pp%LLL%/pp%",
+                "color": {
+                  "color": "rgba(239, 0, 0, 1)"
+                },
+                "lineWidth": 1,
+                "showLabel": false,
+                "labelHorizontalAlignment": "Right",
+                "labelVerticalAlignment": "Top",
+                "labelFontFamily": "",
+                "labelFontSize": 12,
+                "labelFontSizeUnit": "px",
+                "labelFontWeight": "Normal"
+              }
+            ]
+        </script>
+    </div>
+</div>

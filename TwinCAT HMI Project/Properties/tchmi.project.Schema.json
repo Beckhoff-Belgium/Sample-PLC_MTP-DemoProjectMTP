@@ -1,0 +1,261 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "definitions": {
+    "TriPosVlvFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\TriPosVlvFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/TriPosVlvFaceplate_Operate"
+    },
+    "StringView_Chart": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\StringView_Chart.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/StringView_Chart"
+    },
+    "ServiceFaceplate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\ServiceFaceplate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/ServiceFaceplate"
+    },
+    "PIDCtrlFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\PIDCtrlFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/PIDCtrlFaceplate_Operate"
+    },
+    "MonTriPosVlvFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\MonTriPosVlvFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MonTriPosVlvFaceplate_Monitor"
+    },
+    "MonBinVlvFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\MonBinVlvFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MonBinVlvFaceplate_Monitor"
+    },
+    "MonBinDrvFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\MonBinDrvFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MonBinDrvFaceplate_Monitor"
+    },
+    "MonAnaVlvFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\MonAnaVlvFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MonAnaVlvFaceplate_Monitor"
+    },
+    "MonAnaDrvFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\MonAnaDrvFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MonAnaDrvFaceplate_Monitor"
+    },
+    "LockView16_Interlocks": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\LockView16_Interlocks.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/LockView16_Interlocks"
+    },
+    "LockView8_Interlocks": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\LockView8_Interlocks.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/LockView8_Interlocks"
+    },
+    "LockView4_Interlocks": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\LockView4_Interlocks.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/LockView4_Interlocks"
+    },
+    "Faceplate_Events": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\Faceplate_Events.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Faceplate_Events"
+    },
+    "Faceplate_Chart": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\Faceplate_Chart.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Faceplate_Chart"
+    },
+    "DIntViewFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\DIntViewFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/DIntViewFaceplate_Monitor"
+    },
+    "DIntProcessValueInFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\DIntProcessValueInFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/DIntProcessValueInFaceplate_Monitor"
+    },
+    "DIntMonFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\DIntMonFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/DIntMonFaceplate_Monitor"
+    },
+    "DIntManIntFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\DIntManIntFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/DIntManIntFaceplate_Operate"
+    },
+    "DIntManFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\DIntManFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/DIntManFaceplate_Operate"
+    },
+    "BinVlvFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinVlvFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinVlvFaceplate_Operate"
+    },
+    "BinViewFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinViewFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinViewFaceplate_Monitor"
+    },
+    "BinMonFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinMonFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinMonFaceplate_Monitor"
+    },
+    "BinManIntFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinManIntFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinManIntFaceplate_Operate"
+    },
+    "BinManFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinManFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinManFaceplate_Operate"
+    },
+    "BinDrvFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\BinDrvFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/BinDrvFaceplate_Operate"
+    },
+    "AnaVlvFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaVlvFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaVlvFaceplate_Operate"
+    },
+    "AnaViewFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaViewFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaViewFaceplate_Monitor"
+    },
+    "AnaProcessValueInFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaProcessValueInFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaProcessValueInFaceplate_Monitor"
+    },
+    "AnaMonFaceplate_Monitor": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaMonFaceplate_Monitor.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaMonFaceplate_Monitor"
+    },
+    "AnaManIntFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaManIntFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaManIntFaceplate_Operate"
+    },
+    "AnaManFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaManFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaManFaceplate_Operate"
+    },
+    "AnaDrvFaceplate_Operate": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Faceplates\\AnaDrvFaceplate_Operate.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnaDrvFaceplate_Operate"
+    }
+  }
+}

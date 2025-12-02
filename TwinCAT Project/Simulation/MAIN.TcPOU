@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{cb60938e-929a-4f88-946e-98b0a67c2473}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	Infeedflow					: SimulateFlow;
+	InfeedValve					: SimulateValve;
+	InfeedConnectionValve		: SimulateValve;
+	OutfeedValve				: SimulateValve;
+	infeedpump					: SimulatePump;
+	Outfeedpump					: SimulatePump;
+	Tanklevel					: SimulateLevel;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[Infeedflow(enable:= InfeedValve.Open AND InfeedConnectionValve.Open AND infeedpump.Running);
+InfeedValve();				
+InfeedConnectionValve();	
+OutfeedValve();			
+infeedpump();				
+Outfeedpump();				
+Tanklevel(	FillingActive	:=InfeedValve.Open AND InfeedConnectionValve.Open AND infeedpump.Running,
+			EmptyingActive 	:= OutfeedValve.Open AND Outfeedpump.running);]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

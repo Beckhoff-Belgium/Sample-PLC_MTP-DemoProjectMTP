@@ -1,0 +1,960 @@
+<div data-tchmi-background-image-height="100" data-tchmi-background-image-height-unit="%" data-tchmi-background-image-width="100" data-tchmi-background-image-width-unit="%" data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-creator-viewport-height="500" data-tchmi-creator-viewport-width="500" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="220" data-tchmi-height-unit="px" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-width="390" data-tchmi-width-unit="px" data-tchmi-zindex="1" id="MonAnaVlvFaceplate_Monitor">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+        {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "leftUnit": "px",
+          "rightUnit": "px",
+          "topUnit": "px",
+          "bottomUnit": "px"
+        }
+    </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+        {
+          "topLeft": 0.0,
+          "topRight": 0.0,
+          "bottomLeft": 0.0,
+          "bottomRight": 0.0,
+          "topLeftUnit": "px",
+          "topRightUnit": "px",
+          "bottomLeftUnit": "px",
+          "bottomRightUnit": "px"
+        }
+    </script>
+<script data-tchmi-target-attribute="data-tchmi-access-config" type="application/json">[
+  {
+    "accessright": "operate",
+    "group": "Viewers",
+    "permission": "Deny"
+  }
+]</script>
+<div data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-state-symbol="%pp%DataSymbol::MonEn%/pp%" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::ToggleSwitch_Text_Monitor_enable%/l%" data-tchmi-top="10" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiToggleSwitch" data-tchmi-width="370" data-tchmi-width-unit="px" id="TcHmiToggleSwitch_PL_MonAnaVlv_FbkMon_Enable">
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Static_Error%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="40" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="78" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_StaticName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-creator-locked="False" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="88" data-tchmi-left-unit="px" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Normal" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="40" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="110" data-tchmi-width-unit="px" data-tchmi-word-wrap="true" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_StaticState">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            {
+              "color": "None"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 1,
+              "right": 1,
+              "top": 1,
+              "bottom": 1,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-style" type="application/json">
+            {
+              "left": "Solid",
+              "right": "Solid",
+              "top": "Solid",
+              "bottom": "Solid"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">            [
+              {
+      "event": "%pp%DataSymbol::MonStatErr%/pp%",
+      "actions": [
+        {
+          "objectType": "Condition",
+          "active": true,
+          "parts": [
+            {
+              "if": [
+                {
+                  "compare1": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "symbolExpression": "%pp%DataSymbol::MonStatErr%/pp%"
+                  },
+                  "compare2": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "value": false
+                  },
+                  "compareOperator": "==",
+                  "logic": null
+                }
+              ],
+              "then": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                     "valueType": "tchmi:general#/definitions/String",
+                     "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_INACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-default-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            },
+            {
+              "else": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_ACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-error-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            }
+          ],
+          "asyncWait": true
+        }
+      ]
+    }
+            ]</script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Dynamic_Error%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="70" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="78" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_DynamicName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-creator-locked="False" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="88" data-tchmi-left-unit="px" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Normal" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="70" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="110" data-tchmi-width-unit="px" data-tchmi-word-wrap="true" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_DynamicState">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            {
+              "color": "None"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 1,
+              "right": 1,
+              "top": 1,
+              "bottom": 1,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-style" type="application/json">
+            {
+              "left": "Solid",
+              "right": "Solid",
+              "top": "Solid",
+              "bottom": "Solid"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">            [
+              {
+      "event": "%pp%DataSymbol::MonDynErr%/pp%",
+      "actions": [
+        {
+          "objectType": "Condition",
+          "active": true,
+          "parts": [
+            {
+              "if": [
+                {
+                  "compare1": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "symbolExpression": "%pp%DataSymbol::MonDynErr%/pp%"
+                  },
+                  "compare2": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "value": false
+                  },
+                  "compareOperator": "==",
+                  "logic": null
+                }
+              ],
+              "then": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_INACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-default-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            },
+            {
+              "else": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_ACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-error-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            }
+          ],
+          "asyncWait": true
+        }
+      ]
+    }
+            ]</script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Position_Error%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="40" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="88" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_Position_ErrorName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-creator-locked="False" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="294" data-tchmi-left-unit="px" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Normal" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="40" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="88" data-tchmi-width-unit="px" data-tchmi-word-wrap="true" id="TcHmiTextblock_PL_MonAnaVlv_Position_ErrorState">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            {
+              "color": "None"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 1,
+              "right": 1,
+              "top": 1,
+              "bottom": 1,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-style" type="application/json">
+            {
+              "left": "Solid",
+              "right": "Solid",
+              "top": "Solid",
+              "bottom": "Solid"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">            [
+              {
+      "event": "%pp%DataSymbol::MonPosErr%/pp%",
+      "actions": [
+        {
+          "objectType": "Condition",
+          "active": true,
+          "parts": [
+            {
+              "if": [
+                {
+                  "compare1": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%pp%DataSymbol::MonPosErr%/pp%"
+                  },
+                  "compare2": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "value": "False"
+                  },
+                  "compareOperator": "==",
+                  "logic": null
+                }
+              ],
+              "then": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_INACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-default-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            },
+            {
+              "else": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_ACTIVE%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-error-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            }
+          ],
+          "asyncWait": true
+        }
+      ]
+    }
+            ]</script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Position_Reached%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="70" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="88" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_Position_ReachedName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-creator-locked="False" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="294" data-tchmi-left-unit="px" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Normal" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="70" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="88" data-tchmi-width-unit="px" data-tchmi-word-wrap="true" id="TcHmiTextblock_PL_MonAnaVlv_Position_ReachedState">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            {
+              "color": "None"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 1,
+              "right": 1,
+              "top": 1,
+              "bottom": 1,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-style" type="application/json">
+            {
+              "left": "Solid",
+              "right": "Solid",
+              "top": "Solid",
+              "bottom": "Solid"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">            [
+              {
+      "event": "%pp%DataSymbol::PosReachedFbk%/pp%",
+      "actions": [
+        {
+          "objectType": "Condition",
+          "active": true,
+          "parts": [
+            {
+              "if": [
+                {
+                  "compare1": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "symbolExpression": "%pp%DataSymbol::PosReachedFbk%/pp%"
+                  },
+                  "compare2": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "value": false
+                  },
+                  "compareOperator": "==",
+                  "logic": null
+                }
+              ],
+              "then": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_NO%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "var(--tchmi-process-library-textblock-default-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            },
+            {
+              "else": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_YES%/l%"
+                  },
+                  "asyncWait": true
+                },
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::BackgroundColor%/ctx%",
+                  "value": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:framework#/definitions/Color",
+                    "value": {
+                      "color": "(--tchmi-process-library-textblock-default-background-color)"
+                    }
+                  },
+                  "asyncWait": true
+                }
+              ]
+            }
+          ],
+          "asyncWait": true
+        }
+      ]
+    }
+            ]</script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Monitor_Static_Time%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="130" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="186" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_StaticTimeName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-text='%f%TcHmi.Functions.Beckhoff.PI.ProcessLibrary.AnalogCompressionValueFormatter(
+%pp%DataSymbol::MonStatTi%/pp%, 8, false)  +" s"%/f%' data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Auto" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="150" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="187" data-tchmi-width-unit="px" data-tchmi-word-wrap="false" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_StaticTimeValue">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Monitor_Dynamic_Time%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="170" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="186" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_DynamicTimeName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-text='%f%TcHmi.Functions.Beckhoff.PI.ProcessLibrary.AnalogCompressionValueFormatter(
+%pp%DataSymbol::MonDynTi%/pp%, 8, false)  +" s"%/f%' data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Auto" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="190" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="187" data-tchmi-width-unit="px" data-tchmi-word-wrap="false" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_DynamicTimeValue">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Position_Tolerance%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="130" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="129" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_Position_ToleranceName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-text="%f%TcHmi.Functions.Beckhoff.PI.ProcessLibrary.AnalogCompressionValueFormatter(
+%pp%DataSymbol::PosTolerance%/pp%, 4, false) + ' ' + TcHmi.Functions.Beckhoff.PI.ProcessLibrary.MTPUnitValueFormatter(%pp%DataSymbol::PosUnit%/pp%)%/f%" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Auto" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="150" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="176" data-tchmi-width-unit="px" data-tchmi-word-wrap="false" id="TcHmiTextblock_PL_MonAnaVlv_Position_ToleranceValue">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Time_to_wait_position_is_reached%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="170" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="179" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_Position_MonTimeName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="206" data-tchmi-left-unit="px" data-tchmi-text='%f%TcHmi.Functions.Beckhoff.PI.ProcessLibrary.AnalogCompressionValueFormatter(
+%pp%DataSymbol::MonPosTi%/pp%, 8, false)  +" s"%/f%' data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Auto" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="190" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="176" data-tchmi-width-unit="px" data-tchmi-word-wrap="false" id="TcHmiTextblock_PL_MonAnaVlv_Position_MonTimeValue">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+</div>
+<div data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-is-enabled="true" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-max-width-unit="px" data-tchmi-min-height-unit="px" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Textblock_Text_Error_Behavior%/l%" data-tchmi-text-font-size-unit="px" data-tchmi-text-vertical-alignment="Center" data-tchmi-tooltip="" data-tchmi-top="100" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="78" data-tchmi-width-unit="px" data-tchmi-word-wrap="True" data-tchmi-zindex="1" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_MonSafePosName">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "bottom": 0,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-faceplate-text-color)"
+            }
+        </script>
+</div>
+<div data-tchmi-creator-locked="False" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="88" data-tchmi-left-unit="px" data-tchmi-text-font-size="15" data-tchmi-text-font-weight="Normal" data-tchmi-text-horizontal-alignment="Center" data-tchmi-text-vertical-alignment="Center" data-tchmi-top="100" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock" data-tchmi-width="110" data-tchmi-width-unit="px" data-tchmi-word-wrap="true" id="TcHmiTextblock_PL_MonAnaVlv_FbkMon_MonSafePosState">
+<script data-tchmi-target-attribute="data-tchmi-background-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-background-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+            {
+              "topLeft": 3.0,
+              "topRight": 3.0,
+              "bottomLeft": 3.0,
+              "bottomRight": 3.0,
+              "topLeftUnit": "px",
+              "topRightUnit": "px",
+              "bottomLeftUnit": "px",
+              "bottomRightUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            {
+              "color": "None"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            {
+              "color": "var(--tchmi-process-library-textblock-default-value-color)"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+            {
+              "left": 1,
+              "right": 1,
+              "top": 1,
+              "bottom": 1,
+              "leftUnit": "px",
+              "rightUnit": "px",
+              "topUnit": "px",
+              "bottomUnit": "px"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-border-style" type="application/json">
+            {
+              "left": "Solid",
+              "right": "Solid",
+              "top": "Solid",
+              "bottom": "Solid"
+            }
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">            [
+              {
+      "event": "%pp%DataSymbol::MonSafePos%/pp%",
+      "actions": [
+        {
+          "objectType": "Condition",
+          "active": true,
+          "parts": [
+            {
+              "if": [
+                {
+                  "compare1": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "symbolExpression": "%pp%DataSymbol::MonSafePos%/pp%"
+                  },
+                  "compare2": {
+                    "objectType": "StaticValue",
+                    "valueType": "tchmi:general#/definitions/BOOL",
+                    "value": false
+                  },
+                  "compareOperator": "==",
+                  "logic": null
+                }
+              ],
+              "then": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_HOLD_STATE%/l%"
+                  },
+                  "asyncWait": true
+                }
+              ]
+            },
+            {
+              "else": [
+                {
+                  "objectType": "WriteToSymbol",
+                  "active": true,
+                  "symbolExpression": "%ctx%owner::Text%/ctx%",
+                  "value": {
+                    "objectType": "Symbol",
+                    "valueType": "tchmi:general#/definitions/String",
+                    "symbolExpression": "%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Value_Text_SAFE_POSITION%/l%"
+                  },
+                  "asyncWait": true
+                }
+              ]
+            }
+          ],
+          "asyncWait": true
+        }
+      ]
+    }
+            ]</script>
+</div>
+</div>

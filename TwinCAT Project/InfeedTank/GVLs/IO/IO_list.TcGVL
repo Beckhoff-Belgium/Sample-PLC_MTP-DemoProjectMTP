@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="IO_list" Id="{5f5e2419-6c1e-4419-9e06-f7ecca8c749d}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL	
+		Infeedpump						: pumpIO;
+		Outfeedpump						: pumpIO;
+		Tanklevel				AT%I*	: REAL;
+		InfeedFlow				AT%I* 	: REAL;
+		InfeedFlowSP				AT%Q* 	: REAL;
+		InfeedConnectionValve			: ValveIO;
+		InfeedValve						: ValveIO;
+		OutfeedValve					: ValveIO;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

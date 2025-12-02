@@ -1,0 +1,124 @@
+{
+    "commitInterval": "PT10S",
+    "enableBackup": false,
+    "historizedSymbolList": {
+        "ADS.InfeedTank.GVL_MTP.Heater.FwdCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.Heater.RevCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedConnectionValve.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedConnectionValve.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedFlowCTRL.PV": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedFlowCTRL.SP": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedPump.Rpm": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedPump.RpmFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedTank.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedValve.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfeedValve.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.InfieedFlow.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.Mixer.FwdCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.Mixer.RevCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.OutfeedPump.Rpm": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.OutfeedPump.RpmFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.OutfeedValve.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.OutfeedValve.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.InfeedTank.GVL_MTP.TankLevel.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        }
+    },
+    "inMemory": false,
+    "maxBackups": 1,
+    "mode": 3,
+    "vacuumOnStartup": false
+}

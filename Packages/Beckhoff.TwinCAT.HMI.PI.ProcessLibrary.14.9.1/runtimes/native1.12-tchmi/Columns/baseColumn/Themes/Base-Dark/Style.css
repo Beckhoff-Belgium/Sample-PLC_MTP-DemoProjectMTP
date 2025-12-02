@@ -1,0 +1,8 @@
+/** Styles for theme: Base-Dark */
+.TcHmi_Controls_Beckhoff_PI_ProcessLibrary_baseColumn {
+
+}
+
+.TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVGFillLevel-Foreground {
+    --tchmi-process-library-fill-level-color: rgba(0,50,150,0.4);
+}

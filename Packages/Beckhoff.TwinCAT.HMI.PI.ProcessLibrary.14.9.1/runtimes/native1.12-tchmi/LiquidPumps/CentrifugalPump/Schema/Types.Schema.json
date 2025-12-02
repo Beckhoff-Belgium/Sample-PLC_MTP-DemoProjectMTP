@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema",
+  "definitions": {
+    "TcHmi.Controls.Beckhoff.PI.ProcessLibrary.CentrifugalPump": {
+      "type": "object",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkControlType": "CentrifugalPump",
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff.PI.ProcessLibrary"
+    }
+  }
+}

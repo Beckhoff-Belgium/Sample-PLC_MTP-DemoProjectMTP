@@ -1,0 +1,151 @@
+/* General theme independed control css. */
+
+:root {
+    /*COLORS*/
+    --tchmi-process-library-white-color: rgba(255, 255, 255, 1);
+    --tchmi-process-library-grey-color: var(--tchmi-foreground-color-1);
+    --tchmi-process-library-black-color: rgba(0, 0, 0, 1);
+    --tchmi-process-library-blue-color: var(--tchmi-highlight-color-1);
+    --tchmi-process-library-tolerance0-color: rgba(255, 250, 50, 1);
+    --tchmi-process-library-tolerance50-color: rgba(247, 225, 25, 1);
+    --tchmi-process-library-tolerance100-color: rgba(239, 200, 0, 1);
+    --tchmi-process-library-warning0-color: rgba(255, 150, 50, 1);
+    --tchmi-process-library-warning50-color: rgba(247, 125, 25, 1);
+    --tchmi-process-library-warning100-color: rgba(239, 100, 0, 1);
+    --tchmi-process-library-error0-color: rgba(255, 50, 50, 1);
+    --tchmi-process-library-error50-color: rgba(247, 25, 25, 1);
+    --tchmi-process-library-error100-color: rgba(239, 0, 0, 1);
+    /*ELEMENTS*/
+    --tchmi-process-library-stroke-color: rgba(107,118,127,1);
+    --tchmi-process-library-faceplate-background-color: var(--tchmi-background-color-1);
+    --tchmi-process-library-faceplate-foreground-color: var(--tchmi-background-color-3);
+    --tchmi-process-library-faceplate-border-color: var(--tchmi-foreground-color-3);
+    --tchmi-process-library-faceplate-text-color: var(--tchmi-foreground-color-1);
+    --tchmi-process-library-faceplate-header-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-slider-active-background-color: rgba(71, 147, 218, 0.40);
+    --tchmi-process-library-slider-active-foreground-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-slider-active-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-default-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-active-background-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-textblock-active-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-tolerance-background-color: var(--tchmi-process-library-tolerance100-color);
+    --tchmi-process-library-textblock-tolerance-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-warning-background-color: var(--tchmi-process-library-warning100-color);
+    --tchmi-process-library-textblock-warning-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-error-background-color: var(--tchmi-process-library-error100-color);
+    --tchmi-process-library-textblock-error-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-textblock-name-color: var(--tchmi-process-library-black-color);
+    --tchmi-process-library-input-unsaved-background-color: rgba(254, 188, 187, 1);
+    /*SERVICE*/
+    --tchmi-process-library-service-control-stroke-color: rgba(0, 0, 0, 0.20);
+    --tchmi-process-library-service-control-header-color: var(--tchmi-process-library-faceplate-header-color);
+    --tchmi-process-library-service-textblock-border-color: rgba(109, 118, 127, 1);
+    --tchmi-process-library-service-textblock-default-background-color: rgba(168, 174, 179, 1);
+    --tchmi-process-library-service-textblock-default-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-service-textblock-active-value-color: var(--tchmi-process-library-white-color);
+    --tchmi-process-library-service-textblock-active-background-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-service-textblock-transient-default-background-color: rgba(242, 242, 242, 1);
+    --tchmi-process-library-service-textblock-transient-enabled-background-color: rgba(242, 242, 242, 1);
+    --tchmi-process-library-service-textblock-transient-active-background-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-service-textblock-transient-default-value-color: rgba(59, 68, 77, 1);
+    --tchmi-process-library-service-textblock-transient-enabled-value-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-service-textblock-transient-active-value-color: rgba(255, 255, 255, 1);
+    --tchmi-process-library-service-textblock-transient-default-border-color: rgba(109, 118, 127, 1);
+    --tchmi-process-library-service-textblock-transient-enabled-border-color: rgba(109, 118, 127, 1);
+    --tchmi-process-library-service-textblock-transient-active-border-color: rgba(109, 118, 127, 1);
+    --tchmi-process-library-service-textblock-source-value-color: var(--tchmi-process-library-grey-color);
+    --tchmi-process-library-service-textblock-source-default-background-color: var(--tchmi-background-color-4);
+    --tchmi-process-library-service-textblock-source-active-value-color: var(--tchmi-process-library-blue-color);
+    --tchmi-process-library-service-textblock-op-mode-default-background-color: var(--tchmi-background-color-3);
+    --tchmi-process-library-service-connection-color: rgba(59, 68, 77, 1);
+    --tchmi-process-library-service-procedure-textblock-active-value-color: rgba(85, 149, 220, 1);
+    --tchmi-process-library-service-level1-color: rgba(222, 224, 222, 1);
+    --tchmi-process-library-service-level2-color: rgba(191, 191, 191, 1);
+    --tchmi-process-library-service-level3-color: rgba(156, 160, 165, 1);
+    --tchmi-process-library-service-level4-color: rgba(117, 119, 123, 1);
+    --tchmi-process-library-service-level5-color: rgba(146, 152, 161, 1);
+    --tchmi-process-library-service-level-value-color: rgba(255, 255, 255, 1);
+    --tchmi-process-library-service-level1-value-color: rgba(59, 68, 77, 1);
+}
+
+.tchmi-event-faceplate-template-confirm-button {
+    margin-right: 2.5px;
+}
+
+.tchmi-event-faceplate-template-confirm-button .tchmi-button-template {
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.tchmi-event-faceplate-template-confirmall-button {
+    margin-left: 2.5px;
+}
+
+.tchmi-event-faceplate-template-confirmall-button .tchmi-button-template {
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject {
+    overflow: hidden;
+}
+
+.TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template {
+    width: 100%;
+    height: 100%;
+}
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .ContentContainer {
+        width: 100%;
+        height: 100%;
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVGElement {
+        stroke-width: 2;
+        stroke-linejoin: round;
+        stroke: var(--tchmi-process-library-stroke-color);
+        vector-effect: non-scaling-stroke;
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVGElement-Border {
+        stroke-width: 4;
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVGElement-Text {
+        font-size: 25px;
+        stroke-width: 0;
+        fill: var(--tchmi-process-library-stroke-color);
+        text-anchor: middle;
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVG .Color0 {
+        stop-color: var(--tchmi-process-library-default0-color);
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVG .Color50 {
+        stop-color: var(--tchmi-process-library-default50-color);
+    }
+
+    .TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject-Template .SVG .Color100 {
+        stop-color: var(--tchmi-process-library-default100-color);
+    }
+
+    /* If the main use for this control is interaction
+    uncomment the following lines to give user feedback:
+    This overlays the whole control with a white color
+    and changes the mouse cursor */
+    /*
+.TcHmi_Controls_Beckhoff_PI_ProcessLibrary_ProcessObject.TcHmi_Controls_System_TcHmiControl-operate-disallowed::after {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.5);
+    z-index: 100;
+    cursor: not-allowed;
+}
+*/

@@ -1,0 +1,154 @@
+<div data-tchmi-background-image-height="100" data-tchmi-background-image-height-unit="%" data-tchmi-background-image-width="100" data-tchmi-background-image-width-unit="%" data-tchmi-bottom-unit="px" data-tchmi-creator-locked="False" data-tchmi-creator-viewport-height="500" data-tchmi-creator-viewport-width="500" data-tchmi-grid-column-index="0" data-tchmi-grid-row-index="0" data-tchmi-height="100" data-tchmi-height-unit="%" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-max-height-unit="px" data-tchmi-min-height="150" data-tchmi-min-height-unit="px" data-tchmi-min-width="350" data-tchmi-min-width-unit="px" data-tchmi-opacity="1" data-tchmi-right-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-width="100" data-tchmi-width-unit="%" data-tchmi-zindex="1" id="Faceplate_Events">
+<script data-tchmi-target-attribute="data-tchmi-border-width" type="application/json">
+        {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "leftUnit": "px",
+          "rightUnit": "px",
+          "topUnit": "px",
+          "bottomUnit": "px"
+        }
+    </script>&gt;PosIntPosInt
+
+    <script data-tchmi-target-attribute="data-tchmi-border-radius" type="application/json">
+        {
+          "topLeft": 0.0,
+          "topRight": 0.0,
+          "bottomLeft": 0.0,
+          "bottomRight": 0.0,
+          "topLeftUnit": "px",
+          "topRightUnit": "px",
+          "bottomLeftUnit": "px",
+          "bottomRightUnit": "px"
+        }
+    </script>
+<div data-tchmi-bottom="30" data-tchmi-filter="%pp%Filter%/pp%" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-menu-bar-position="Bottom" data-tchmi-server-interval="1000" data-tchmi-show-menu-bar="False" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiEventGrid" data-tchmi-width="100" data-tchmi-width-unit="%" id="TcHmiEventGrid_PL_Common_Events">
+<script data-tchmi-target-attribute="data-tchmi-columns" type="application/json">
+[
+  {
+    "columnName": "alarmState"
+  },
+  {
+    "columnName": "severity"
+  },
+  {
+    "columnName": "timeAndDateRaised"
+  },
+  {
+    "columnName": "text",
+    "width": 1,
+    "widthUnit": "factor"
+  }
+]
+</script>
+<script data-tchmi-target-attribute="data-tchmi-sorting" type="application/json">
+            [
+              {
+                "name": "timeRaised",
+                "order": "Descending"
+              }
+            ]
+        </script>
+<script data-tchmi-target-attribute="data-tchmi-access-config" type="application/json">
+            [
+              {
+                "accessright": "configure",
+                "group": "Viewers",
+                "permission": "Deny"
+              }
+            ]
+        </script>
+</div>
+<div class="tchmi-event-faceplate-template-confirm-button" data-tchmi-bottom="5" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-right="50" data-tchmi-right-unit="%" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Button_Text_Confirm_selected%/l%" data-tchmi-text-horizontal-alignment="Center" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiButton" data-tchmi-width="110" data-tchmi-word-wrap="True" id="TcHmiButton_PL_Events_ConfirmSelected">
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+[
+  {
+    "event": "%ctx%owner::Id|EventRegistrationMode=Resolve%/ctx%.onPressed",
+    "actions": [
+      {
+        "objectType": "ControlApiFunction",
+        "active": true,
+        "control": "TcHmiEventGrid_PL_Common_Events",
+        "fn": "confirmSelectedAlarm",
+        "asyncWait": true
+      }
+    ]
+  },
+  {
+    "event": "%ctx%owner::Id|EventRegistrationMode=Resolve%/ctx%.onAttached",
+    "actions": [
+      {
+        "objectType": "JavaScript",
+        "active": true,
+        "sourceLines": [
+          "TcHmi.Binding.createEx2('%ctrl%' + ctx.owner.getParent().getElement().find(\".TcHmi_Controls_Beckhoff_TcHmiEventGrid-template-confirm-button\").get(0).id + '::IsEnabled%/ctrl%', 'IsEnabled', ctx.owner);"
+        ],
+        "asyncWait": true,
+        "waitMode": "Synchronous"
+      }
+    ]
+  }
+]
+</script>
+<script data-tchmi-target-attribute="data-tchmi-text-padding" type="application/json">
+{
+  "left": 15,
+  "right": 0,
+  "top": 0,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+</div>
+<div class="tchmi-event-faceplate-template-confirmall-button" data-tchmi-bottom="5" data-tchmi-height="20" data-tchmi-height-unit="px" data-tchmi-left="50" data-tchmi-left-unit="%" data-tchmi-text="%l%Package::Beckhoff.TwinCAT.HMI.PI.ProcessLibrary::Button_Text_Confirm_all%/l%" data-tchmi-text-horizontal-alignment="Center" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiButton" data-tchmi-width="110" data-tchmi-width-mode="Value" data-tchmi-word-wrap="True" id="TcHmiButton_PL_Events_ConfirmAll">
+<script data-tchmi-target-attribute="data-tchmi-text-padding" type="application/json">
+{
+  "left": 15,
+  "right": 0,
+  "top": 0,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+[
+  {
+    "event": "%ctx%owner::Id|EventRegistrationMode=Resolve%/ctx%.onPressed",
+    "actions": [
+      {
+        "objectType": "JavaScript",
+        "active": true,
+        "sourceLines": [
+          "TcHmi.EventProvider.raise(ctx.owner.getParent().getElement().find('.TcHmi_Controls_Beckhoff_TcHmiEventGrid-template-confirmall-button')[0].id + \".onPressed\");"
+        ],
+        "asyncWait": true,
+        "waitMode": "Synchronous"
+      }
+    ]
+  },
+  {
+    "event": "%ctx%owner::Id|EventRegistrationMode=Resolve%/ctx%.onAttached",
+    "actions": [
+      {
+        "objectType": "JavaScript",
+        "active": true,
+        "sourceLines": [
+          "TcHmi.Binding.createEx2('%ctrl%' + ctx.owner.getParent().getElement().find(\".TcHmi_Controls_Beckhoff_TcHmiEventGrid-template-confirmall-button\").get(0).id + '::IsEnabled%/ctrl%', 'IsEnabled', ctx.owner);"
+        ],
+        "asyncWait": true,
+        "waitMode": "Synchronous"
+      }
+    ]
+  }
+]
+</script>
+</div>
+</div>
