@@ -34,8 +34,10 @@ VAR_INPUT
 				RequiredEquipment := [
 					InfeedPump,
 					InfeedConnectionValve,
+					InfieedFlow,
 					InfeedFlowCTRL,
-					InfeedValve]);
+					InfeedValve,
+					TankLevel]);
 	{endregion}
 	{region 'ProcedureParameters'}
 		Fill_level_Filling : FB_MTP_AnaServParam := (
@@ -142,6 +144,26 @@ SUPER^();]]></ST>
         <ST><![CDATA[// Enable Apply-mechanism of all synced Configuration- and ProcedureParameters
 SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
 SetConfigParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="ParameterFeedbacks" Id="{b5467604-fb88-4a2a-b8bc-b4b57c5459b8}">
+      <Declaration><![CDATA[METHOD PROTECTED ParameterFeedbacks : BOOL]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[(* Link Parameter feedbacks as needed.
+ * Future code generation will not change existing code.
+ * Code for new parameters will be appended at the end. *)
+
+{region Fill_level_Filling}
+	// Fill level 
+	Fill_level_Filling.VFbk := Fill_level_Filling.VOut;
+{endregion}
+
+{region Flow_setpoint_Filling}
+	// Flow_setpoint
+	Flow_setpoint_Filling.VFbk := Flow_setpoint_Filling.VOut;
+{endregion}
+
+]]></ST>
       </Implementation>
     </Method>
     <Method Name="ToOffline" Id="{30c89ba7-a75e-4052-83fc-9eff216e380f}">

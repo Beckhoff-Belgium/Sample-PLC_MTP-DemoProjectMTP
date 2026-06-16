@@ -33,7 +33,8 @@ VAR_INPUT
 					StopLevel_Outfeed],
 				RequiredEquipment := [
 					OutfeedValve,
-					OutfeedPump]);
+					OutfeedPump,
+					TankLevel]);
 	{endregion}
 	{region 'ProcedureParameters'}
 		StartLevel_Emptying : FB_MTP_AnaServParam := (
@@ -140,6 +141,26 @@ SUPER^();]]></ST>
         <ST><![CDATA[// Enable Apply-mechanism of all synced Configuration- and ProcedureParameters
 SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
 SetConfigParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="ParameterFeedbacks" Id="{46ae87f5-11fc-4b04-bdda-c8b104fb1818}">
+      <Declaration><![CDATA[METHOD PROTECTED ParameterFeedbacks : BOOL]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[(* Link Parameter feedbacks as needed.
+ * Future code generation will not change existing code.
+ * Code for new parameters will be appended at the end. *)
+
+{region StartLevel_Emptying}
+	// Start Level
+	StartLevel_Emptying.VFbk := StartLevel_Emptying.VOut;
+{endregion}
+
+{region StopLevel_Outfeed}
+	// Stop level
+	StopLevel_Outfeed.VFbk := StopLevel_Outfeed.VOut;
+{endregion}
+
+]]></ST>
       </Implementation>
     </Method>
     <Method Name="ToOffline" Id="{c9deebfb-7d66-44ed-add9-af44c6f9df1e}">
