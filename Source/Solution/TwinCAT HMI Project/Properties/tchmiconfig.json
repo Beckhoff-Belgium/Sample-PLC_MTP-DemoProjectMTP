@@ -1,5 +1,5 @@
 {
-  "$schema": "./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.3.277/runtimes/native1.12-tchmi/Schema/TchmiConfig.Schema.json",
+  "$schema": "./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.4.42/runtimes/native1.12-tchmi/Schema/TchmiConfig.Schema.json",
   "basePath": "./Beckhoff.TwinCAT.HMI.Framework",
   "scaleMode": "None",
   "startupView": "Desktop.view",
@@ -57,104 +57,8 @@
       "type": "Stylesheet"
     }
   ],
-  "userControls": [
-    {
-      "url": "Faceplates/AnaDrvFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaManFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaManIntFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaMonFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaProcessValueInFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaViewFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/AnaVlvFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinDrvFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinManFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinManIntFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinMonFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinViewFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/BinVlvFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/DIntManFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/DIntManIntFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/DIntMonFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/DIntProcessValueInFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/DIntViewFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/Faceplate_Chart.usercontrol"
-    },
-    {
-      "url": "Faceplates/Faceplate_Events.usercontrol"
-    },
-    {
-      "url": "Faceplates/LockView16_Interlocks.usercontrol"
-    },
-    {
-      "url": "Faceplates/LockView4_Interlocks.usercontrol"
-    },
-    {
-      "url": "Faceplates/LockView8_Interlocks.usercontrol"
-    },
-    {
-      "url": "Faceplates/MonAnaDrvFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/MonAnaVlvFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/MonBinDrvFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/MonBinVlvFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/MonTriPosVlvFaceplate_Monitor.usercontrol"
-    },
-    {
-      "url": "Faceplates/PIDCtrlFaceplate_Operate.usercontrol"
-    },
-    {
-      "url": "Faceplates/ServiceFaceplate.usercontrol"
-    },
-    {
-      "url": "Faceplates/StringView_Chart.usercontrol"
-    },
-    {
-      "url": "Faceplates/TriPosVlvFaceplate_Operate.usercontrol"
-    }
-  ],
+  "userControls": [],
+  "controls": [],
   "content": [
     {
       "url": "Pages/Events.content",
@@ -505,7 +409,8 @@
         }
       }
     },
-    "timer": {}
+    "timer": {},
+    "package": {}
   },
   "intervals": {},
   "trigger": [],
@@ -529,27 +434,45 @@
   "packages": [
     {
       "name": "Beckhoff.TwinCAT.HMI.BaseTemplate",
-      "basePath": "/Beckhoff.TwinCAT.HMI.BaseTemplate"
+      "basePath": "/Beckhoff.TwinCAT.HMI.BaseTemplate",
+      "symbols": {
+        "package": {}
+      }
     },
     {
       "name": "Beckhoff.TwinCAT.HMI.Controls",
-      "basePath": "/Beckhoff.TwinCAT.HMI.Controls"
+      "basePath": "/Beckhoff.TwinCAT.HMI.Controls",
+      "symbols": {
+        "package": {}
+      }
     },
     {
       "name": "Beckhoff.TwinCAT.HMI.Framework",
-      "basePath": "/Beckhoff.TwinCAT.HMI.Framework"
+      "basePath": "/Beckhoff.TwinCAT.HMI.Framework",
+      "symbols": {
+        "package": {}
+      }
     },
     {
       "name": "Beckhoff.TwinCAT.HMI.Functions",
-      "basePath": "/Beckhoff.TwinCAT.HMI.Functions"
+      "basePath": "/Beckhoff.TwinCAT.HMI.Functions",
+      "symbols": {
+        "package": {}
+      }
     },
     {
       "name": "Beckhoff.TwinCAT.HMI.PI.ProcessLibrary",
-      "basePath": "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary"
+      "basePath": "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary",
+      "symbols": {
+        "package": {}
+      }
     },
     {
       "name": "Beckhoff.TwinCAT.HMI.ScopeControl",
-      "basePath": "/Beckhoff.TwinCAT.HMI.ScopeControl"
+      "basePath": "/Beckhoff.TwinCAT.HMI.ScopeControl",
+      "symbols": {
+        "package": {}
+      }
     }
   ],
   "keyboardLayouts": [

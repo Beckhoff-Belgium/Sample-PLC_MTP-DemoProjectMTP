@@ -25,8 +25,9 @@
     <HmiCommunicationRouterPort>10100</HmiCommunicationRouterPort>
     <HmiCommunicationServerAuthPort>13000</HmiCommunicationServerAuthPort>
     <HmiInitial>14.3.436.1</HmiInitial>
-    <HmiRecent>14.3.497.1</HmiRecent>
+    <HmiRecent>14.3.870.1</HmiRecent>
     <HmiServerNodeAdvancedView>False</HmiServerNodeAdvancedView>
+    <HmiCommunicationServerPublicPort>3443</HmiCommunicationServerPublicPort>
   </PropertyGroup>
   <PropertyGroup>
     <TwinCATHmi_Tasks>$(TcHmiDirectory)\MSBuild\Beckhoff.TwinCAT.HMI.tasks</TwinCATHmi_Tasks>
@@ -122,7 +123,6 @@
   <Target Name="Clean" DependsOnTargets="$(CleanDependsOn)" />
   <Target Name="ReBuild" DependsOnTargets="Clean; Build" />
   <ItemGroup>
-    <Folder Include="Faceplates\" />
     <Folder Include="Fonts\" />
     <Folder Include="Images" />
     <Folder Include="Images\Manifest" />
@@ -164,230 +164,6 @@
     <Content Include=".eslintrc.json">
       <Visible>false</Visible>
     </Content>
-    <Content Include="Faceplates\AnaDrvFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaDrvFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaDrvFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaManFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaManFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaManFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaManIntFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaManIntFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaManIntFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaMonFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaMonFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaMonFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaProcessValueInFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaProcessValueInFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaProcessValueInFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaViewFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaViewFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaViewFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\AnaVlvFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\AnaVlvFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\AnaVlvFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinDrvFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinDrvFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinDrvFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinManFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinManFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinManFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinManIntFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinManIntFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinManIntFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinMonFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinMonFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinMonFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinViewFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinViewFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinViewFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\BinVlvFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\BinVlvFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\BinVlvFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\DIntManFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\DIntManFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\DIntManFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\DIntManIntFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\DIntManIntFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\DIntManIntFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\DIntMonFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\DIntMonFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\DIntMonFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\DIntProcessValueInFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\DIntProcessValueInFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\DIntProcessValueInFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\DIntViewFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\DIntViewFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\DIntViewFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\Faceplate_Chart.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\Faceplate_Chart.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\Faceplate_Chart.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\Faceplate_Events.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\Faceplate_Events.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\Faceplate_Events.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\LockView16_Interlocks.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\LockView16_Interlocks.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\LockView16_Interlocks.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\LockView4_Interlocks.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\LockView4_Interlocks.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\LockView4_Interlocks.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\LockView8_Interlocks.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\LockView8_Interlocks.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\LockView8_Interlocks.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\MonAnaDrvFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\MonAnaDrvFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\MonAnaDrvFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\MonAnaVlvFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\MonAnaVlvFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\MonAnaVlvFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\MonBinDrvFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\MonBinDrvFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\MonBinDrvFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\MonBinVlvFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\MonBinVlvFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\MonBinVlvFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\MonTriPosVlvFaceplate_Monitor.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\MonTriPosVlvFaceplate_Monitor.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\MonTriPosVlvFaceplate_Monitor.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\PIDCtrlFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\PIDCtrlFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\PIDCtrlFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\ServiceFaceplate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\ServiceFaceplate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\ServiceFaceplate.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\StringView_Chart.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\StringView_Chart.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\StringView_Chart.usercontrol</DependentUpon>
-    </Content>
-    <Content Include="Faceplates\TriPosVlvFaceplate_Operate.usercontrol">
-      <SubType>Content</SubType>
-    </Content>
-    <Content Include="Faceplates\TriPosVlvFaceplate_Operate.usercontrol.json">
-      <SubType>Content</SubType>
-      <DependentUpon>Faceplates\TriPosVlvFaceplate_Operate.usercontrol</DependentUpon>
-    </Content>
     <Content Include="Pages\Events.content">
       <SubType>Content</SubType>
       <Cache>True</Cache>
@@ -402,6 +178,7 @@
     <Content Include="Server\ADS\ADS.Config.default.json">
       <SubType>Content</SubType>
     </Content>
+    <Content Include="Server\ADS\ADS.Config.default.json" />
     <Content Include="Server\ADS\ADS.Config.remote.json">
       <SubType>Content</SubType>
     </Content>
