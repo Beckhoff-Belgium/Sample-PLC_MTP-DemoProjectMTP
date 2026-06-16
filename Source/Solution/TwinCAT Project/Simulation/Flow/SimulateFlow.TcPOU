@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TcPlcObject Version="1.1.0.1">
   <POU Name="SimulateFlow" Id="{a60d2d22-8543-46ed-a2a0-6a5db2cebb2d}" SpecialFunc="None">
-    <Declaration><![CDATA[FUNCTION_BLOCK SimulateFlow
+    <Declaration><![CDATA[{attribute 'analysis' := '-33'}FUNCTION_BLOCK SimulateFlow
 VAR_INPUT
 	Enable						: BOOL;			
 END_VAR
