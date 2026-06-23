@@ -21,7 +21,9 @@ VAR_INPUT
 END_VAR
 VAR_OUTPUT
 END_VAR
+
 VAR
+	state				: INT;
 END_VAR]]></Declaration>
     <Implementation>
       <ST><![CDATA[]]></ST>
@@ -29,21 +31,53 @@ END_VAR]]></Declaration>
     <Method Name="Completing" Id="{d07bbff4-1c18-4968-a41b-a7fbc6fb5bf5}">
       <Declaration><![CDATA[METHOD PUBLIC Completing : BOOL]]></Declaration>
       <Implementation>
-        <ST><![CDATA[{warning 'add state implementation'}
-// ********** EXAMPLE ***********
-// * Completing := P01.Stop();	*
-// ******************************
+        <ST><![CDATA[EH_101.stop();
+M_101.Stop();
 
-Completing := TRUE;]]></ST>
+Completing := TRUE;
+]]></ST>
       </Implementation>
     </Method>
     <Method Name="Execute" Id="{d9a33452-1a88-4686-b105-b22c83682f98}">
-      <Declaration><![CDATA[METHOD PUBLIC Execute : BOOL]]></Declaration>
+      <Declaration><![CDATA[METHOD PUBLIC Execute : BOOL
+VAR
+	DelayOn		: ton;
+	Delayoff	: ton;
+END_VAR]]></Declaration>
       <Implementation>
-        <ST><![CDATA[{warning 'add state implementation'}
-// ********** EXAMPLE ***********
-// * P01.Forward(100);			*
-// ******************************]]></ST>
+        <ST><![CDATA[
+
+
+EH_101.Forward();
+
+CASE state OF
+
+	0:
+		DelayOn(IN := TRUE, PT := TO_TIME(HeatingAndMixing.MixingTime_HeatingAndMixing.VOut*1000));
+			M_101.Forward();
+		IF DelayOn.Q THEN
+			(* Off time elapsed -> go to ON phase *)
+			DelayOn(IN := FALSE);   (* reset timer *)
+			state := 1;
+		END_IF
+
+	1: (* ON phase *)
+		M_101.Stop();
+
+		(* Run the timer for OnTime *)
+		DelayOff(IN := TRUE, PT := TO_TIME(HeatingAndMixing.IdleTime_HeatingAndMixing.VOut*1000));
+
+		IF DelayOff.Q THEN
+			(* On time elapsed -> go to OFF phase *)
+			DelayOff(IN := FALSE);   (* reset timer *)
+			state := 0;
+		END_IF
+
+	ELSE
+		(* Failsafe: go back to OFF state *)
+		state := 0;
+END_CASE
+]]></ST>
       </Implementation>
     </Method>
     <Method Name="Paused" Id="{e1c8b442-2cac-4172-9158-be88df103d7f}">
@@ -56,9 +90,10 @@ SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);]]></ST>
     <Method Name="Starting" Id="{473a6ed1-3415-45d3-b129-8996b01dddd3}">
       <Declaration><![CDATA[METHOD PUBLIC Starting : BOOL]]></Declaration>
       <Implementation>
-        <ST><![CDATA[// Disable Apply-mechanism of synced ProcedureParameters and all synced ConfigurationParameters
-SetProcParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
-HeatingAndMixing.SetConfigParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
+        <ST><![CDATA[SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
+HeatingAndMixing.SetConfigParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
+state:=0;
+
 
 // Ensure RequiredEquipment (including PIDCtrl) is Automatic / Internal
 Starting := SetReqEqAutomatic() AND SetReqEqInternal();]]></ST>

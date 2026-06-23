@@ -29,7 +29,7 @@ END_VAR]]></Declaration>
     <Method Name="Completing" Id="{65e19aea-7352-4f3b-8981-0a466fa9189a}">
       <Declaration><![CDATA[METHOD PUBLIC Completing : BOOL]]></Declaration>
       <Implementation>
-        <ST><![CDATA[{warning 'add state implementation'}
+        <ST><![CDATA[
 // ********** EXAMPLE ***********
 // * Completing := P01.Stop();	*
 // ******************************
