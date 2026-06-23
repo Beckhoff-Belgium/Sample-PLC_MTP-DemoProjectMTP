@@ -1,0 +1,15 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# TcXaeShell Solution File, Format Version 11.00
+VisualStudioVersion = 17.10.35827.194
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{02D6FD1C-4A13-4E22-860B-0D956C404D82}") = "SampleMTP", "SampleMTP\SampleMTP.mtpproj", "{114D3C2E-6392-4CA4-B191-BA0C49DDED7E}"
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F24C6014-7294-432D-99BE-186D1DE2284D}
+	EndGlobalSection
+EndGlobal
