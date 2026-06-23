@@ -40,10 +40,13 @@ Completing := TRUE;]]></ST>
     <Method Name="Execute" Id="{1cfabb0d-91c0-4a63-a75d-16fa38f5f6c2}">
       <Declaration><![CDATA[METHOD PUBLIC Execute : BOOL]]></Declaration>
       <Implementation>
-        <ST><![CDATA[{warning 'add state implementation'}
-// ********** EXAMPLE ***********
-// * P01.Forward(100);			*
-// ******************************]]></ST>
+        <ST><![CDATA[IF LT_101.V > Outfeed.StartLevel_Emptying.vout THEN
+	XV_102.Open();
+	P_102.Forward(50);
+ELSIF LT_101.V < Outfeed.StopLevel_Outfeed.vout	THEN
+	XV_102.close();
+	P_102.stop();
+END_IF]]></ST>
       </Implementation>
     </Method>
     <Method Name="Paused" Id="{68a362c7-d53e-4f5a-8b57-66196634d553}">
@@ -56,7 +59,7 @@ SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);]]></ST>
     <Method Name="Starting" Id="{18b2d4a2-62d2-48b4-aacc-f0401352f968}">
       <Declaration><![CDATA[METHOD PUBLIC Starting : BOOL]]></Declaration>
       <Implementation>
-        <ST><![CDATA[// Disable Apply-mechanism of synced ProcedureParameters and all synced ConfigurationParameters
+        <ST><![CDATA[
 SetProcParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
 Outfeed.SetConfigParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
 
