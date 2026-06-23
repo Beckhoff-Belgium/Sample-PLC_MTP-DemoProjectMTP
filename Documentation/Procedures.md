@@ -1,25 +1,25 @@
-# Functionele beschrijving van de MTP-procedures
+# Functional description of the MTP procedures
 
-Dit document beschrijft de drie MTP-procedures van het InfeedTank-programma. Elke procedure erft van `FB_MTP_Procedure` en implementeert de service-states `Starting`, `Execute`, `Completing` en `Paused`.
+This document describes the three MTP procedures of the InfeedTank program. Each procedure derives from `FB_MTP_Procedure` and implements the service states `Starting`, `Execute`, `Completing`, and `Paused`.
 
-| Service           | Procedure                          | Doel                                                   |
-|-------------------|------------------------------------|--------------------------------------------------------|
-| Filling           | `FB_MTP_Procedure_Filling`         | Tank vullen tot een ingesteld niveau                   |
-| HeatingAndMixing  | `FB_MTP_Procedure_HeatingAndMixing`| Verwarmen en intermitterend mengen                     |
-| Outfeed           | `FB_MTP_Procedure_Outfeed`         | Tank aftappen op basis van niveaudrempels (hysterese)  |
+| Service           | Procedure                            | Purpose                                                 |
+|-------------------|--------------------------------------|---------------------------------------------------------|
+| Filling           | `FB_MTP_Procedure_Filling`           | Fill the tank to a configured level                     |
+| HeatingAndMixing  | `FB_MTP_Procedure_HeatingAndMixing`  | Heat and intermittently mix the tank contents           |
+| Outfeed           | `FB_MTP_Procedure_Outfeed`           | Drain the tank based on level thresholds (hysteresis)   |
 
 ---
 
 ## 1. Procedure_Filling
 
-**Doel:** de infeed-tank vullen tot het ingestelde niveau (`Fill_level_Filling`) en daarbij de HeatingAndMixing-service automatisch opstarten.
+**Purpose:** fill the infeed tank to the configured level (`Fill_level_Filling`) while automatically starting the HeatingAndMixing service.
 
-| State       | Actie                                                                                                                                                                                                                                          |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Starting    | Apply-mechanisme van synced ProcedureParameters en ConfigurationParameters uit. `InfeedConnectionValve` open. HeatingAndMixing-service naar Automatic/Internal, procedure gezet op `Procedure_HeatingAndMixing` en gecommandeerd naar `Start`. |
-| Execute     | Flow-setpoint van de PID-regelaar zetten op `Flow_setpoint_Filling`, `InfeedConnectionValve` en `InfeedValve` open, `InfeedPump.Forward` met de geregelde flow `InfeedFlowCTRL.MV`. Stap voltooid wanneer `TankLevel >= Fill_level_Filling`.   |
-| Completing  | HeatingAndMixing-service van `Execute` -> `Complete` -> `Reset`. `InfeedValve` sluiten, `InfeedPump` stoppen, `InfeedConnectionValve` sluiten. Voltooid wanneer alle actuatoren bevestigd gestopt zijn en HeatingAndMixing in `idle` staat.    |
-| Paused      | Apply-mechanisme van synced ProcedureParameters inschakelen zodat setpoints tijdens pauze bijgesteld kunnen worden.                                                                                                                            |
+| State       | Action                                                                                                                                                                                                                                          |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Starting    | Disable the apply mechanism of the synced `ProcedureParameters` and `ConfigurationParameters`. Open `InfeedConnectionValve`. Switch the HeatingAndMixing service to Automatic/Internal, select `Procedure_HeatingAndMixing`, and command `Start`. |
+| Execute     | Set the PID controller flow setpoint to `Flow_setpoint_Filling`, open `InfeedConnectionValve` and `InfeedValve`, drive `InfeedPump.Forward` with the regulated flow `InfeedFlowCTRL.MV`. Step completes when `TankLevel >= Fill_level_Filling`.   |
+| Completing  | Sequence the HeatingAndMixing service through `Execute` → `Complete` → `Reset`. Close `InfeedValve`, stop `InfeedPump`, close `InfeedConnectionValve`. Done when all actuators report stopped and HeatingAndMixing is back in `idle`.            |
+| Paused      | Enable the apply mechanism for the synced `ProcedureParameters` so setpoints can be adjusted while paused.                                                                                                                                       |
 
 **Parameters:** `Flow_setpoint_Filling`, `Fill_level_Filling`.
 
@@ -27,14 +27,14 @@ Dit document beschrijft de drie MTP-procedures van het InfeedTank-programma. Elk
 
 ## 2. Procedure_HeatingAndMixing
 
-**Doel:** de tankinhoud opwarmen en cyclisch mengen volgens een instelbare meng-/rusttijd.
+**Purpose:** heat the tank contents and cyclically mix them according to a configurable mixing/idle time.
 
-| State       | Actie                                                                                                                                                                                                                              |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Starting    | Apply-mechanisme voor synced ProcedureParameters (`MixingTime`, `IdleTime`) en ConfigurationParameters inschakelen. Interne `state` resetten naar 0. RequiredEquipment naar Automatic/Internal.                                    |
-| Execute     | `Heater.Forward` continu. State machine wisselt cyclisch: <br>• `state = 0`: `Mixer.Forward` gedurende `MixingTime_HeatingAndMixing` <br>• `state = 1`: `Mixer.Stop` gedurende `IdleTime_HeatingAndMixing` <br>Cyclus blijft draaien zolang de service in `Execute` staat. |
-| Completing  | `Heater.Stop` en `Mixer.Stop`. Voltooit onmiddellijk.                                                                                                                                                                              |
-| Paused      | Apply-mechanisme van synced ProcedureParameters blijft ingeschakeld.                                                                                                                                                               |
+| State       | Action                                                                                                                                                                                                                              |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Starting    | Enable the apply mechanism for the synced `ProcedureParameters` (`MixingTime`, `IdleTime`) and `ConfigurationParameters`. Reset internal `state` to 0. Switch `RequiredEquipment` to Automatic/Internal.                            |
+| Execute     | `Heater.Forward` continuously. The state machine alternates: <br>• `state = 0`: `Mixer.Forward` for `MixingTime_HeatingAndMixing` <br>• `state = 1`: `Mixer.Stop` for `IdleTime_HeatingAndMixing` <br>Cycle continues while the service stays in `Execute`. |
+| Completing  | `Heater.Stop` and `Mixer.Stop`. Completes immediately.                                                                                                                                                                              |
+| Paused      | Apply mechanism of the synced `ProcedureParameters` stays enabled.                                                                                                                                                                  |
 
 **Parameters:** `MixingTime_HeatingAndMixing` (s), `IdleTime_HeatingAndMixing` (s).
 
@@ -42,13 +42,13 @@ Dit document beschrijft de drie MTP-procedures van het InfeedTank-programma. Elk
 
 ## 3. Procedure_Outfeed
 
-**Doel:** de tank aftappen met een hysterese-regeling op het tankniveau.
+**Purpose:** drain the tank with a hysteresis-based control on tank level.
 
-| State       | Actie                                                                                                                                                                                       |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Starting    | Apply-mechanisme van synced ProcedureParameters en ConfigurationParameters uit. RequiredEquipment naar Automatic/Internal.                                                                  |
-| Execute     | Hysterese op `TankLevel`: <br>• `TankLevel > StartLevel_Emptying` -> `OutfeedValve.Open`, `OutfeedPump.Forward(50%)` <br>• `TankLevel < StopLevel_Outfeed` -> `OutfeedValve.Close`, `OutfeedPump.Stop` |
-| Completing  | Geen specifieke afsluitactie (returnt TRUE).                                                                                                                                                |
-| Paused      | Apply-mechanisme van synced ProcedureParameters inschakelen zodat drempels tijdens pauze aangepast kunnen worden.                                                                           |
+| State       | Action                                                                                                                                                                                       |
+|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Starting    | Disable the apply mechanism of the synced `ProcedureParameters` and `ConfigurationParameters`. Switch `RequiredEquipment` to Automatic/Internal.                                              |
+| Execute     | Hysteresis on `TankLevel`: <br>• `TankLevel > StartLevel_Emptying` → `OutfeedValve.Open`, `OutfeedPump.Forward(50%)` <br>• `TankLevel < StopLevel_Outfeed` → `OutfeedValve.Close`, `OutfeedPump.Stop` |
+| Completing  | No specific shutdown action (returns TRUE).                                                                                                                                                  |
+| Paused      | Enable the apply mechanism of the synced `ProcedureParameters` so thresholds can be adjusted while paused.                                                                                    |
 
 **Parameters:** `StartLevel_Emptying`, `StopLevel_Outfeed`.
