@@ -9,7 +9,7 @@
     "CACHEMAXAGE": "P30D",
     "CACHEMAXENTRYSIZE": 1048576,
     "CACHEMAXSIZE": 2097152,
-    "CERTIFICATE": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ1ekNDQXMrZ0F3SUJBZ0lKQU0rQkFjSzgxQWNBTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWN4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWkJnTlZCQU1NRWtKQgpRa1ZYVGtJd01EQXdNVFZmY205dmREQWVGdzB5TmpBMk1qTXdOalF5TlRGYUZ3MHlPVEEyTWpNd01EUXlOVEZhCk1FSXhDekFKQmdOVkJBWVRBa1JGTVJzd0dRWURWUVFLREJKVWQybHVRMEZVSUVoTlNTQlRaWEoyWlhJeEZqQVUKQmdOVkJBTU1EVUpCUWtWWFRrSXdNREF3TVRVd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFSwpBb0lCQVFEQ0FUKzlBZ0FTaGg2SjZiaTY0TnRwRWNIZkwxeVVFVENpZGZVTWJBZjhqWVE2TUlxZThMK1FoN2RZCm5BR3dEU0hocXZWdmVEb2Y3UUdITkdteXlaK0tjNldJRW53a0xQUTJiMXVIWCs4UTNoaVlMelBPQ3l5bGVGS3gKUjdiUE5Kb3lxM2IvQ3U4aDdmbEpTazg0VE9rc3hydjZZVE96YVpyOW4wS3o4YWVuV3hRaGpqaXBwNlluS1pVOAoyelpRWGNQblFVdmJTa0Y0SVBISzhqNUdtcHdaaGw3TW05dW9McnV2NElTNzgyTEdEYnQrTVovUnErbmVTdnAwCjFpSng3ZmNGaG9Cby82VzgzOXVXV1pka0Y5cGc4RnFuMUtObktWTEM1Umh2Q0RIM2tnRk9rQ3M1TnlCNXBzZFIKVko3M0tDZXFWNVd3V0VvT0hWSE5WWTFFNWcvekFnTUJBQUdqZ2Rvd2dkY3dnYWNHQTFVZEVRU0JuekNCbklJSgpiRzlqWVd4b2IzTjBod1IvQUFBQmh4QUFBQUFBQUFBQUFBQUFBQUFBQUFBQmdnMUNRVUpGVjA1Q01EQXdNREUxCmdocENRVUpGVjA1Q01EQXdNREUxTG1KbFkydG9iMlptTG1OdmJZY0VDaDREVkljRUNoNEduWWNFd0tpQUFZY0UKd0tqY0FZY1Evb0FBQUFBQUFBQW04Mm5iV1lvbjE0Y1Evb0FBQUFBQUFBQXNqdjUxY1lpOW1ZY1Evb0FBQUFBQQpBQUNicnBkdFFBR1AzREFkQmdOVkhRNEVGZ1FVcmFocDduVWxtSU9icUxJMzJPRXhRbkdzRWE4d0RBWURWUjBUCkFRSC9CQUl3QURBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQWpKbUwzViszTEU4RHR6S1A1UU9oYUNnK3RCVisKVU92YlIvK2VEWEE3RW15Sm94OWtacUNlVDZySCtMZ1U4V29XaHFScTdwU0FLTXNUbjdoNHNLQ1FCaWlmMlk2UwpJQ1Vack5iUndSNU1tSmY4ZnVKSU1xZE1NaHRPUTlrRUxNZlI2SUsyNmk4aWJ4V0xxZDc5Uld6M2RSSWlvREU3CnJtdlVpN3RIeVRabHI2bHY5Zm5oMXZrVFZKZVJVc3F1dWJoZmdVZjBVcWNpdEFxZFBqZDlJV09YUkFhQmdkYnoKbVdoSW9vYUlRL3J3YzBkK1lFekFzWEhPYzhxVmQ5akNGNnBTeFNWc09wY25KQjM3dFdVTEdiWUFneFZrSnYvNgpwWmVqanI3TFBsVmNvS0FWUk1oM3lic29OSXVTUmNDb2FBaGVERDlFNTlodVcwQ2RDWEhQWkFJSFJ3PT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQotLS0tLUJFR0lOIENFUlRJRklDQVRFLS0tLS0KTUlJRDd6Q0NBdGVnQXdJQkFnSUpBSUFwUDYyTWlLM0hNQTBHQ1NxR1NJYjNEUUVCQ3dVQU1FY3hDekFKQmdOVgpCQVlUQWtSRk1Sc3dHUVlEVlFRS0RCSlVkMmx1UTBGVUlFaE5TU0JUWlhKMlpYSXhHekFaQmdOVkJBTU1Fa0pCClFrVlhUa0l3TURBd01UVmZjbTl2ZERBZUZ3MHlOakEyTWpNd05qUXlOVEZhRncweU9UQTJNak13TURReU5URmEKTUVjeEN6QUpCZ05WQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWgpCZ05WQkFNTUVrSkJRa1ZYVGtJd01EQXdNVFZmY205dmREQ0NBU0l3RFFZSktvWklodmNOQVFFQkJRQURnZ0VQCkFEQ0NBUW9DZ2dFQkFMQkVTNFF0R1hlRk80VXIySmRrSmZXMG9veHZBR1FYM1QvOC9rUjFuSytENjdpcXRpOFIKOGtEYXJ1b0xYUGIwdFBYTzV2TFljM1h3d3dTdTdZRGhVQ2NIaWFLYTJEeGhyMkxseTBsNnVIZ1I5Vlo4VnVrSApLRUZPR2J2ZzAwSEltRW5FOUh3VDM3UytlS0k3OG9PQVRhcyt0Tm53aU9YNXArby9FZ09HN3R5eDhxSWtvb2l0CmFjalJSY0o4VE01dlplY1BzSkJ6RHZHU1hWVFNNNzN4bGxPL0cyNFVoUU9OQXlUbnlBZmlGOEpHb29JNWhOL0UKTlk4YUZDYUx5UzhaNjVlZ2NDSXNkdGExUHdlQWoybHppRHg4MGxkMHhaelllUUsyMmoxbFhMTUpDTnU5VTd1awpqVXZjdXRnRkYvRVVKVm9XSGlpMG5jY0RZRHFKR2VXNEY4RUNBd0VBQWFPQjNUQ0IyakNCcHdZRFZSMFJCSUdmCk1JR2NnZ2xzYjJOaGJHaHZjM1NIQkg4QUFBR0hFQUFBQUFBQUFBQUFBQUFBQUFBQUFBR0NEVUpCUWtWWFRrSXcKTURBd01UV0NHa0pCUWtWWFRrSXdNREF3TVRVdVltVmphMmh2Wm1ZdVkyOXRod1FLSGdOVWh3UUtIZ2FkaHdUQQpxSUFCaHdUQXFOd0JoeEQrZ0FBQUFBQUFBQ2J6YWR0WmlpZlhoeEQrZ0FBQUFBQUFBQ3lPL25WeGlMMlpoeEQrCmdBQUFBQUFBQUp1dWwyMUFBWS9jTUIwR0ExVWREZ1FXQkJSeUllL1VvUkNEcFZjWjFPWHVadmMzUkhteGxUQVAKQmdOVkhSTUJBZjhFQlRBREFRSC9NQTBHQ1NxR1NJYjNEUUVCQ3dVQUE0SUJBUUN1b2NFSlhveWxFay9ybjBuSApxbWhuTitiRXhEK2pNa3Q0TU5nZ2JOVnJNblRuQUo3RmkxeDVNNHZBbHpaWGszMG56aTNlbUJiZjFaNlEvYUNQCitHT25SRTd4b1U1SkFNaHlhM1duZDBMYTZBVzdzRDNOWjlqQjhUaUlRVWgyeSt2NDlveXc4R3VpL2pSZjRvRjEKUGtHNHRMT2xTSzc0TXNXUG5POVY1c0dRZ0d4dm10VER4VnI0WkVnUmVsTjNHMzhiUnVMeXdwUklSM3J4Q1pySgpzOHVsRGIzOXlMNFBOcmFOTVYxTUM0djI1OEJERzVzcFVPOXpNWWxsNm5jTWJ0VTV5VjdFNVdNa3lkMmZMV0FSCmp5M2R6NW1KU1Z3cURDcFZ5RU1iSmYrdjBkQ2VtSlkyd1JLL0M4NGJnTWdVci9VS2dlVUNPMlU3WGZKbFd5dEoKTXl3awotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==",
+    "CERTIFICATE": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUVHakNDQXdLZ0F3SUJBZ0lKQUtVMm9kQndsdEhhTUEwR0NTcUdTSWIzRFFFQkN3VUFNRWN4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWkJnTlZCQU1NRWtKQgpRa1ZYVGtJd01EQXdNVFZmY205dmREQWVGdzB5TmpBMk1qTXdOalEwTXpGYUZ3MHlPVEEyTWpNd01EUTBNekZhCk1FSXhDekFKQmdOVkJBWVRBa1JGTVJzd0dRWURWUVFLREJKVWQybHVRMEZVSUVoTlNTQlRaWEoyWlhJeEZqQVUKQmdOVkJBTU1EVUpCUWtWWFRrSXdNREF3TVRVd2dnRWlNQTBHQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFSwpBb0lCQVFDZjRVdnJGditKdTUvaklNTDQwWWx6TzQ4UUZZUUpXRzArZ1lHbEhqdVhLRTdyNWN0M3MxVDU1ZVhHCnVRdi9iS05ab3daUGJRdHVraTJDa2JtWUU0ZmtCbXBvYnBsYVdZVXEvQVkvc2I1V1BiYWMvdktiOUlIcjR4a2kKTTA1TVNzS0kwMldlTCs2UkpwSUFrVXhyR05iWlhrOThHbmZQYWM1WXRMcXltV1ZpUkRlYjJtVlhOaUNpcWRnSwpaS042eS9PZEo1dG4ram1MYU1GbFExekx3OU5yL0NTTFlPNDFJcURTZkJUZGM3RUg4ZXFXdDZxa0NRaXBOR2ZGCmdndEhCWjAwcVFBdUpUTTFEejRmemU1S1FvajZTVU1tb2ovVlFGV3oxT1NGMzRwd3NEZTRLR0lRbyt3cWZ4bXMKaklZcnlPTGNWZ1N4RnJEa1kxbEdrcUJNYlV1L0FnTUJBQUdqZ2dFTU1JSUJDRENCcHdZRFZSMFJCSUdmTUlHYwpnZ2xzYjJOaGJHaHZjM1NIQkg4QUFBR0hFQUFBQUFBQUFBQUFBQUFBQUFBQUFBR0NEVUpCUWtWWFRrSXdNREF3Ck1UV0NHa0pCUWtWWFRrSXdNREF3TVRVdVltVmphMmh2Wm1ZdVkyOXRod1FLSGdOVWh3UUtIZ2FkaHdUQXFJQUIKaHdUQXFOd0JoeEQrZ0FBQUFBQUFBQ2J6YWR0WmlpZlhoeEQrZ0FBQUFBQUFBQ3lPL25WeGlMMlpoeEQrZ0FBQQpBQUFBQUp1dWwyMUFBWS9jTUIwR0ExVWREZ1FXQkJUa1AyMEFuVVNoa3Nka0NaeEEyUkduazJ5aVJEQWZCZ05WCkhTTUVHREFXZ0JTbmJYTlRrSmo1Qjc5UjlVT2FTSHlseTFlbGJ6QU1CZ05WSFJNQkFmOEVBakFBTUE0R0ExVWQKRHdFQi93UUVBd0lGb0RBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQW9nV0NLVmVzdGpjdnlvamgxRFNXbUV0dgo5NW1CcmxzcXZGWk9MWXQ4VnVkbHRqOXg0VmNVY1VSbmdyNkNjMXdCRnkwK1RneTQybnJ0bjBnUWVZOEF0bkhDCm43SXVqWklLTSsreHdHdHR4aGhNWHNaZEVFS2RNZjAvYzgxaDNEL1gwZ2xJY3U2NjUvZXZteGl4K0d1TDh3VmYKZ3lFRDErREtCaHVWcG85RTBzeGVtcXJyaHdjdHlxUGkrd2NsWDhDVEZxbjEzcXIvM0l6akxGamVGeGE0Z0J1Zwo5ME9YYWpySWRiMHZKUzMwT3dreklTVmFiRUpLNnJMK2pseGxVWHl0UWprTW42ZHo0SGVpTS9FNXVhWVFKWmI3ClQ4UDlYdlhyeWw2QmF0ZFg0Um1DSDZoZDE5V0p5ZEl1MmlLWGNUMmFSejBjQ2ZkbHNBTy8vb1FYcFl2eFpRPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQotLS0tLUJFR0lOIENFUlRJRklDQVRFLS0tLS0KTUlJRUlqQ0NBd3FnQXdJQkFnSUpBSmxZYjBNVTNiRnlNQTBHQ1NxR1NJYjNEUUVCQ3dVQU1FY3hDekFKQmdOVgpCQVlUQWtSRk1Sc3dHUVlEVlFRS0RCSlVkMmx1UTBGVUlFaE5TU0JUWlhKMlpYSXhHekFaQmdOVkJBTU1Fa0pCClFrVlhUa0l3TURBd01UVmZjbTl2ZERBZUZ3MHlOakEyTWpNd05qUTBNekZhRncweU9UQTJNak13TURRME16RmEKTUVjeEN6QUpCZ05WQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWgpCZ05WQkFNTUVrSkJRa1ZYVGtJd01EQXdNVFZmY205dmREQ0NBU0l3RFFZSktvWklodmNOQVFFQkJRQURnZ0VQCkFEQ0NBUW9DZ2dFQkFNNnVoS256QlM5Z1ROYUhydkdNSHd5MVFBOThnV1g0QkVqNVlVRDhZM0YvSzZ1VjZOdGcKWkpmMUZRbzkvcjRpajlZTzVOVkdtTHRtczJnSlkvM3BwU3p6eHlBNGxqSmhheXVzODZUb3hleGZYUG05a3RrYwpKdFYvVXZYUTluK3dLMjRRQ1FmM2tCR0x6UVVNbXVXc2tQSnEwV0pjMjlMK0tJamU1cFUvK1E3RDRGQkhTb3JiClZTdkE0d1haaUNoejI3QXZVR0dtSFFqUXduRmhaS2tETm94cERoYnVuY0g5aWwyTC8vMWFHenBBOUZXQkpQYUsKa3d1Z2NQMktZL3I4eWYybVlkelNTSUZadjYvWjhhRGJHZ1BhSFZIVkF3eitVbkthRjc4cmdOQldiYzZxRE9Vago1Zmc4MjhhS3ZwM0hSWU1Jc1FvWEtSc1VIUWtaT1ZaVkhSTUNBd0VBQWFPQ0FROHdnZ0VMTUlHbkJnTlZIUkVFCmdaOHdnWnlDQ1d4dlkyRnNhRzl6ZEljRWZ3QUFBWWNRQUFBQUFBQUFBQUFBQUFBQUFBQUFBWUlOUWtGQ1JWZE8KUWpBd01EQXhOWUlhUWtGQ1JWZE9RakF3TURBeE5TNWlaV05yYUc5bVppNWpiMjJIQkFvZUExU0hCQW9lQnAySApCTUNvZ0FHSEJNQ28zQUdIRVA2QUFBQUFBQUFBSnZOcDIxbUtKOWVIRVA2QUFBQUFBQUFBTEk3K2RYR0l2Wm1ICkVQNkFBQUFBQUFBQW02NlhiVUFCajl3d0hRWURWUjBPQkJZRUZLZHRjMU9RbVBrSHYxSDFRNXBJZktYTFY2VnYKTUI4R0ExVWRJd1FZTUJhQUZLZHRjMU9RbVBrSHYxSDFRNXBJZktYTFY2VnZNQThHQTFVZEV3RUIvd1FGTUFNQgpBZjh3RGdZRFZSMFBBUUgvQkFRREFnRUdNQTBHQ1NxR1NJYjNEUUVCQ3dVQUE0SUJBUUJWYkpqY00xUGpjYU5RCnhidnl4VmRsejdvWWM1SWRjOGNmWlJ1TlhtckZ2a1JQdENVeGFncmF2TG9JSHh1VGtiT0h4aVdld292dGxYcWUKSUV1c1RCekNSUHZSQ2oxaXA0Qm8rV1BlM2tyKzIxbDJRRmh4NnY4WTJFVFU3bEptL2NxZ1VSak5OdXN1UStiYgphcDluemNJZUt4T2JDQkYzQkJjdE1GVUJwUmhMVFVzemdzbFNOc1VlU3ZuQ0VvaTZJMVFTaGRsYlNzSlAwUTdtCkRkZ2NOT1dIOU0wS3NaNG5oSkl0SldRNzFJUTdqUzNONEY5czNOb3lXcmdtOFpacndTdStWRGtYK3RURHlxWnkKc2F5M3ZrZGxMNGc5VUhhZWxpWGphdjh1L0hrZTRiZ3N4bVZVN04vUXVxVjNJNUZuRS9qRE5VR1FWTk1oeFJ0RAo4SDFHRzJ2VgotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==",
     "CERTIFICATEEXPIRATION": "P1095DT18H",
     "CHECKSUMENABLED": true,
     "CHUNKSIZE": 1048576,
@@ -15892,6 +15892,9 @@
         },
         "TcHmiEventLogger": {
             "ENABLED": true,
+            "METADATA": {
+                "migrationVersion": "1.14"
+            },
             "NAME": "TcHmiEventLogger",
             "PATH": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.EventLogger.23.0.198\\runtimes\\win-x64\\native\\",
             "REQUIRED": false,
@@ -15910,6 +15913,9 @@
         },
         "TcHmiSqliteHistorize": {
             "ENABLED": true,
+            "METADATA": {
+                "migrationVersion": "1.14"
+            },
             "NAME": "TcHmiSqliteHistorize",
             "PATH": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.SqliteHistorize.23.0.198\\runtimes\\win-x64\\native\\",
             "REQUIRED": false,
@@ -16096,7 +16102,7 @@
     "HTTP_FLOODPROTECTION": 100,
     "INITTIMEOUT": "PT10S",
     "KEEP_ALIVE": "PT40S",
-    "KEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2UUlCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktjd2dnU2pBZ0VBQW9JQkFRRENBVCs5QWdBU2hoNkoKNmJpNjROdHBFY0hmTDF5VUVUQ2lkZlVNYkFmOGpZUTZNSXFlOEwrUWg3ZFluQUd3RFNIaHF2VnZlRG9mN1FHSApOR215eVorS2M2V0lFbndrTFBRMmIxdUhYKzhRM2hpWUx6UE9DeXlsZUZLeFI3YlBOSm95cTNiL0N1OGg3ZmxKClNrODRUT2tzeHJ2NllUT3phWnI5bjBLejhhZW5XeFFoamppcHA2WW5LWlU4MnpaUVhjUG5RVXZiU2tGNElQSEsKOGo1R21wd1pobDdNbTl1b0xydXY0SVM3ODJMR0RidCtNWi9ScStuZVN2cDAxaUp4N2ZjRmhvQm8vNlc4Mzl1VwpXWmRrRjlwZzhGcW4xS05uS1ZMQzVSaHZDREgza2dGT2tDczVOeUI1cHNkUlZKNzNLQ2VxVjVXd1dFb09IVkhOClZZMUU1Zy96QWdNQkFBRUNnZ0VBTjZNNkQwK0NpODF3OXFaVHR5eURZQ2VhalJJOUg2MnFYLzBxTU16T29ZeEkKVHBQYlBXZlgySEJEa2FMMERQUkhNanZnTlg2cVZMdVl3NWl4YzNmRlRHU01KWEQvcnpSQk9WZElUWk9pc1Jpdwp2dnhTaEJYS1VRNG4wUFc3Sk1OMk1XL2hLWldPTFJIZGV6cFhhOU1LMEMrU2UyVGkrZUlnYy9uM25EbUNsa2pVCmY4YTMxd1ZzL2h2SnRibGtxeDVFKzJHbjUrNXJvNERldzArdjFDNkRIL3dpaVpXczVXem9tazlERllOVU94QjEKY1MyVm90NzEzSlhWUUR0Z1VsVzFIS2VCTkN5aTFPWitCTUoyRGRkRmUwaTV6aFBKaXQ4SEREZWREZ3pwMFhHdwp3eWgxcW5WeDFoU3A2WmZQR0FWcEM0QWcweEo3dzgrNDMwR1BtREFvYVFLQmdRRC9peTc4UzluWllZVTFTRjdWCm5IMVh0eHhyLzZFZUZBTTRZTXZCQTFZdXJ2SWdkNHc2ZTd1K1NSQUgvaW9uSFhVRkdOV1YvWWt1WFYzZGxiUGQKYnRkYWpNTkx6Uy9Lc0N5TUFueC9qZHBiNGtpaldWQ0VYZ0kyUmhjUjFSK3pMRVpSdjdMaEtIWHZmQ0g1L0VjVwozcDBoaU1WeDRIeVJHMnlWV1BFWVpiNVFOUUtCZ1FEQ1dlOHJuZGcwdERKd3kvb0YySkpPamVaZGlwWVB3OGZVCk1MdXptT2pGR1dqOXB0S29NMVNNSGFIdE1rcWErKzZPZHhSaCthcUJ0Q3ZXakI4QnQyWGtFZzN4bytzY1NRSWIKZlNOTDVBK01HNXBkMlZmZmVRMWVqdFJiRGNRTVdUNDV5OGxaNFUvOGRrSks1Yit1SjMzZGtmQlYrVnN2eUx0dQp3MGI3eGlNMGh3S0JnRGNua2tlUUUzL3dwWENmb3lCVnUxUHdTS2tpcm1Ld2pSVmhCdmtzd0RBcFFFY3pwa2VGCkp6dGx4NWtDQ1pVUnJZMGhGQkJnZlhoTlhKSVQycE5qZGdXc05nYXBUYlJnbSt6SUtKamJSQkxxM3lTcWhVOWMKZnZ1NTJ3YlZTaGRBNmhpQTJKbnlRcW9pejY2Ri9jMzQxRTlGbHVBQ1JNQ0krOEdzUmJVdldJazFBb0dBVnZoRgp4Yi9oczF2N3dtd1UyeTdaOGRzZi9qWDVCdDcyZWliQXFCTEIvd2xxNlM4UXo0SUEwSjZtQ20zWjR0YmdIdEo4CnhZY2kzTjNTVERUeDN5UEJyYmpDa3FKbW9JYXZNYnZpNHFBUXNRTGRKaWdQWVlwYkNEaGtJTWJkTnlWc2FoS2UKYk9FZG1QMFdsMHVPWmhGNENvRzNDZElIRXpBQmFBUnNyRmd6QXRzQ2dZRUFqeEFsNmlITUdwQ3lWVm9WZU80RgpnVDR4MlB2YjM4OUk1TG5KUURseDBSYkJOZlBGMnY3azhEYjFKVDVZQ3NkRGRhNnltNEUwZlhSODV1dGY1RDFtCkdscHpIanJNWlVkK0pTcWxxWERzSEZBYlZTSHNnMU5ZTVczcGRUMGlSY25XUHRrdmc5SHZqdGQ3aFcxZWVTa1UKcTFPL2t6ODlXTEFubnE2cDZPY1FnQ0E9Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+    "KEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2UUlCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktjd2dnU2pBZ0VBQW9JQkFRQ2Y0VXZyRnYrSnU1L2oKSU1MNDBZbHpPNDhRRllRSldHMCtnWUdsSGp1WEtFN3I1Y3QzczFUNTVlWEd1UXYvYktOWm93WlBiUXR1a2kyQwprYm1ZRTRma0JtcG9icGxhV1lVcS9BWS9zYjVXUGJhYy92S2I5SUhyNHhraU0wNU1Tc0tJMDJXZUwrNlJKcElBCmtVeHJHTmJaWGs5OEduZlBhYzVZdExxeW1XVmlSRGViMm1WWE5pQ2lxZGdLWktONnkvT2RKNXRuK2ptTGFNRmwKUTF6THc5TnIvQ1NMWU80MUlxRFNmQlRkYzdFSDhlcVd0NnFrQ1FpcE5HZkZnZ3RIQlowMHFRQXVKVE0xRHo0Zgp6ZTVLUW9qNlNVTW1vai9WUUZXejFPU0YzNHB3c0RlNEtHSVFvK3dxZnhtc2pJWXJ5T0xjVmdTeEZyRGtZMWxHCmtxQk1iVXUvQWdNQkFBRUNnZ0VBT1BvRjM3QncvZWszQ0M3blBOd1RzMVRBM2JjRk9IMWlaVG1xOWFpcURPcnAKQVVtQjh0VWVqZlkvcGt2UStrU0JqRks4VDNicGNZeTNta1lMa2FZNE1ldVZaVVV3OHBGZmsxdUFjSmVMNE5rYQphS1cwMlI1UVpMdW9lOWN6NnAxajZYWUl5MUNDb1FqUlZGRnpuZUVheEJsSGswOHRibVhqQ3hyUlJBL0ZvVGhrCjEyUVRmbEUvWUpvUTZVM0ZSRDVoRG1EVVA5VFBjU3dycXhGaGJkRWJGM1hhYWtBdkYxV253dEw4aHRRV3JUVHgKb1dLRFp2dGZOeUNqWndjRVI4N2UrVTUwUUhYYmxCVWJ3WlViZXhibFMzeGJFWFJ0VlRRVElXd2dEUFY5NHFuUApFYnowK25MT3RYYk1xOE02OGQrQU9mLzBPODNKNndCakRWTlhOVGtQZ1FLQmdRRFpNb0VUb1FPUURKMUNtRk12CmVGb01BcVdNUnUvQjJ3b1JyMWRZRXlRR08rSmJ4Snd5RkFNdENZNTJtZEF0ZzJwR1lTc1k0OVc0aHhBVG9odXYKdk9CaFkxVVRadVFmSzhyZ1RUd0JrUUdpTlZzakVZMVNrTlpMQ09ITC92Qm9pbENucFd6dXBad1BacDd4Yk1jNApqNWxYV0ZmOVZJV3Y1UnhHbVNuUkw2M1BQd0tCZ1FDOGNXVXJXQVgzdjFRMnY5TFpPcGk4ZmJXUVFrLzVURE9PCmQvOUZnUTB1dCtHREJQYzNzcnk4Z0I5V3lob0tacFZCdmlZd3Qrdi9uUjdoZGxxTE1HZnNRVlZ4UDZZWU5TQWgKa3I3YWJBMEwwRFVZNlJMRkU4YVdYRWVTbVZlNVlTSnhEWkJXdS9FWm40b3RjdzJMZ1gyaXVielhUa0JIY01EeApRcWxJQnkzamdRS0JnR3ZIUlFnQmlXd001bWlxZi9UNWF1MjB6b09hbTlUOXBiUjY1d1BjazY3SVBwNDlKU2t3Cmh4YnRQQldjWkJLQnVOWHQxOTRGQ1FRRmViUFVhSnEvUmpUdGZzVWU5S3FISjZoQWl6dFh3cERFbTFIK25ydFAKQmhlNzg1Z3dEUXBEUUp6QVdScmZjVjZ2Rk1aR3JXRmkyTHZnS2VHYTlMQUJLQlBjWTBUYnZRc3ZBb0dBSDN6MwpRY25nbldoY0l4WGtucVhhOWN3dnRaNVBETUk5N3pWLzgxWkFKS2xYUm5SaTl1eW4rdnVSd1FmZVdCU1NKajBtCjFvYzFLUzVSQmEyb0xZLzJIWlZCT0w1QSs5U012Tzl2Y3NJUllBTDNqR1VOM042VUZYWHdBOEFaMTRFeXB4OTAKR2ZvbnJIZHJPSEw4Tlc1NjF1RWdlLzI0WWZlbVZlb2tyVU45MklFQ2dZRUF0MktwelppUE5Rb09kLzEvZHV4NgpmQVRLZWFnaThudkM3ckVNVHZneCtTdjRRQXBnbXhhVWlMby9iZmRCdkg4UzBLa1QybXZvZjNhNmU2aE53djFVCjNyQllCcjRhYW1LalNCRDZTSndiT0RMOWc3ZEZ3cXVEUk43RkFwcFZIb3hYYmRWSnVXcm5wK2tzUHIrRDc2ZU8KVmI0WFhVUFAyZFlwbEJwSVdGZ1VKMW89Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
     "KEYPASSWORD": "",
     "MAXCONNECTIONSPERCLIENT": 32,
     "MAXHTTPHEADERSIZE": 32768,
@@ -16111,8 +16117,8 @@
     "REQUIREAUTH": 1,
     "REQUIRE_CLIENT_CERTIFICATE": false,
     "SAMESITE_ATTRIBUTE": 2,
-    "SELFSIGNEDROOTCA": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUQ3ekNDQXRlZ0F3SUJBZ0lKQUlBcFA2Mk1pSzNITUEwR0NTcUdTSWIzRFFFQkN3VUFNRWN4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWkJnTlZCQU1NRWtKQgpRa1ZYVGtJd01EQXdNVFZmY205dmREQWVGdzB5TmpBMk1qTXdOalF5TlRGYUZ3MHlPVEEyTWpNd01EUXlOVEZhCk1FY3hDekFKQmdOVkJBWVRBa1JGTVJzd0dRWURWUVFLREJKVWQybHVRMEZVSUVoTlNTQlRaWEoyWlhJeEd6QVoKQmdOVkJBTU1Fa0pCUWtWWFRrSXdNREF3TVRWZmNtOXZkRENDQVNJd0RRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUApBRENDQVFvQ2dnRUJBTEJFUzRRdEdYZUZPNFVyMkpka0pmVzBvb3h2QUdRWDNULzgva1IxbksrRDY3aXF0aThSCjhrRGFydW9MWFBiMHRQWE81dkxZYzNYd3d3U3U3WURoVUNjSGlhS2EyRHhocjJMbHkwbDZ1SGdSOVZaOFZ1a0gKS0VGT0didmcwMEhJbUVuRTlId1QzN1MrZUtJNzhvT0FUYXMrdE5ud2lPWDVwK28vRWdPRzd0eXg4cUlrb29pdAphY2pSUmNKOFRNNXZaZWNQc0pCekR2R1NYVlRTTTczeGxsTy9HMjRVaFFPTkF5VG55QWZpRjhKR29vSTVoTi9FCk5ZOGFGQ2FMeVM4WjY1ZWdjQ0lzZHRhMVB3ZUFqMmx6aUR4ODBsZDB4WnpZZVFLMjJqMWxYTE1KQ051OVU3dWsKalV2Y3V0Z0ZGL0VVSlZvV0hpaTBuY2NEWURxSkdlVzRGOEVDQXdFQUFhT0IzVENCMmpDQnB3WURWUjBSQklHZgpNSUdjZ2dsc2IyTmhiR2h2YzNTSEJIOEFBQUdIRUFBQUFBQUFBQUFBQUFBQUFBQUFBQUdDRFVKQlFrVlhUa0l3Ck1EQXdNVFdDR2tKQlFrVlhUa0l3TURBd01UVXVZbVZqYTJodlptWXVZMjl0aHdRS0hnTlVod1FLSGdhZGh3VEEKcUlBQmh3VEFxTndCaHhEK2dBQUFBQUFBQUNiemFkdFppaWZYaHhEK2dBQUFBQUFBQUN5Ty9uVnhpTDJaaHhEKwpnQUFBQUFBQUFKdXVsMjFBQVkvY01CMEdBMVVkRGdRV0JCUnlJZS9Vb1JDRHBWY1oxT1h1WnZjM1JIbXhsVEFQCkJnTlZIUk1CQWY4RUJUQURBUUgvTUEwR0NTcUdTSWIzRFFFQkN3VUFBNElCQVFDdW9jRUpYb3lsRWsvcm4wbkgKcW1obk4rYkV4RCtqTWt0NE1OZ2diTlZyTW5UbkFKN0ZpMXg1TTR2QWx6WlhrMzBuemkzZW1CYmYxWjZRL2FDUAorR09uUkU3eG9VNUpBTWh5YTNXbmQwTGE2QVc3c0QzTlo5akI4VGlJUVVoMnkrdjQ5b3l3OEd1aS9qUmY0b0YxClBrRzR0TE9sU0s3NE1zV1BuTzlWNXNHUWdHeHZtdFREeFZyNFpFZ1JlbE4zRzM4YlJ1THl3cFJJUjNyeENackoKczh1bERiMzl5TDRQTnJhTk1WMU1DNHYyNThCREc1c3BVTzl6TVlsbDZuY01idFU1eVY3RTVXTWt5ZDJmTFdBUgpqeTNkejVtSlNWd3FEQ3BWeUVNYkpmK3YwZENlbUpZMndSSy9DODRiZ01nVXIvVUtnZVVDTzJVN1hmSmxXeXRKCk15d2sKLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=",
-    "SELFSIGNEDROOTCAKEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2UUlCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktjd2dnU2pBZ0VBQW9JQkFRQ3dSRXVFTFJsM2hUdUYKSzlpWFpDWDF0S0tNYndCa0Y5MC8vUDVFZFp5dmcrdTRxcll2RWZKQTJxN3FDMXoyOUxUMXp1YnkySE4xOE1NRQpydTJBNFZBbkI0bWltdGc4WWE5aTVjdEplcmg0RWZWV2ZGYnBCeWhCVGhtNzROTkJ5SmhKeFBSOEU5KzB2bmlpCk8vS0RnRTJyUHJUWjhJamwrYWZxUHhJRGh1N2NzZktpSktLSXJXbkkwVVhDZkV6T2IyWG5EN0NRY3c3eGtsMVUKMGpPOThaWlR2eHR1RklVRGpRTWs1OGdINGhmQ1JxS0NPWVRmeERXUEdoUW1pOGt2R2V1WG9IQWlMSGJXdFQ4SApnSTlwYzRnOGZOSlhkTVdjMkhrQ3R0bzlaVnl6Q1FqYnZWTzdwSTFMM0xyWUJSZnhGQ1ZhRmg0b3RKM0hBMkE2CmlSbmx1QmZCQWdNQkFBRUNnZ0VBQ0JVSmxXVHYvdi8zNjdKSCt5RVhjSDI0MmxHWXBmNUdJZEg2NHE2MTRZSmUKQTVpb1E5NUJ5bUY4bGJTeHJZMG80d0I2ckhYcVRXVWR2QkE5U2FTTEpVNytLNXVJQUxURjh2WHdiVTBZT2tFdwppNmVsNElkNGZBNFZ0ZnlvRXlNY2dIMXNiR2dJNE9PKzZrbHZaRUkwelg1UmtwQ3A1a21kUG10bjZ3dDcxbGlxCjlCQWpkTms0MThLZW9FdEJ3TUduUGVzSWdwbzZvYlNTWEsxelQxdUUwcmZsbnRtNWZyZ3djV3I1cnJRVmZkK1cKd3BBYk9PTEVyQmJEbStwRXJGblNobGRjcHBCbWdPY0x1WkRXT3FZRjRBclo2UVR5TGdqSkNseUN1MVRGOFdETwp2M1FSdUVlektYR0VMSmNVNDlWcWNvQlRQOXVmTVRmK0gzVWNZaThRQlFLQmdRRGVnaDNWN2cxd3ovOGxyY2U4Ck8rVDA5VW5oQlRPQ0NCMWp4RHhBVzRpYVgyQWFPOWp1RXZCU2lJQlZraFRkOWhBMHB6QXlreDFsbHo3V2lOZEEKSmVaOGNZYTZaZkgvN1hwMFV2YXpKczdYVTA3QkJ3YTRDYlZ5aE0xR1lOa045VmNVZWszaFk0SzFwc0t5Zi92bgptcERDanpjZEY4QjNwby9UWms0QTVNUWttd0tCZ1FES3pGeGZUZnJsNC82bHdPTVRRVHZQU2FxdThsb2NOWm5GCms2c3FGL2VxRU1PQWFJNHlIdVhhL0FuUU1yRFhKbGFUMW9oY0xxcEI5MlN1R0kvRWlDM1NkODcvYnAxZHF5bmUKMSs0bDZOU0dJNlQvc01zbWM4b1VSOFRhS0drWnAyVnhLZWY2UjZlT0hOS3N3UTRXeWFwMi9XaXgwcHJIYUZaTQo1YXpYZDJxRTB3S0JnUUM4WVZMYk5QRGlLdWFzUXNXUWd2RGp4dXVtZTkzUTRBZnAyRkRlZCtCZU9oTkdBcGMxCmNJbFFoc3FJSitaTXlTK05OR0xrM3BLTDJSSFZWZ05QQndkdElqeGJnVVh5VkY5UkxwQTR1c2x4bWRGYU1SV3EKS0dZYkwzNFBjSjB6YVJ3eGRSNk1qTkF6OUp4dnZWVkxEeHd4N0VoUDlEVDUxK1Y2cCttd2JmMzFzd0tCZ0cwLwpoQytQU2E4WWtMRG9aU3VWUTh3YVNrbXVveDU1UFpwelA0MFFsa25XZUFzdnlCSjJGS3RRaFZUVVNmSE5aR3lGCjhMV0FLaFlaV1BKMHB0WmY2aGRzbFdXRFNHRVNlUjdrUWhYSUJOMHlUSXUxeU9xeEM5YTdCdS9qUHlNank0RVgKNnpFbjhycWJDbDhvTFJmWGtlNUIrMmw0SkF0eVNMTnFNeDlyNUVVakFvR0FKd3VXdDFOUFU2MC9KS3ZwTklZeAo4cDJ5UDd0WWZrcUJyWFJTNCtNbUJrOTZaTnM4WDZGcjFPOXQ0bG1GRmkwN1J5cm9RbmhNMlVoZ3diYStwRWlaCkNFRFlBWUxIUW5sTlhoRzhvdXoxSEZ3ZVJpRWczdzBPdDFTVFFWM3hjNitlNW9uOSsvejU3eDROc3dPeGlCY2MKTlpkelJTTno4Q0VHU0pZRm9BWmI4dm89Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+    "SELFSIGNEDROOTCA": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUVJakNDQXdxZ0F3SUJBZ0lKQUpsWWIwTVUzYkZ5TUEwR0NTcUdTSWIzRFFFQkN3VUFNRWN4Q3pBSkJnTlYKQkFZVEFrUkZNUnN3R1FZRFZRUUtEQkpVZDJsdVEwRlVJRWhOU1NCVFpYSjJaWEl4R3pBWkJnTlZCQU1NRWtKQgpRa1ZYVGtJd01EQXdNVFZmY205dmREQWVGdzB5TmpBMk1qTXdOalEwTXpGYUZ3MHlPVEEyTWpNd01EUTBNekZhCk1FY3hDekFKQmdOVkJBWVRBa1JGTVJzd0dRWURWUVFLREJKVWQybHVRMEZVSUVoTlNTQlRaWEoyWlhJeEd6QVoKQmdOVkJBTU1Fa0pCUWtWWFRrSXdNREF3TVRWZmNtOXZkRENDQVNJd0RRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUApBRENDQVFvQ2dnRUJBTTZ1aEtuekJTOWdUTmFIcnZHTUh3eTFRQTk4Z1dYNEJFajVZVUQ4WTNGL0s2dVY2TnRnClpKZjFGUW85L3I0aWo5WU81TlZHbUx0bXMyZ0pZLzNwcFN6enh5QTRsakpoYXl1czg2VG94ZXhmWFBtOWt0a2MKSnRWL1V2WFE5bit3SzI0UUNRZjNrQkdMelFVTW11V3NrUEpxMFdKYzI5TCtLSWplNXBVLytRN0Q0RkJIU29yYgpWU3ZBNHdYWmlDaHoyN0F2VUdHbUhRalF3bkZoWktrRE5veHBEaGJ1bmNIOWlsMkwvLzFhR3pwQTlGV0JKUGFLCmt3dWdjUDJLWS9yOHlmMm1ZZHpTU0lGWnY2L1o4YURiR2dQYUhWSFZBd3orVW5LYUY3OHJnTkJXYmM2cURPVWoKNWZnODI4YUt2cDNIUllNSXNRb1hLUnNVSFFrWk9WWlZIUk1DQXdFQUFhT0NBUTh3Z2dFTE1JR25CZ05WSFJFRQpnWjh3Z1p5Q0NXeHZZMkZzYUc5emRJY0Vmd0FBQVljUUFBQUFBQUFBQUFBQUFBQUFBQUFBQVlJTlFrRkNSVmRPClFqQXdNREF4TllJYVFrRkNSVmRPUWpBd01EQXhOUzVpWldOcmFHOW1aaTVqYjIySEJBb2VBMVNIQkFvZUJwMkgKQk1Db2dBR0hCTUNvM0FHSEVQNkFBQUFBQUFBQUp2TnAyMW1LSjllSEVQNkFBQUFBQUFBQUxJNytkWEdJdlptSApFUDZBQUFBQUFBQUFtNjZYYlVBQmo5d3dIUVlEVlIwT0JCWUVGS2R0YzFPUW1Qa0h2MUgxUTVwSWZLWExWNlZ2Ck1COEdBMVVkSXdRWU1CYUFGS2R0YzFPUW1Qa0h2MUgxUTVwSWZLWExWNlZ2TUE4R0ExVWRFd0VCL3dRRk1BTUIKQWY4d0RnWURWUjBQQVFIL0JBUURBZ0VHTUEwR0NTcUdTSWIzRFFFQkN3VUFBNElCQVFCVmJKamNNMVBqY2FOUQp4YnZ5eFZkbHo3b1ljNUlkYzhjZlpSdU5YbXJGdmtSUHRDVXhhZ3JhdkxvSUh4dVRrYk9IeGlXZXdvdnRsWHFlCklFdXNUQnpDUlB2UkNqMWlwNEJvK1dQZTNrcisyMWwyUUZoeDZ2OFkyRVRVN2xKbS9jcWdVUmpOTnVzdVErYmIKYXA5bnpjSWVLeE9iQ0JGM0JCY3RNRlVCcFJoTFRVc3pnc2xTTnNVZVN2bkNFb2k2STFRU2hkbGJTc0pQMFE3bQpEZGdjTk9XSDlNMEtzWjRuaEpJdEpXUTcxSVE3alMzTjRGOXMzTm95V3JnbThaWnJ3U3UrVkRrWCt0VER5cVp5CnNheTN2a2RsTDRnOVVIYWVsaVhqYXY4dS9Ia2U0YmdzeG1WVTdOL1F1cVYzSTVGbkUvakROVUdRVk5NaHhSdEQKOEgxR0cydlYKLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=",
+    "SELFSIGNEDROOTCAKEY": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JSUV2d0lCQURBTkJna3Foa2lHOXcwQkFRRUZBQVNDQktrd2dnU2xBZ0VBQW9JQkFRRE9yb1NwOHdVdllFelcKaDY3eGpCOE10VUFQZklGbCtBUkkrV0ZBL0dOeGZ5dXJsZWpiWUdTWDlSVUtQZjYrSW8vV0R1VFZScGk3WnJObwpDV1A5NmFVczg4Y2dPSll5WVdzcnJQT2s2TVhzWDF6NXZaTFpIQ2JWZjFMMTBQWi9zQ3R1RUFrSDk1QVJpODBGCkRKcmxySkR5YXRGaVhOdlMvaWlJM3VhVlAva093K0JRUjBxSzIxVXJ3T01GMllnb2M5dXdMMUJocGgwSTBNSngKWVdTcEF6YU1hUTRXN3AzQi9ZcGRpLy85V2hzNlFQUlZnU1QyaXBNTG9IRDlpbVA2L01uOXBtSGMwa2lCV2IrdgoyZkdnMnhvRDJoMVIxUU1NL2xKeW1oZS9LNERRVm0zT3FnemxJK1g0UE52R2lyNmR4MFdEQ0xFS0Z5a2JGQjBKCkdUbFdWUjBUQWdNQkFBRUNnZ0VBRHVoSmkxU0xBRExLK0FKTFhRTEZUbzVZTTRYQWM1RmpCYnh2QmxmdCtFYTYKNktKa2JFWlVteDFEU2p6VWZmUlNPWmRUYkFxdWczM1IzT1FvZ1N6MEMvejlWTmFnQnJ3K0ZhVmc0WGtrcFhydgpZdGdJbW41TVVzUGZRUG0wZmR0QUZxMHphWTZ5cG9GVjVWSldiZEIzbC9TYWE2VFUraS80em41OVZUQ0xEMFJ5ClI0Y2wzcDBGRGJzSzJyRmlXeGlDZnFVVytxTWV1WDUwV2xxclpNazJEU2VydDQ1YklQQWpZaG03Ump5dkpaRk4KL3JUU3ArQW5qcmFROGNhbEQrS2FsZzhtUG40TnhQd3M3cmJYV2dUVUYzNytqNlZJdFZqOVZEd28rN2xpemN5awo5TUx3M29YMjFxWWVWbXlWcWJDdEljWlRENjhWU0ljTW5acG5jNUJtMlFLQmdRRDRGRzhiSWdOQXVaV3JDbkJzCkh5WSs5UVZGTGJ0ckgyd0dmNTdiVmZXNUNEQW55M0daOWY3K1NrWTNwcHROMGNwdEcyb2g5NUNFZzNseXd5QUQKYzM2RGFVSXpCY2c4UjhCMkRDUUQ0Q1plQWJsMGVXZmZnSW0yS0o3THkvdUt3TmpOcDduQytFaXBOODFhQXNPZQpPR1N2eitBUURKbWlOcWVzNCtHdUloSjgzd0tCZ1FEVlI3eGhrbU54bkFibTNvZ3had0NEejM3ZnVzTWtDcFQvCkRpTU95L1BVSmRkNlp1Tkh2M2c0Y2FsM0d1ZDBGdTZzRFpVdGhvcTlvT1UxL2Nndml1eFo3cE8zWTUxWExSZHMKZCtqdzVzVENSZCtQVFlXbkhhcXRPbHVoVHI4dGdkaVJnZnRwTSt0YlExWFdWQnhCc0F5WDEza3JUb0JZU01JcApLaGNMNzk0eVRRS0JnUUMvZmlaMWJ6L0xpblc1WFltQ0xGazlaNnoxeFdOU1FTTUZzU1ZTY1h3SHBBWm44V1p6ClRhdlRaa25sVXptMlRDWlJLa1EyaS82R0MyYUg2NDZlbTF3ZzIvTTVwMUQxRnYyOUlZbjdZOTY1MmVMcHdYMG8KelBPQUpNTE8xVm9KdE9xbGRMNnpmU3U1VTFXMEVVWW1yNmtvL1BFYjhsMzFGUE5CUlhaREVCSHRTUUtCZ1FDaQpFNGloc1VnbXpzWWo3ZG9iaU1YSVpRZHFaNWZockxUN2VqZkVCOU44VldHQlgreTUybFEydUpGcXRLUk5BUnhRCjNXV1BHaDRXNnMwa2tYM3VPeWxQVWxFbzNPZDFsd3VrM3g3QzZ1dDlJdkk0Q1ZaVzMrR1RFTFVQU1ROWkZzS0kKR1BvQVFYZEtmRW9mdlAxWUlid0FLN3VsNEZzQ1BCQm9qZGJEdUgzblJRS0JnUURydWJSWmpKYTYrcExKdjN0ZQpvNXFSQ21QN0tRN2wzTWs5cWFxWjh2ZVgrc1RTbjh4TEc3VStadGtLWXVOSHBkOEdoMkYvUjU4bm1QOFJ6QzgyCmFJV084blhuUlhBVmVheDJicXZFa0xIekF2RXFsckJOOVYvNTdhbXlWdW45MkpQbDBXK0llMjZCcWFsTHRkYlQKWG1YSSs2bTJvODNIOXYyTy9jWGpMcjJHT0E9PQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
     "SESSIONSTORAGE": {},
     "SHOW_CONFIGURATION_HINTS": true,
     "SHOW_MAINTENANCE_MODE": true,
@@ -19056,6 +19062,125 @@
             },
             "USEMAPPING": true
         },
+        "TcHmiEventLogger.ClearLoggedEvents": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiEventLogger",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "ClearLoggedEvents",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true,
+                "writeValue": {
+                    "properties": {
+                        "targetName": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "targetName"
+                    ],
+                    "type": "object"
+                }
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiEventLogger.Config": {
+            "ACCESS": 0,
+            "DOMAIN": "TcHmiEventLogger",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "Config",
+            "OPTIONS": {},
+            "SCHEMA": {},
+            "USEMAPPING": true
+        },
+        "TcHmiEventLogger.Diagnostics": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiEventLogger",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "Diagnostics",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true,
+                "properties": {
+                    "TARGET_SYSTEMS": {
+                        "additionalProperties": {
+                            "properties": {
+                                "activeAlarmsCount": {
+                                    "propertyOrder": 10,
+                                    "type": "integer"
+                                },
+                                "cachedAlarmsCount": {
+                                    "propertyOrder": 8,
+                                    "type": "integer",
+                                    "visibility": "HideInEngineering"
+                                },
+                                "cachedInvalidAlarmsCount": {
+                                    "propertyOrder": 9,
+                                    "type": "integer",
+                                    "visibility": "HideInEngineering"
+                                },
+                                "cachedMessagesCount": {
+                                    "propertyOrder": 7,
+                                    "type": "integer",
+                                    "visibility": "HideInEngineering"
+                                },
+                                "connectError": {
+                                    "propertyOrder": 2,
+                                    "type": "string"
+                                },
+                                "connectionState": {
+                                    "propertyOrder": 1,
+                                    "type": "string"
+                                },
+                                "importedAlarmsCount": {
+                                    "propertyOrder": 5,
+                                    "type": "integer"
+                                },
+                                "importedEventsCount": {
+                                    "propertyOrder": 3,
+                                    "type": "integer"
+                                },
+                                "importedInvalidAlarmsCount": {
+                                    "propertyOrder": 6,
+                                    "type": "integer"
+                                },
+                                "importedMessagesCount": {
+                                    "propertyOrder": 4,
+                                    "type": "integer"
+                                }
+                            },
+                            "required": [
+                                "connectionState"
+                            ],
+                            "type": "object"
+                        },
+                        "configDescription": "DESC_TARGET_SYSTEM",
+                        "type": "object"
+                    }
+                },
+                "type": "object"
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiEventLogger.ListEnabledTargetSystems": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiEventLogger",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "ListEnabledTargetSystems",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true,
+                "items": {
+                    "type": "string"
+                },
+                "type": "array"
+            },
+            "USEMAPPING": true
+        },
         "TcHmiLua.Config": {
             "ACCESS": 0,
             "DOMAIN": "TcHmiLua",
@@ -19064,6 +19189,369 @@
             "MAPPING": "Config",
             "OPTIONS": {},
             "SCHEMA": {},
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.Config": {
+            "ACCESS": 0,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "Config",
+            "OPTIONS": {},
+            "SCHEMA": {},
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.DeleteDatabaseEntries": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "DeleteDatabaseEntries",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true,
+                "writeValue": {
+                    "properties": {
+                        "disableRecording": {
+                            "description": "Disables the recording of one or all historize symbols depending if 'symbolName' is set.",
+                            "type": "boolean"
+                        },
+                        "symbolName": {
+                            "description": "Delete database entries of symbol. If 'symbolName' is not set, all entries in the database will be deleted.",
+                            "type": "string"
+                        }
+                    },
+                    "type": "object"
+                }
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.Diagnostics": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "Diagnostics",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "additionalProperties": false,
+                "function": true,
+                "properties": {
+                    "databaseSize": {
+                        "propertyOrder": 1,
+                        "type": "number",
+                        "unit": "byte"
+                    },
+                    "estimatedDatabaseSize": {
+                        "propertyOrder": 5,
+                        "type": "number",
+                        "unit": "byte"
+                    },
+                    "estimatedDatabaseSizePerSymbol": {
+                        "additionalProperties": {
+                            "type": "number",
+                            "unit": "byte"
+                        },
+                        "type": "object"
+                    },
+                    "numEntries": {
+                        "configDescription": "descNumEntries",
+                        "propertyOrder": 2,
+                        "type": "integer"
+                    },
+                    "numEntriesLifetime": {
+                        "configDescription": "descNumEntries",
+                        "propertyOrder": 3,
+                        "type": "number"
+                    },
+                    "recordingTime": {
+                        "format": "timespan",
+                        "propertyOrder": 4,
+                        "type": "string"
+                    }
+                },
+                "type": "object"
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.GetTrendLineData": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "GetTrendLineData",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "anyOf": [
+                    {
+                        "function": true,
+                        "properties": {
+                            "axesData": {
+                                "description": "Array with sub-array for each symbol.",
+                                "items": {
+                                    "items": {
+                                        "properties": {
+                                            "error": {
+                                                "description": "Error code associated with the data point.",
+                                                "type": "number"
+                                            },
+                                            "flags": {
+                                                "description": "Recording state flags indicating when data recording started or stopped.",
+                                                "type": "string"
+                                            },
+                                            "x": {
+                                                "description": "Recording time of data point.",
+                                                "format": "date-time",
+                                                "type": "string"
+                                            },
+                                            "y": {
+                                                "description": "Historized value.",
+                                                "type": "number"
+                                            }
+                                        },
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                },
+                                "type": "array"
+                            }
+                        },
+                        "type": "object",
+                        "versions": [
+                            1.0
+                        ],
+                        "writeValue": {
+                            "properties": {
+                                "chartName": {
+                                    "description": "TrendLineChart name.",
+                                    "type": "string"
+                                },
+                                "displayWidth": {
+                                    "description": "Display width of the TrendLineChart in pixels.",
+                                    "maximum": 10240.0,
+                                    "minimum": 2.0,
+                                    "type": "number"
+                                },
+                                "xAxisEnd": {
+                                    "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                                },
+                                "xAxisStart": {
+                                    "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                                },
+                                "yAxes": {
+                                    "items": {
+                                        "additionalProperties": false,
+                                        "properties": {
+                                            "symbol": {
+                                                "description": "Symbol name.",
+                                                "type": "string"
+                                            }
+                                        },
+                                        "required": [
+                                            "symbol"
+                                        ],
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                }
+                            },
+                            "required": [
+                                "chartName",
+                                "yAxes",
+                                "xAxisStart",
+                                "displayWidth"
+                            ],
+                            "type": "object"
+                        }
+                    },
+                    {
+                        "function": true,
+                        "properties": {
+                            "analyticsData": {
+                                "description": "Array with analytics data for each symbol.",
+                                "items": {
+                                    "properties": {
+                                        "average": {
+                                            "description": "The average value of all data points in the requested time range.",
+                                            "type": "number"
+                                        },
+                                        "maximum": {
+                                            "description": "The maximum value of all data points in the requested time range.",
+                                            "type": "number"
+                                        },
+                                        "minimum": {
+                                            "description": "The minimum value of all data points in the requested time range.",
+                                            "type": "number"
+                                        }
+                                    },
+                                    "type": "object"
+                                },
+                                "type": "array"
+                            },
+                            "axesData": {
+                                "description": "Array with sub-array for each symbol.",
+                                "items": {
+                                    "items": {
+                                        "properties": {
+                                            "error": {
+                                                "description": "Error code associated with the data point.",
+                                                "type": "number"
+                                            },
+                                            "flags": {
+                                                "description": "Recording state flags indicating when data recording started or stopped.",
+                                                "type": "string"
+                                            },
+                                            "x": {
+                                                "description": "Recording time of data point.",
+                                                "format": "date-time",
+                                                "type": "string"
+                                            },
+                                            "y": {
+                                                "description": "Historized value.",
+                                                "type": "number"
+                                            }
+                                        },
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                },
+                                "type": "array"
+                            }
+                        },
+                        "type": "object",
+                        "versions": [
+                            2.0
+                        ],
+                        "writeValue": {
+                            "properties": {
+                                "analyticsType": {
+                                    "description": "Specifies which analytics calculations to perform on the retrieved data.",
+                                    "items": {
+                                        "enum": [
+                                            "minimum",
+                                            "maximum",
+                                            "average"
+                                        ],
+                                        "type": "string"
+                                    },
+                                    "type": "array"
+                                },
+                                "chartName": {
+                                    "description": "TrendLineChart name.",
+                                    "type": "string"
+                                },
+                                "displayWidth": {
+                                    "minimum": 2.0,
+                                    "type": "number"
+                                },
+                                "xAxisEnd": {
+                                    "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                                },
+                                "xAxisStart": {
+                                    "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                                },
+                                "yAxes": {
+                                    "items": {
+                                        "additionalProperties": false,
+                                        "properties": {
+                                            "symbol": {
+                                                "description": "Symbol name.",
+                                                "type": "string"
+                                            }
+                                        },
+                                        "required": [
+                                            "symbol"
+                                        ],
+                                        "type": "object"
+                                    },
+                                    "type": "array"
+                                }
+                            },
+                            "required": [
+                                "chartName",
+                                "yAxes",
+                                "xAxisStart",
+                                "displayWidth"
+                            ],
+                            "type": "object"
+                        }
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.GetTrendLineWindow": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "GetTrendLineWindow",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true,
+                "properties": {
+                    "xAxisEnd": {
+                        "description": "Timestamp from recording.",
+                        "format": "date-time",
+                        "type": "string"
+                    },
+                    "xAxisStart": {
+                        "description": "Timestamp from recording.",
+                        "format": "date-time",
+                        "type": "string"
+                    }
+                },
+                "type": "object",
+                "writeValue": {
+                    "properties": {
+                        "chartName": {
+                            "description": "TrendLineChart name.",
+                            "type": "string"
+                        },
+                        "xAxisEnd": {
+                            "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                        },
+                        "xAxisStart": {
+                            "$ref": "tchmi:server#/definitions/TcHmiSqliteHistorize-stringTypeArray"
+                        },
+                        "yAxes": {
+                            "description": "Start and end time for TrendLineChart.",
+                            "items": {
+                                "additionalProperties": false,
+                                "properties": {
+                                    "symbol": {
+                                        "description": "Symbol name.",
+                                        "type": "string"
+                                    }
+                                },
+                                "required": [
+                                    "symbol"
+                                ],
+                                "type": "object"
+                            },
+                            "type": "array"
+                        }
+                    },
+                    "required": [
+                        "chartName",
+                        "yAxes",
+                        "xAxisStart"
+                    ],
+                    "type": "object"
+                }
+            },
+            "USEMAPPING": true
+        },
+        "TcHmiSqliteHistorize.HistorizeData": {
+            "ACCESS": 3,
+            "DOMAIN": "TcHmiSqliteHistorize",
+            "DYNAMIC": false,
+            "HIDDEN": true,
+            "MAPPING": "HistorizeData",
+            "OPTIONS": {},
+            "SCHEMA": {
+                "function": true
+            },
             "USEMAPPING": true
         },
         "TcHmiSqliteLogger.Clear": {
@@ -19756,7 +20244,7 @@
     "SYMBOL_COMPLEXITY_LIMIT": 100,
     "TEMPDH": "",
     "THREADPOOLSIZE": 32,
-    "UPLOADTIMEOUT": "PT20S",
+    "UPLOADTIMEOUT": "PT1M",
     "USEINT64STRING": true,
     "USERGROUPS": {
         "__SystemAdministrators": {
@@ -19850,6 +20338,13 @@
                 "Logout": 3,
                 "SetLocale": 3,
                 "SubscribeEvents": 3,
+                "TcHmiEventLogger.Diagnostics": 3,
+                "TcHmiEventLogger.ListEnabledTargetSystems": 3,
+                "TcHmiSqliteHistorize.DeleteDatabaseEntries": 3,
+                "TcHmiSqliteHistorize.Diagnostics": 3,
+                "TcHmiSqliteHistorize.GetTrendLineData": 3,
+                "TcHmiSqliteHistorize.GetTrendLineWindow": 3,
+                "TcHmiSqliteHistorize.HistorizeData": 3,
                 "TcHmiSqliteLogger.Diagnostics": 3,
                 "TcHmiUserManagement.ChangePassword": 3,
                 "TcHmiUserManagement.Disable2FA": 3,
@@ -19904,10 +20399,10 @@
     "VIDEOSEGMENTSIZE": 1048576,
     "VIRTUALDIRECTORIES": {
         "/": "..\\..\\TwinCAT HMI Project\\",
-        "/Beckhoff.TwinCAT.HMI.BaseTemplate": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.BaseTemplate.14.4.1\\runtimes\\native1.12-tchmi",
+        "/Beckhoff.TwinCAT.HMI.BaseTemplate": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.BaseTemplate.14.4.4\\runtimes\\native1.12-tchmi",
         "/Beckhoff.TwinCAT.HMI.Controls": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Controls.14.6.20\\runtimes\\native1.12-tchmi",
         "/Beckhoff.TwinCAT.HMI.Framework": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Framework.14.4.42\\runtimes\\native1.12-tchmi",
-        "/Beckhoff.TwinCAT.HMI.Functions": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Functions.14.4.1\\runtimes\\native1.12-tchmi",
+        "/Beckhoff.TwinCAT.HMI.Functions": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.Functions.14.4.3\\runtimes\\native1.12-tchmi",
         "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary": "..\\..\\Packages\\Beckhoff.TwinCAT.HMI.PI.ProcessLibrary.14.13.5\\runtimes\\native1.12-tchmi",
         "/bin": "..\\..\\TwinCAT HMI Project\\bin\\"
     }
