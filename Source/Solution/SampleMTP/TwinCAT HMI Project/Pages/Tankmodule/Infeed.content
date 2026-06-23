@@ -320,7 +320,16 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.P_101IL" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LockView" data-tchmi-width="150" data-tchmi-height="150" data-tchmi-left="180" data-tchmi-top="330" data-tcmtp-guid="a6cc24b7-a801-4767-bf47-8d26929cdff5" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_101IL%/s%">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-interlocks-control" type="application/json">
+{
+  "attributes": {
+    "data-tchmi-datasymbol": "%s%ADS.Tankmodule.GVL_MTP.P_101IL%/s%"
+  },
+  "path": "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary/Faceplates/LockView8Faceplate_Interlocks.usercontrol"
+}
+</script>
+</div><div id="Tankmodule.Infeed.P_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LiquidPump" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="950" data-tchmi-top="540" data-tcmtp-guid="7197f313-6a6f-478d-97b5-74141cdfbafb" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_102%/s%">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -328,23 +337,16 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.P_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LiquidPump" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="950" data-tchmi-top="540" data-tcmtp-guid="7197f313-6a6f-478d-97b5-74141cdfbafb" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_102%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.P_102IL" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LockView" data-tchmi-width="150" data-tchmi-height="150" data-tchmi-left="900" data-tchmi-top="380" data-tcmtp-guid="8cde5602-5fa1-4f71-82d1-008cc8261352" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_102IL%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.PropellerAgitator" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PropellerAgitator" data-tchmi-width="90" data-tchmi-height="240" data-tchmi-left="600" data-tchmi-top="270" data-tcmtp-guid="00fa875a-d16a-403c-a81e-07b9e9279fa8" data-tchmi-zindex="0" data-tchmi-label-text="PropellerAgitator" data-tchmi-label-text-horizontal-alignment="Center">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-interlocks-control" type="application/json">
+{
+  "attributes": {
+    "data-tchmi-datasymbol": "%s%ADS.Tankmodule.GVL_MTP.P_102IL%/s%"
+  },
+  "path": "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary/Faceplates/LockView8Faceplate_Interlocks.usercontrol"
+}
+</script>
+</div><div id="Tankmodule.Infeed.PropellerAgitator" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PropellerAgitator" data-tchmi-width="90" data-tchmi-height="240" data-tchmi-left="600" data-tchmi-top="270" data-tcmtp-guid="00fa875a-d16a-403c-a81e-07b9e9279fa8" data-tchmi-zindex="0" data-tchmi-label-text="PropellerAgitator" data-tchmi-label-text-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {

@@ -16713,6 +16713,50 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.EH_101.FwdCtrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::EH_101::FwdCtrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Forward Control",
+                        "propertyOrder": 34
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.EH_101.RevCtrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::EH_101::RevCtrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Reverse Control",
+                        "propertyOrder": 35
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.FIC_101": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16723,6 +16767,50 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.FIC_101.PV": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::FIC_101::PV",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Process Value",
+                        "propertyOrder": 18
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.FIC_101.SP": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::FIC_101::SP",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Setpoint",
+                        "propertyOrder": 40
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.FT_101": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16730,6 +16818,28 @@
             "MAPPING": "Tankmodule::GVL_MTP::FT_101",
             "SCHEMA": {
                 "$ref": "tchmi:server#/definitions/ADS-Tankmodule.Tc3_MTP.FB_MTP_AnaView"
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.FT_101.V": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::FT_101::V",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Value",
+                        "propertyOrder": 4
+                    }
+                ]
             },
             "USEMAPPING": true
         },
@@ -16763,6 +16873,28 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.LT_101.V": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::LT_101::V",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Value",
+                        "propertyOrder": 4
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.M_101": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16770,6 +16902,50 @@
             "MAPPING": "Tankmodule::GVL_MTP::M_101",
             "SCHEMA": {
                 "$ref": "tchmi:server#/definitions/ADS-Tankmodule.Tc3_MTP.FB_MTP_BinDrv"
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.M_101.FwdCtrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::M_101::FwdCtrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Forward Control",
+                        "propertyOrder": 34
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.M_101.RevCtrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::M_101::RevCtrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Reverse Control",
+                        "propertyOrder": 35
+                    }
+                ]
             },
             "USEMAPPING": true
         },
@@ -16793,6 +16969,50 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.P_101.Rpm": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::P_101::Rpm",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "RPM Setpoint",
+                        "propertyOrder": 56
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.P_101.RpmFbk": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::P_101::RpmFbk",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "RPM Feedback Signal",
+                        "propertyOrder": 52
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.P_101IL": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16810,6 +17030,50 @@
             "MAPPING": "Tankmodule::GVL_MTP::P_102",
             "SCHEMA": {
                 "$ref": "tchmi:server#/definitions/ADS-Tankmodule.Tc3_MTP.FB_MTP_AnaDrv"
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.P_102.Rpm": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::P_102::Rpm",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "RPM Setpoint",
+                        "propertyOrder": 56
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.P_102.RpmFbk": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::P_102::RpmFbk",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "RPM Feedback Signal",
+                        "propertyOrder": 52
+                    }
+                ]
             },
             "USEMAPPING": true
         },
@@ -16833,6 +17097,28 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.TK_101.V": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::TK_101::V",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/REAL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Value",
+                        "propertyOrder": 4
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.XV_100": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16840,6 +17126,50 @@
             "MAPPING": "Tankmodule::GVL_MTP::XV_100",
             "SCHEMA": {
                 "$ref": "tchmi:server#/definitions/ADS-Tankmodule.Tc3_MTP.FB_MTP_BinVlv"
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_100.Ctrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_100::Ctrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Valve Control",
+                        "propertyOrder": 34
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_100.OpenFbk": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_100::OpenFbk",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Open Feedback Signal",
+                        "propertyOrder": 29
+                    }
+                ]
             },
             "USEMAPPING": true
         },
@@ -16853,6 +17183,50 @@
             },
             "USEMAPPING": true
         },
+        "ADS.Tankmodule.GVL_MTP.XV_101.Ctrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_101::Ctrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Valve Control",
+                        "propertyOrder": 34
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_101.OpenFbk": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_101::OpenFbk",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Open Feedback Signal",
+                        "propertyOrder": 29
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
         "ADS.Tankmodule.GVL_MTP.XV_102": {
             "ACCESS": 3,
             "DOMAIN": "ADS",
@@ -16860,6 +17234,50 @@
             "MAPPING": "Tankmodule::GVL_MTP::XV_102",
             "SCHEMA": {
                 "$ref": "tchmi:server#/definitions/ADS-Tankmodule.Tc3_MTP.FB_MTP_BinVlv"
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_102.Ctrl": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_102::Ctrl",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Valve Control",
+                        "propertyOrder": 34
+                    }
+                ]
+            },
+            "USEMAPPING": true
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_102.OpenFbk": {
+            "ACCESS": 3,
+            "DOMAIN": "ADS",
+            "DYNAMIC": true,
+            "MAPPING": "Tankmodule::GVL_MTP::XV_102::OpenFbk",
+            "SCHEMA": {
+                "allOf": [
+                    {
+                        "$ref": "tchmi:general#/definitions/BOOL"
+                    },
+                    {
+                        "attributes": {
+                            "OPC.UA.DA": "1",
+                            "OPC.UA.DA.Access": "1"
+                        },
+                        "comment": "Open Feedback Signal",
+                        "propertyOrder": 29
+                    }
+                ]
             },
             "USEMAPPING": true
         },

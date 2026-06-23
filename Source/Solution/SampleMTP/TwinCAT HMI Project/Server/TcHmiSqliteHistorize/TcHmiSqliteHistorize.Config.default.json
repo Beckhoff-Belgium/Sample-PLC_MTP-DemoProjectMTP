@@ -1,7 +1,122 @@
 {
     "commitInterval": "PT10S",
     "enableBackup": false,
-    "historizedSymbolList": {},
+    "historizedSymbolList": {
+        "ADS.Tankmodule.GVL_MTP.EH_101.FwdCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.EH_101.RevCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.FIC_101.PV": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.FIC_101.SP": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.FT_101.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.LT_101.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.M_101.FwdCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.M_101.RevCtrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.P_101.Rpm": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.P_101.RpmFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.P_102.Rpm": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.P_102.RpmFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.TK_101.V": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_100.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_100.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_101.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_101.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_102.Ctrl": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        },
+        "ADS.Tankmodule.GVL_MTP.XV_102.OpenFbk": {
+            "interval": "PT0.1S",
+            "maxEntries": 600,
+            "recordingEnabled": true,
+            "rowLimit": 100000
+        }
+    },
     "inMemory": false,
     "maxBackups": 1,
     "mode": 3,
