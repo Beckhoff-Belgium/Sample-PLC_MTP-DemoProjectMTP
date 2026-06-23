@@ -158,7 +158,7 @@
 
 <script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
   "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.NozzleSource" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="NozzleSource" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="35" data-tchmi-top="273" data-tcmtp-guid="b2ffd9ce-53b8-4e04-bcdd-d279bcd14fa0" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
+}</script></div><div id="Tankmodule.Infeed.NozzleSource" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="Input" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="35" data-tchmi-top="273" data-tcmtp-guid="b2ffd9ce-53b8-4e04-bcdd-d279bcd14fa0" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -166,7 +166,7 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.NozzleSink" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="NozzleSink" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="1120" data-tchmi-top="543" data-tcmtp-guid="92df71b4-4d57-4351-aa34-00cba3f1cbea" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
+]</script></div><div id="Tankmodule.Infeed.NozzleSink" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="Output" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="1120" data-tchmi-top="543" data-tcmtp-guid="92df71b4-4d57-4351-aa34-00cba3f1cbea" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -174,7 +174,7 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.EH_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ElectricalHeaterForVessel" data-tchmi-width="20" data-tchmi-height="80" data-tchmi-left="740" data-tchmi-top="370" data-tcmtp-guid="b0e90463-8bc1-453f-97c7-65667b9a71d9" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.EH_101%/s%">
+]</script></div><div id="Tankmodule.Infeed.EH_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ElectricalHeaterForVessel" data-tchmi-width="20" data-tchmi-height="80" data-tchmi-left="740" data-tchmi-top="370" data-tcmtp-guid="b0e90463-8bc1-453f-97c7-65667b9a71d9" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.EH_101%/s%" data-tchmi-label-text-horizontal-alignment="Right" data-tchmi-label-text-vertical-alignment="Center" data-tchmi-label-value-horizontal-alignment="Right" data-tchmi-label-value-vertical-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -182,7 +182,33 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.FIC_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PIDController" data-tchmi-width="90" data-tchmi-height="60" data-tchmi-left="330" data-tchmi-top="110" data-tcmtp-guid="9c6e3cf4-711e-43ff-9944-f2761c429cad" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FIC_101%/s%">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-label-text-padding" type="application/json">
+{
+  "left": 5,
+  "right": 0,
+  "top": 0,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+
+<script data-tchmi-target-attribute="data-tchmi-label-value-padding" type="application/json">
+{
+  "left": 5,
+  "right": 0,
+  "top": 30,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+</div><div id="Tankmodule.Infeed.FIC_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PIDController" data-tchmi-width="90" data-tchmi-height="60" data-tchmi-left="330" data-tchmi-top="110" data-tcmtp-guid="9c6e3cf4-711e-43ff-9944-f2761c429cad" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FIC_101%/s%" data-tchmi-label-text-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -220,7 +246,7 @@
   ],
   "Interactions": {},
   "Positions": {}
-}</script></div><div id="Tankmodule.Infeed.FT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="430" data-tchmi-top="240" data-tcmtp-guid="e7119afc-2778-498e-88ef-54db78e5138f" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FT_101%/s%">
+}</script></div><div id="Tankmodule.Infeed.FT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="430" data-tchmi-top="240" data-tcmtp-guid="e7119afc-2778-498e-88ef-54db78e5138f" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FT_101%/s%" data-tchmi-label-value-horizontal-alignment="Right" data-tchmi-label-value-vertical-alignment="Center" data-tchmi-label-text-horizontal-alignment="Right" data-tchmi-label-text-vertical-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -228,7 +254,20 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.HeatingAndMixing" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service" data-tchmi-width="150" data-tchmi-height="200" data-tchmi-left="240" data-tchmi-top="570" data-tcmtp-guid="36003562-e8c2-4730-b2f8-a96abe3428a1" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing%/s%">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-label-text-padding" type="application/json">
+{
+  "left": 5,
+  "right": 0,
+  "top": 0,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+</div><div id="Tankmodule.Infeed.HeatingAndMixing" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service" data-tchmi-width="150" data-tchmi-height="200" data-tchmi-left="240" data-tchmi-top="570" data-tcmtp-guid="36003562-e8c2-4730-b2f8-a96abe3428a1" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing%/s%">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -258,7 +297,7 @@
   ],
   "Interactions": {},
   "Positions": {}
-}</script></div><div id="Tankmodule.Infeed.InfeedTank" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralTank" data-tchmi-width="160" data-tchmi-height="240" data-tchmi-left="560" data-tchmi-top="280" data-tcmtp-guid="ead0e08e-20f4-4e1f-a752-f9c2269e96c4" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.TK_101%/s%">
+}</script></div><div id="Tankmodule.Infeed.InfeedTank" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralTank" data-tchmi-width="160" data-tchmi-height="240" data-tchmi-left="560" data-tchmi-top="280" data-tcmtp-guid="ead0e08e-20f4-4e1f-a752-f9c2269e96c4" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.TK_101%/s%" data-tchmi-label-text-horizontal-alignment="Right" data-tchmi-label-value-horizontal-alignment="Center" data-tchmi-label-value-vertical-alignment="Top">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -266,7 +305,20 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.LT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="800" data-tchmi-top="260" data-tcmtp-guid="5065fb47-d162-4e44-bedf-a167b0400fd5" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.LT_101%/s%">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-label-value-padding" type="application/json">
+{
+  "left": 50,
+  "right": 0,
+  "top": 25,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+</div><div id="Tankmodule.Infeed.LT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="800" data-tchmi-top="260" data-tcmtp-guid="5065fb47-d162-4e44-bedf-a167b0400fd5" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.LT_101%/s%" data-tchmi-label-value-horizontal-alignment="Right" data-tchmi-label-value-vertical-alignment="Center" data-tchmi-label-text-horizontal-alignment="Right" data-tchmi-label-text-vertical-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -274,7 +326,20 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.M_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ACMotor" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="620" data-tchmi-top="220" data-tcmtp-guid="1cbc925b-26fe-4b69-95c0-556d5b79f221" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.M_101%/s%">
+]</script>
+<script data-tchmi-target-attribute="data-tchmi-label-text-padding" type="application/json">
+{
+  "left": 5,
+  "right": 0,
+  "top": 0,
+  "bottom": 0,
+  "leftUnit": "px",
+  "rightUnit": "px",
+  "topUnit": "px",
+  "bottomUnit": "px"
+}
+</script>
+</div><div id="Tankmodule.Infeed.M_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ACMotor" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="620" data-tchmi-top="220" data-tcmtp-guid="1cbc925b-26fe-4b69-95c0-556d5b79f221" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.M_101%/s%">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -346,7 +411,7 @@
   "path": "/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary/Faceplates/LockView8Faceplate_Interlocks.usercontrol"
 }
 </script>
-</div><div id="Tankmodule.Infeed.PropellerAgitator" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PropellerAgitator" data-tchmi-width="90" data-tchmi-height="240" data-tchmi-left="600" data-tchmi-top="270" data-tcmtp-guid="00fa875a-d16a-403c-a81e-07b9e9279fa8" data-tchmi-zindex="0" data-tchmi-label-text="PropellerAgitator" data-tchmi-label-text-horizontal-alignment="Center">
+</div><div id="Tankmodule.Infeed.PropellerAgitator" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PropellerAgitator" data-tchmi-width="90" data-tchmi-height="240" data-tchmi-left="600" data-tchmi-top="270" data-tcmtp-guid="00fa875a-d16a-403c-a81e-07b9e9279fa8" data-tchmi-zindex="0" data-tchmi-label-text="PropellerAgitator" data-tchmi-label-text-horizontal-alignment="Center" data-tchmi-show-label-text="False" data-tchmi-show-label-value="False" data-tchmi-show-label-mode="False" data-tchmi-show-label-status="False">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -363,7 +428,7 @@
   "rightUnit": "px",
   "topUnit": "px",
   "bottomUnit": "px"
-}</script></div><div id="Tankmodule.Infeed.XV_100" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="110" data-tchmi-top="280" data-tcmtp-guid="5ffa9d47-2e50-4f9f-bbfb-fd8fc81e1538" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_100%/s%">
+}</script></div><div id="Tankmodule.Infeed.XV_100" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="110" data-tchmi-top="280" data-tcmtp-guid="5ffa9d47-2e50-4f9f-bbfb-fd8fc81e1538" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_100%/s%" data-tchmi-label-text-horizontal-alignment="Center" data-tchmi-label-mode-horizontal-alignment="Left" data-tchmi-label-value-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -371,7 +436,7 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.XV_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="330" data-tchmi-top="280" data-tcmtp-guid="3bbba493-629f-4ad6-bccc-6cb7a4c039bf" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_101%/s%">
+]</script></div><div id="Tankmodule.Infeed.XV_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="330" data-tchmi-top="280" data-tcmtp-guid="3bbba493-629f-4ad6-bccc-6cb7a4c039bf" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_101%/s%" data-tchmi-label-text-horizontal-alignment="Center" data-tchmi-label-mode-horizontal-alignment="Left" data-tchmi-label-value-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
@@ -379,7 +444,7 @@
     "angle": 0,
     "angleUnit": "deg"
   }
-]</script></div><div id="Tankmodule.Infeed.XV_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="810" data-tchmi-top="550" data-tcmtp-guid="d820ebb5-b8cb-41e2-b255-31796a46bf22" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_102%/s%">
+]</script></div><div id="Tankmodule.Infeed.XV_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="810" data-tchmi-top="550" data-tcmtp-guid="d820ebb5-b8cb-41e2-b255-31796a46bf22" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_102%/s%" data-tchmi-label-text-horizontal-alignment="Center" data-tchmi-label-mode-horizontal-alignment="Left" data-tchmi-label-value-horizontal-alignment="Center">
 
 <script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
   {
