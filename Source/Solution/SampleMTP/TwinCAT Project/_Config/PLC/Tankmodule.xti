@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<TcSmItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.24" ClassName="CNestedPlcProjDef">
+	<Project GUID="{F4061D38-78B1-4FA2-8623-F0B3DAD8527A}" Name="Tankmodule" PrjFilePath="..\..\Tankmodule\Tankmodule.plcproj" TmcFilePath="..\..\Tankmodule\Tankmodule.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" CopyTmcToTarget="true" SymbolicMapping="true">
+		<Instance File="Tankmodule Instance.xti"/>
+	</Project>
+</TcSmItem>
