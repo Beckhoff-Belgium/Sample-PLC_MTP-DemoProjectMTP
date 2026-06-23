@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="SimulateLevel" Id="{c8ae0d15-6d96-46d0-9486-365e27d058ed}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK SimulateLevel
+VAR_INPUT
+	FillingActive	: BOOL;	
+    EmptyingActive 	: BOOL;
+END_VAR
+VAR
+	Level				AT%Q* : REAL  := 45;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF FillingActive THEN 
+	Level	:= level +0.001;
+END_IF
+IF EmptyingActive THEN
+	Level	:= level - 0.0025;
+END_IF;
+
+
+IF level <0 THEN 
+	Level := 0;
+END_IF
+IF level >100 THEN 
+	Level := 100;
+END_IF]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

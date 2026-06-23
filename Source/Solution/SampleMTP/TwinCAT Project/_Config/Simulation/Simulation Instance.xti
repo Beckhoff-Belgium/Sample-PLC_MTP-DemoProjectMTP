@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<TcSmItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2012/07/TcSmProject" TcSmVersion="1.0" TcVersion="3.1.4026.24" ClassName="CTComPlcObjDef">
+	<Instance Id="#x08502040" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" XtvPath="Simulation\Simulation Instance.xtv" TmcPath="Simulation\Simulation.tmc">
+		<Name>__FILENAME__</Name>
+		<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
+		<Contexts>
+			<Context>
+				<Id>0</Id>
+				<Name>PlcTask</Name>
+				<ManualConfig>
+					<OTCID>#x02010040</OTCID>
+				</ManualConfig>
+				<Priority>21</Priority>
+				<CycleTime>10000000</CycleTime>
+			</Context>
+		</Contexts>
+		<JsonDynPous><![CDATA[null]]></JsonDynPous>
+		<TaskPouOids>
+			<TaskPouOid Prio="21" OTCID="#x08502041"/>
+		</TaskPouOids>
+	</Instance>
+	<Mappings>
+		<OwnerA>
+			<OwnerB Name="TIPC^Tankmodule^Tankmodule Instance">
+				<Link VarA="PlcTask Inputs^MAIN.FT_101_IO.FlowRateSP" VarB="PlcTask Outputs^IO_list.FIC_101_SP" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_101_IO.PumpIO.FwdCtrl" VarB="PlcTask Outputs^IO_list.P_101_IO.FwdCtrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_101_IO.PumpIO.RevCtrl" VarB="PlcTask Outputs^IO_list.P_101_IO.RevCtrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_101_IO.PumpIO.Rpm" VarB="PlcTask Outputs^IO_list.P_101_IO.Rpm" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_102_IO.PumpIO.FwdCtrl" VarB="PlcTask Outputs^IO_list.P_102_IO.FwdCtrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_102_IO.PumpIO.RevCtrl" VarB="PlcTask Outputs^IO_list.P_102_IO.RevCtrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.P_102_IO.PumpIO.Rpm" VarB="PlcTask Outputs^IO_list.P_102_IO.Rpm" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.XV_100_IO.ValveIO.Ctrl" VarB="PlcTask Outputs^IO_list.XV_100_IO.Ctrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.XV_101_IO.ValveIO.Ctrl" VarB="PlcTask Outputs^IO_list.XV_101_IO.Ctrl" AutoLink="true"/>
+				<Link VarA="PlcTask Inputs^MAIN.XV_102_IO.ValveIO.Ctrl" VarB="PlcTask Outputs^IO_list.XV_102_IO.Ctrl" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.FT_101_IO.FlowRate" VarB="PlcTask Inputs^IO_list.FT_101_IO" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.LT_101_IO.Level" VarB="PlcTask Inputs^IO_list.LT_101_IO" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_101_IO.PumpIO.FwdFbk" VarB="PlcTask Inputs^IO_list.P_101_IO.FwdFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_101_IO.PumpIO.RevFbk" VarB="PlcTask Inputs^IO_list.P_101_IO.RevFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_101_IO.PumpIO.RpmFbk" VarB="PlcTask Inputs^IO_list.P_101_IO.RpmFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_102_IO.PumpIO.FwdFbk" VarB="PlcTask Inputs^IO_list.P_102_IO.FwdFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_102_IO.PumpIO.RevFbk" VarB="PlcTask Inputs^IO_list.P_102_IO.RevFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.P_102_IO.PumpIO.RpmFbk" VarB="PlcTask Inputs^IO_list.P_102_IO.RpmFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_100_IO.ValveIO.CloseFbk" VarB="PlcTask Inputs^IO_list.XV_100_IO.CloseFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_100_IO.ValveIO.OpenFbk" VarB="PlcTask Inputs^IO_list.XV_100_IO.OpenFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_101_IO.ValveIO.CloseFbk" VarB="PlcTask Inputs^IO_list.XV_101_IO.CloseFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_101_IO.ValveIO.OpenFbk" VarB="PlcTask Inputs^IO_list.XV_101_IO.OpenFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_102_IO.ValveIO.CloseFbk" VarB="PlcTask Inputs^IO_list.XV_102_IO.CloseFbk" AutoLink="true"/>
+				<Link VarA="PlcTask Outputs^MAIN.XV_102_IO.ValveIO.OpenFbk" VarB="PlcTask Inputs^IO_list.XV_102_IO.OpenFbk" AutoLink="true"/>
+			</OwnerB>
+		</OwnerA>
+	</Mappings>
+</TcSmItem>

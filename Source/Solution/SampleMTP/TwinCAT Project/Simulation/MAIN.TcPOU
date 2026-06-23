@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{cb60938e-929a-4f88-946e-98b0a67c2473}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	
+
+    {attribute 'TcLinkTo' := '.FlowRateSP := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.FIC_101_SP;
+   								.FlowRate := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.FT_101_IO'}
+	FT_101_IO					: SimulateFlow;
+	
+    {attribute 'TcLinkTo' := '.ValveIO.OpenFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_101_IO.OpenFbk;
+    							.ValveIO.CloseFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_101_IO.CloseFbk;
+    							.ValveIO.Ctrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.XV_101_IO.Ctrl'}
+	XV_101_IO					: SimulateValve;
+    {attribute 'TcLinkTo' := '.ValveIO.OpenFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_100_IO.OpenFbk;
+    							.ValveIO.CloseFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_100_IO.CloseFbk;
+    							.ValveIO.Ctrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.XV_100_IO.Ctrl'}
+	XV_100_IO		: SimulateValve;
+    {attribute 'TcLinkTo' := '.ValveIO.OpenFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_102_IO.OpenFbk;
+    							.ValveIO.CloseFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.XV_102_IO.CloseFbk;
+    							.ValveIO.Ctrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.XV_102_IO.Ctrl'}
+	XV_102_IO				: SimulateValve;
+	
+    {attribute 'TcLinkTo' := '.PumpIO.RpmFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_101_IO.RpmFbk;
+    							.PumpIO.FwdFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_101_IO.FwdFbk;
+    							.PumpIO.RevFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_101_IO.RevFbk;
+    							.PumpIO.FwdCtrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_101_IO.FwdCtrl;
+    							.PumpIO.RevCtrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_101_IO.RevCtrl;
+    							.PumpIO.Rpm := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_101_IO.Rpm'}
+	P_101_IO					: SimulatePump;
+    {attribute 'TcLinkTo' := '.PumpIO.RpmFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_102_IO.RpmFbk;
+    							.PumpIO.FwdFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_102_IO.FwdFbk;
+    							.PumpIO.RevFbk := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.P_102_IO.RevFbk;
+    							.PumpIO.FwdCtrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_102_IO.FwdCtrl;
+    							.PumpIO.RevCtrl := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_102_IO.RevCtrl;
+    							.PumpIO.Rpm := TIPC^Tankmodule^Tankmodule Instance^PlcTask Outputs^IO_list.P_102_IO.Rpm'}
+	P_102_IO					: SimulatePump;
+	
+    {attribute 'TcLinkTo' := '.Level := TIPC^Tankmodule^Tankmodule Instance^PlcTask Inputs^IO_list.LT_101_IO'}
+	LT_101_IO					: SimulateLevel;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[FT_101_IO(Enable:= XV_100_IO.Open AND XV_101_IO.Open AND P_101_IO.Running);
+XV_101_IO();				
+XV_100_IO();	
+XV_102_IO();			
+P_101_IO();				
+P_102_IO();				
+LT_101_IO(	FillingActive	:=XV_100_IO.Open AND XV_101_IO.Open AND P_101_IO.Running,
+			EmptyingActive 	:= XV_102_IO.Open AND P_102_IO.Running);
+			
+			
+			
+			 	
+             	
+             	
+             
+             
+            		]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

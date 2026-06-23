@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>TwinCAT_HMI_Project</title>
-  <meta name="tchmi-buildtime" content="2026-06-23T08:45:03">
+  <meta name="tchmi-buildtime" content="2026-06-23T08:48:11">
 
   <!-- target-densitydpi=device-dpi -->
   <meta name="viewport" content="width=device-width"><script>
@@ -28,9 +28,9 @@
   },
   "Beckhoff.TwinCAT.HMI.EventLogger": {
     "version": "23.0.198",
-    "authors": "",
-    "title": "",
-    "description": ""
+    "authors": "Beckhoff",
+    "title": "EventLogger",
+    "description": "TwinCAT HMI is a development environment for web-based HMIs (Human Machine Interfaces). This package provides the extension for the TwinCAT HMI Server to support alarms and messages of the TwinCAT 3 EventLogger."
   },
   "Beckhoff.TwinCAT.HMI.Framework": {
     "version": "14.4.42",
@@ -52,21 +52,21 @@
   },
   "Beckhoff.TwinCAT.HMI.Server.Engineering": {
     "version": "23.0.198",
-    "authors": "",
-    "title": "",
-    "description": ""
+    "authors": "Beckhoff",
+    "title": "TcHmiSrv",
+    "description": "TwinCAT HMI is a development environment for web-based HMIs (Human Machine Interfaces). This package provides the TwinCAT HMI Server for the engineering."
   },
   "Beckhoff.TwinCAT.HMI.SqliteHistorize": {
     "version": "23.0.198",
-    "authors": "",
-    "title": "",
-    "description": ""
+    "authors": "Beckhoff",
+    "title": "SqliteHistorize",
+    "description": "TwinCAT HMI is a development environment for web-based HMIs (Human Machine Interfaces). This package provides an extension for the TwinCAT HMI Server to historize data with SQLite."
   },
   "Microsoft.TypeScript.MSBuild": {
     "version": "5.9.3",
-    "authors": "",
-    "title": "",
-    "description": ""
+    "authors": "Microsoft",
+    "title": "Microsoft.TypeScript.MSBuild",
+    "description": "The TypeScript MSBuild task, and matching compiler version."
   }
 };
 </script>
@@ -373,394 +373,235 @@
 <script src="/Beckhoff.TwinCAT.HMI.PI.ProcessLibrary/Scales/Scales.js" defer=""></script>
 </head>
 <body class="tchmi-body-designer">
-	<div id="Tankmodule.Infeed" data-tchmi-type="TcHmi.Controls.System.TcHmiContent" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-creator-partial-key="/Pages/Tankmodule/Infeed.content"><div id="Tankmodule.Infeed.Pipe" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="170 295 230 295" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="9daaad1f-5705-4315-8ffa-caba147709d0" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
+	<div id="Desktop" data-tchmi-type="TcHmi.Controls.System.TcHmiView" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-width-unit="%" data-tchmi-width="100" data-tchmi-height-unit="%" data-tchmi-height="100" data-tchmi-background-image-width-unit="%" data-tchmi-background-image-height-unit="%" data-tchmi-background-image-width="100" data-tchmi-background-image-height="100" data-tchmi-creator-partial-key="/Desktop.view">
+  
+<div id="Header_Top" data-tchmi-type="TcHmi.Controls.BaseTemplate.TcHmiHeader" data-tchmi-height="80" data-tchmi-left="0" data-tchmi-top="0" data-tchmi-right="0">
+<script data-tchmi-target-attribute="data-tchmi-class-names" type="application/json">[
+"divider",
+"divider-top"
+]
+</script><script data-tchmi-target-attribute="data-tchmi-header-items" type="application/json">[
+                {
+                    "itemType": "Image",
+                    "priority": "2",
+                    "itemAlign": "Left",
+                    "prefWidth": 288.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 95.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 128.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "image": "Images/Beckhoff_Logo.svg",
+                    "altText": "Beckhoff",
+                    "targetRegion": "%ctrl%Region_Center%/ctrl%",
+                    "targetContent": "Pages/Events.content"
+                },
+                {
+                    "itemType": "Text",
+                    "priority": "1",
+                    "itemAlign": "Left",
+                    "prefWidth": 288.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 95.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 128.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "text": "TwinCAT_HMI_Project"
+                },
+                {
+                    "itemType": "EventLine",
+                    "priority": "5",
+                    "itemAlign": "Right",
+                    "prefWidth": 800.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 48.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 288.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "messageFormat": [
+                        {
+                            "name": "timeRaised"
+                        },
+                        {
+                            "text": " | "
+                        },
+                        {
+                            "name": "domain"
+                        },
+                        {
+                            "text": " | "
+                        },
+                        {
+                            "name": "text"
+                        }
+                    ],
+                    "filter": [
+                        {
+                            "path": "domain",
+                            "comparator": "==",
+                            "value": "TcHmiEventLogger"
+                        },
+                        {
+                            "logic": "OR"
+                        },
+                        {
+                            "path": "domain",
+                            "comparator": "==",
+                            "value": "TcHmiAlarm"
+                        }
+                    ]
+                    ,
+                    "targetRegion": "%ctrl%Region_Center%/ctrl%",
+                    "targetContent": "Pages/Events.content"
+                
+                },
+                {
+                    "itemType": "AdsState",
+                    "priority": "3",
+                    "itemAlign": "Right",
+                    "prefWidth": 160.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 48.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 48.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "adsRuntime": "TcSysService",
+                    "iconWidth": 48,
+                    "iconWidthUnit": "px",
+                    "text": "TwinCAT",
+                    "textPosition": "Left",
+                    "serverInterval": 1000,
+                    "serverDomain": "ADS",
+                    "stateImages": {
+                        "Fallback": "%tr%TwinCAT_Fallback%/tr%",
+                        "Run": "%tr%TwinCAT_Run%/tr%",
+                        "Stop": "%tr%TwinCAT_Stop%/tr%",
+                        "Config": "%tr%TwinCAT_Config%/tr%",
+                        "Exception": "%tr%TwinCAT_Exception%/tr%"
+                    }
+                },
+                {
+                    "itemType": "AdsState",
+                    "priority": "3",
+                    "itemAlign": "Right",
+                    "prefWidth": 160.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 48.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 48.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "adsRuntime": "PLC1",
+                    "iconWidth": 48,
+                    "iconWidthUnit": "px",
+                    "text": "PLC",
+                    "textPosition": "Left",
+                    "serverInterval": 1000,
+                    "serverDomain": "ADS",
+                    "stateImages": {
+                        "Fallback": "%tr%PLC_Fallback%/tr%",
+                        "Run": "%tr%PLC_Run%/tr%",
+                        "Stop": "%tr%PLC_Stop%/tr%",
+                        "Config": "%tr%PLC_Config%/tr%",
+                        "Exception": "%tr%PLC_Exception%/tr%"
+                    }
+                },
+                {
+                    "itemType": "UserManagement",
+                    "priority": "3",
+                    "itemAlign": "Right",
+                    "prefWidth": 288.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 48.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 176.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "allowLogout": true,
+                    "allowSwitchUser": false
+                },
+                {
+                    "itemType": "Time",
+                    "priority": "4",
+                    "itemAlign": "Right",
+                    "prefWidth": 128.0,
+                    "prefWidthUnit": "px",
+                    "prefHeight": 48.0,
+                    "prefHeightUnit": "px",
+                    "minWidth": 96.0,
+                    "minWidthUnit": "px",
+                    "classList": [],
+                    "accessRights": [],
+                    "timeDisplayLayout": "TimeDateMultiLine"
+                }
+            ]</script></div><div id="Accordion_Navigation_Right" data-tchmi-type="TcHmi.Controls.BaseTemplate.TcHmiAccordionNavigation" data-tchmi-width="320" data-tchmi-top="%ctrl%Header_Top::Height%/ctrl%" data-tchmi-bottom="0" data-tchmi-right="0" data-tchmi-target-region="%ctrl%Region_Center%/ctrl%" data-tchmi-show-back-button="true" data-tchmi-auto-collapse="false">
 
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="218" data-tchmi-top="289" data-tcmtp-guid="9daaad1f-5705-4315-8ffa-caba147709d0_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
+<script data-tchmi-target-attribute="data-tchmi-class-names" type="application/json">[
+"divider",
+"divider-right"
+]
+</script><script data-tchmi-target-attribute="data-tchmi-navigation-items" type="application/json">[
   {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="280 295 330 295" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="66b57260-621c-401b-b317-f7a0ea227779" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_1_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="318" data-tchmi-top="289" data-tcmtp-guid="66b57260-621c-401b-b317-f7a0ea227779_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
+    "name": "%l%L_Tankmodule%/l%",
+    "id": "a2a31bd7-1185-40e3-a0c9-8c1800a7045b",
+    "subItems": [],
+    "icon": "%tr%TR_Icon_Module_normal%/tr%",
+    "iconActive": "%tr%TR_Icon_Module_active%/tr%",
+    "iconPressed": "%tr%TR_Icon_Module_pressed%/tr%",
+    "content": "Pages/Tankmodule/Infeed.content"
+  },
   {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_2" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="390 295 560 295" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="34c6bda7-4ab2-4208-a028-6fb612e7a55c" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_2_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="548" data-tchmi-top="289" data-tcmtp-guid="34c6bda7-4ab2-4208-a028-6fb612e7a55c_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
+    "content": "Pages/Events.content",
+    "icon": "%tr%TR_Icon_Events_normal%/tr%",
+    "iconActive": "%tr%TR_Icon_Events_active%/tr%",
+    "iconPressed": "%tr%TR_Icon_Events_pressed%/tr%",
+    "id": "Events",
+    "name": "%l%L_Events%/l%"
+  },
   {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
+    "content": "Pages/Settings.content",
+    "icon": "%tr%TR_Icon_Settings_normal%/tr%",
+    "iconActive": "%tr%TR_Icon_Settings_active%/tr%",
+    "iconPressed": "%tr%TR_Icon_Settings_pressed%/tr%",
+    "id": "Settings",
+    "name": "%l%L_Settings%/l%"
   }
-]</script></div><div id="Tankmodule.Infeed.Pipe_3" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="640 520 640 565 810 565" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="d61b49a7-f898-4ec9-b152-c0e7e45550d8" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
+]</script></div><div id="Region_Center" data-tchmi-type="TcHmi.Controls.System.TcHmiRegion" data-tchmi-left="0" data-tchmi-top="%ctrl%Header_Top::Height%/ctrl%" data-tchmi-scrolling="Yes" data-tchmi-bottom="0" data-tchmi-right="%ctrl%Accordion_Navigation_Right::Width%/ctrl%" data-tchmi-scale-mode="ScaleToFit">
 
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_3_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="798" data-tchmi-top="559" data-tcmtp-guid="d61b49a7-f898-4ec9-b152-c0e7e45550d8_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_4" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="870 565 950 565" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="7b4d1fc4-23e1-4a27-972a-82ec9b2f35be" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_4_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="938" data-tchmi-top="559" data-tcmtp-guid="7b4d1fc4-23e1-4a27-972a-82ec9b2f35be_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_5" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="1000 565 1150 565" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="3f85cc55-6798-4d69-8aa8-ee095457ff71" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_5_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="1138" data-tchmi-top="559" data-tcmtp-guid="3f85cc55-6798-4d69-8aa8-ee095457ff71_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_6" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="65 295 110 295" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="55a20c17-7efd-4b1d-9f35-1f5c49418d2a" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_6_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="98" data-tchmi-top="289" data-tcmtp-guid="55a20c17-7efd-4b1d-9f35-1f5c49418d2a_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 360.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_7" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="715 505 750 505 750 450" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="2333735a-3608-4565-836d-e51791cd9309" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_7_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="744" data-tchmi-top="450" data-tcmtp-guid="2333735a-3608-4565-836d-e51791cd9309_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 270.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Pipe_8" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="750 370 750 340 720 340" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="a9613be9-5014-4bfc-a02a-fe08019e9af2" data-tchmi-stroke-thickness="5" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.Pipe_8_Arrow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolygon" data-tchmi-points="12,4 12,8 0,12 0,0" data-tchmi-scale-mode="None" data-tchmi-width="12" data-tchmi-height="12" data-tchmi-left="720" data-tchmi-top="334" data-tcmtp-guid="a9613be9-5014-4bfc-a02a-fe08019e9af2_Arrow" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero">
-
-<script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script><script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(0, 0, 0, 0)"
-}</script><script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 180.0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.FunctionLine" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="255 270 255 140 330 140" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="198a834d-ab58-4dca-bf2a-18374968e123" data-tchmi-stroke-thickness="2" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero" data-tchmi-stroke-style="6,3">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.MeasurementLine" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="465 295 465 270" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="b14d17b3-fac4-4e5d-a1ee-57710026c3a4" data-tchmi-stroke-thickness="2" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero" data-tchmi-stroke-style="2,2">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.MeasurementLine_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="375 165 375 185 460 185 460 240" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="eeed3f9f-8bbd-4025-8653-b641dd61e41c" data-tchmi-stroke-thickness="2" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero" data-tchmi-stroke-style="2,2">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.MeasurementLine_2" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiPolyline" data-tchmi-points="720 305 835 305 835 290" data-tchmi-scale-mode="None" data-tchmi-width="1280" data-tchmi-height="800" data-tchmi-left="0" data-tchmi-top="0" data-tcmtp-guid="52af794f-dfdc-46de-874e-55bdfb1ede38" data-tchmi-stroke-thickness="2" data-tchmi-zindex="0" style="pointer-events: none" data-tchmi-fill-mode="NonZero" data-tchmi-stroke-style="2,2">
-
-<script data-tchmi-target-attribute="data-tchmi-stroke-color" type="application/json">{
-  "color": "rgba(107, 118, 127, 1)"
-}</script></div><div id="Tankmodule.Infeed.NozzleSource" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="NozzleSource" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="35" data-tchmi-top="273" data-tcmtp-guid="b2ffd9ce-53b8-4e04-bcdd-d279bcd14fa0" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.NozzleSink" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.DirectedTermination" data-tchmi-label-text="NozzleSink" data-tchmi-width="60" data-tchmi-height="45" data-tchmi-left="1120" data-tchmi-top="543" data-tcmtp-guid="92df71b4-4d57-4351-aa34-00cba3f1cbea" data-tchmi-zindex="0" data-tchmi-label-text-horizontal-alignment="Center">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.EH_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ElectricalHeaterForVessel" data-tchmi-width="20" data-tchmi-height="80" data-tchmi-left="740" data-tchmi-top="370" data-tcmtp-guid="b0e90463-8bc1-453f-97c7-65667b9a71d9" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.EH_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.FIC_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PIDController" data-tchmi-width="90" data-tchmi-height="60" data-tchmi-left="330" data-tchmi-top="110" data-tcmtp-guid="9c6e3cf4-711e-43ff-9944-f2761c429cad" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FIC_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Filling" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service" data-tchmi-width="150" data-tchmi-height="200" data-tchmi-left="90" data-tchmi-top="570" data-tcmtp-guid="58d9e8de-595e-4d02-81bd-da49bc3d2089" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.Filling%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script><script data-tchmi-target-attribute="data-tchmi-configuration" type="application/json">{
-  "Procedures": [
-    "%s%ADS.Tankmodule.GVL_MTP.Filling::Procedure_Filling|BindingMode=TwoWay%/s%"
-  ],
-  "ConfigurationParameters": [],
-  "ProcedureParameters": [
-    "%s%ADS.Tankmodule.GVL_MTP.Filling::Fill_level_Filling|BindingMode=TwoWay%/s%",
-    "%s%ADS.Tankmodule.GVL_MTP.Filling::Flow_setpoint_Filling|BindingMode=TwoWay%/s%"
-  ],
-  "ReportValues": [],
-  "ProcedureMapping": [
-    {
-      "ProcedureID": 1,
-      "ParametersIdx": [
-        0,
-        1
-      ],
-      "ReportValuesIdx": []
-    }
-  ],
-  "Interactions": {},
-  "Positions": {}
-}</script></div><div id="Tankmodule.Infeed.FT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="430" data-tchmi-top="240" data-tcmtp-guid="e7119afc-2778-498e-88ef-54db78e5138f" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.FT_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.HeatingAndMixing" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service" data-tchmi-width="150" data-tchmi-height="200" data-tchmi-left="240" data-tchmi-top="570" data-tcmtp-guid="36003562-e8c2-4730-b2f8-a96abe3428a1" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script><script data-tchmi-target-attribute="data-tchmi-configuration" type="application/json">{
-  "Procedures": [
-    "%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing::Procedure_HeatingAndMixing|BindingMode=TwoWay%/s%"
-  ],
-  "ConfigurationParameters": [],
-  "ProcedureParameters": [
-    "%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing::IdleTime_HeatingAndMixing|BindingMode=TwoWay%/s%",
-    "%s%ADS.Tankmodule.GVL_MTP.HeatingAndMixing::MixingTime_HeatingAndMixing|BindingMode=TwoWay%/s%"
-  ],
-  "ReportValues": [],
-  "ProcedureMapping": [
-    {
-      "ProcedureID": 1,
-      "ParametersIdx": [
-        0,
-        1
-      ],
-      "ReportValuesIdx": []
-    }
-  ],
-  "Interactions": {},
-  "Positions": {}
-}</script></div><div id="Tankmodule.Infeed.InfeedTank" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralTank" data-tchmi-width="160" data-tchmi-height="240" data-tchmi-left="560" data-tchmi-top="280" data-tcmtp-guid="ead0e08e-20f4-4e1f-a752-f9c2269e96c4" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.TK_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.LT_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ValueView" data-tchmi-width="70" data-tchmi-height="30" data-tchmi-left="800" data-tchmi-top="260" data-tcmtp-guid="5065fb47-d162-4e44-bedf-a167b0400fd5" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.LT_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.M_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.ACMotor" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="620" data-tchmi-top="220" data-tcmtp-guid="1cbc925b-26fe-4b69-95c0-556d5b79f221" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.M_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.Outfeed" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.Service" data-tchmi-width="150" data-tchmi-height="200" data-tchmi-left="390" data-tchmi-top="570" data-tcmtp-guid="f0eb9224-cd86-4bf6-8301-ee1a8ed8842b" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.Outfeed%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script><script data-tchmi-target-attribute="data-tchmi-configuration" type="application/json">{
-  "Procedures": [
-    "%s%ADS.Tankmodule.GVL_MTP.Outfeed::Procedure_Outfeed|BindingMode=TwoWay%/s%"
-  ],
-  "ConfigurationParameters": [],
-  "ProcedureParameters": [
-    "%s%ADS.Tankmodule.GVL_MTP.Outfeed::StartLevel_Emptying|BindingMode=TwoWay%/s%",
-    "%s%ADS.Tankmodule.GVL_MTP.Outfeed::StopLevel_Outfeed|BindingMode=TwoWay%/s%"
-  ],
-  "ReportValues": [],
-  "ProcedureMapping": [
-    {
-      "ProcedureID": 1,
-      "ParametersIdx": [
-        0,
-        1
-      ],
-      "ReportValuesIdx": []
-    }
-  ],
-  "Interactions": {},
-  "Positions": {}
-}</script></div><div id="Tankmodule.Infeed.P_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LiquidPump" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="230" data-tchmi-top="270" data-tcmtp-guid="3b35af09-2294-45cc-bb86-79835888d915" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.P_101IL" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LockView" data-tchmi-width="150" data-tchmi-height="150" data-tchmi-left="180" data-tchmi-top="330" data-tcmtp-guid="a6cc24b7-a801-4767-bf47-8d26929cdff5" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_101IL%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.P_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LiquidPump" data-tchmi-width="50" data-tchmi-height="50" data-tchmi-left="950" data-tchmi-top="540" data-tcmtp-guid="7197f313-6a6f-478d-97b5-74141cdfbafb" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_102%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.P_102IL" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.LockView" data-tchmi-width="150" data-tchmi-height="150" data-tchmi-left="900" data-tchmi-top="380" data-tcmtp-guid="8cde5602-5fa1-4f71-82d1-008cc8261352" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.P_102IL%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.PropellerAgitator" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.PropellerAgitator" data-tchmi-width="90" data-tchmi-height="240" data-tchmi-left="600" data-tchmi-top="270" data-tcmtp-guid="00fa875a-d16a-403c-a81e-07b9e9279fa8" data-tchmi-zindex="0" data-tchmi-label-text="PropellerAgitator" data-tchmi-label-text-horizontal-alignment="Center">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script><script data-tchmi-target-attribute="data-tchmi-label-text-padding" type="application/json">{
-  "left": 0,
-  "right": 0,
-  "top": 0,
-  "bottom": 0,
-  "leftUnit": "px",
-  "rightUnit": "px",
-  "topUnit": "px",
-  "bottomUnit": "px"
-}</script></div><div id="Tankmodule.Infeed.XV_100" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="110" data-tchmi-top="280" data-tcmtp-guid="5ffa9d47-2e50-4f9f-bbfb-fd8fc81e1538" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_100%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.XV_101" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="330" data-tchmi-top="280" data-tcmtp-guid="3bbba493-629f-4ad6-bccc-6cb7a4c039bf" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_101%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div><div id="Tankmodule.Infeed.XV_102" data-tchmi-type="TcHmi.Controls.Beckhoff.PI.ProcessLibrary.GeneralValve" data-tchmi-width="60" data-tchmi-height="30" data-tchmi-left="810" data-tchmi-top="550" data-tcmtp-guid="d820ebb5-b8cb-41e2-b255-31796a46bf22" data-tchmi-zindex="0" data-tchmi-data-symbol="%s%ADS.Tankmodule.GVL_MTP.XV_102%/s%">
-
-<script data-tchmi-target-attribute="data-tchmi-transform" type="application/json">[
-  {
-    "transformType": "Rotate",
-    "angle": 0,
-    "angleUnit": "deg"
-  }
-]</script></div></div>
-
+<script data-tchmi-target-attribute="data-tchmi-class-names" type="application/json"></script></div><script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">[ 
+                {   
+                    "event": "%ctx%owner::RenderedWidth%/ctx%", 
+                    "actions": [ 
+                        {  
+                            "objectType": "Function",
+                            "active": true,  
+                            "fn":  "TcHmiResponsiveBehaviour", 
+                            "fnParams": [ 
+                                {  
+                                    "objectType": "Symbol",  
+                                    "valueType":  "tchmi:general#/definitions/String",  
+                                    "symbolExpression":  "%i%MediaQueryList%/i%" 
+                                }, 
+                                {  
+                                    "objectType": "Symbol", 
+                                    "valueType": "tchmi:general#/definitions/String", 
+                                    "symbolExpression": "%i%AffectedControls%/i%" 
+                                }
+                            ], 
+                            "asyncWait": true 
+                        } 
+                    ] 
+                } 
+            ]</script></div>
 </body>
 </html>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="Sinewave" Id="{58fca5be-c5bc-40e5-8444-59346ccf6382}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK Sinewave
+VAR_INPUT
+	
+	_amplitude				: REAL;
+	_offset					: REAL;
+END_VAR
+VAR_OUTPUT
+	value					: REAL;
+	
+END_VAR
+VAR
+	_timevalue				: REAL;
+	
+	nTaskIdx				: DINT;
+	nCycleTime				: UDINT;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[nTaskIdx := GETCURTASKINDEXEX();
+IF nTaskIdx > 0 THEN
+    nCycleTime := _TaskInfo[nTaskIdx].CycleTime;
+END_IF
+
+_timevalue		:= _timevalue + TO_REAL(nCycleTime)/10000000;
+
+value		:= _Amplitude	* SIN( 2*pi*_timevalue) + _offset;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

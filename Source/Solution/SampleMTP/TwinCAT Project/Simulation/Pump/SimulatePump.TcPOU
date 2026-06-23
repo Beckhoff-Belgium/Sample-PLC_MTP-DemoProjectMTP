@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="SimulatePump" Id="{f5d0c07a-2768-49c3-8a16-5dbc6b27c673}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK SimulatePump
+VAR_OUTPUT
+	Running			: BOOL;
+END_VAR
+VAR
+	PumpIO			: PumpIO;
+	Sinewave				: Sinewave;
+	tonFWDDelay	: ton;
+	tonRevDelay	: ton;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[Sinewave(_offset		:= PumpIO.Rpm,
+		_amplitude	:= PumpIO.Rpm/50);
+		
+		
+	tonFWDDelay(in:= PumpIO.FwdCtrl,pt:=T#3S);
+	tonRevDelay(in:= PumpIO.revCtrl,pt:=T#3S);
+		
+IF tonFWDDelay.q THEN
+	PumpIO.RpmFbk		:= Sinewave.value;
+	PumpIO.FwdFbk		:= TRUE;
+ELSIF tonRevDelay.q	THEN
+	PumpIO.RpmFbk		:= - Sinewave.value;
+	PumpIO.RevFbk		:= TRUE;
+ELSE	
+	PumpIO.RevFbk		:= FALSE;
+	PumpIO.FwdFbk		:= FALSE;
+	PumpIO.RpmFbk		:= 0;
+END_IF
+
+running := tonFWDDelay.q OR tonRevDelay.q;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
