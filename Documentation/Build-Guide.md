@@ -178,7 +178,17 @@ Final cleanup pass on `FB_MTP_Procedure_Filling.TcPOU` (–20 / +12 lines): remo
 
 ---
 
-## After Step 12
+## Step 13 – Update the HMI layout
+
+**Commit:** `3dcd7d8` *updat hmi layout*
+
+Rework the `Pages/Tankmodule/Infeed.content` page after the procedures were validated in simulation: reposition faceplates, adjust sizing and grouping, and align the equipment overview with the actual process flow exercised in Step 12.
+
+**Why:** the initial generated layout (Step 5) and the interlock-aware faceplates (Step 7) were laid out before the procedures were running end-to-end. Once the Filling → HeatingAndMixing → Outfeed cycle is exercised against the Simulation PLC, the operator-facing arrangement can be tuned to match the real interaction order — placing the most-used controls together and giving status indications the visual weight they deserve.
+
+---
+
+## After Step 13
 
 At this point the project runs end-to-end against the Simulation PLC:
 

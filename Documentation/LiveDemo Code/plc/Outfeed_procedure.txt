@@ -1,0 +1,30 @@
+===============================================
+outfeed
+===============================================
+//-----------------------------------------------
+// Completing
+//-----------------------------------------------
+Completing := TRUE;
+
+//-----------------------------------------------
+// Execute
+//-----------------------------------------------
+
+
+IF LT_101.V > Outfeed.StartLevel_Emptying.vout THEN
+	XV_102.Open();
+	P_102.Forward(50);
+ELSIF LT_101.V < Outfeed.StopLevel_Outfeed.vout	THEN
+	XV_102.close();
+	P_102.stop();
+END_IF
+
+//-----------------------------------------------
+// starting
+//-----------------------------------------------
+
+SetProcParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
+Outfeed.SetConfigParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
+
+// Ensure RequiredEquipment (including PIDCtrl) is Automatic / Internal
+Starting := SetReqEqAutomatic() AND SetReqEqInternal();

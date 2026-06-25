@@ -1,0 +1,136 @@
+(* Link inputs and outputs as needed.
+ * Future code generation will not change existing code.
+ * Code for new function blocks will be appended at the end. *)
+
+{region P_101}
+	// Infeed Pump
+	P_101(		
+		RpmFbk 			:= IO_list.P_101_IO.RpmFbk,
+		FwdFbk 			:= IO_list.P_101_IO.FwdFbk,
+		RevFbk 			:= IO_list.P_101_IO.RevFbk,
+		FwdCtrl 		=> IO_list.P_101_IO.FwdCtrl,
+		RevCtrl			=> IO_list.P_101_IO.RevCtrl,
+		Rpm				=> IO_list.P_101_IO.Rpm,
+		Interlock 		:= NOT P_101IL.Out
+	);
+{endregion}
+
+{region P_102}
+	// Outfeed Pump
+	P_102(			
+		RpmFbk 			:= IO_list.P_102_IO.RpmFbk,
+		FwdFbk 			:= IO_list.P_102_IO.FwdFbk,
+		RevFbk 			:= IO_list.P_102_IO.RevFbk,
+		FwdCtrl 		=> IO_list.P_102_IO.FwdCtrl,
+		RevCtrl			=> IO_list.P_102_IO.RevCtrl,
+		Rpm				=> IO_list.P_102_IO.Rpm,
+		Interlock 		:= NOT P_102IL.Out
+	);
+{endregion}
+
+{region LT_101}
+	// Tank Level
+	LT_101(
+		V := IO_list.LT_101_IO, 
+	);
+{endregion}
+
+{region TK_101}
+	// Infeed tank
+	TK_101(
+		V := LT_101.V,
+	);
+{endregion}
+
+{region FT_101}
+	// Infeed flow transmitter
+	FT_101(
+		V := IO_list.FT_101_IO
+	);
+{endregion}
+
+{region EH_101}
+	// Tank heater
+	EH_101(
+		FwdFbk := EH_101.FwdCtrl,
+		RevFbk := EH_101.RevCtrl
+	);
+{endregion}
+
+{region M_101}
+	// Mixing agrigator
+	M_101(
+		FwdFbk := M_101.FwdCtrl,
+		RevFbk := M_101.RevCtrl
+	);
+{endregion}
+
+{region XV_100}
+	// Infeed Connection valve
+	XV_100(	
+		OpenFbk	 	:= IO_list.XV_100_IO.OpenFbk,
+		CloseFbk 	:= IO_list.XV_100_IO.CloseFbk,
+		Ctrl		=> IO_list.XV_100_IO.Ctrl
+	);
+{endregion}
+
+
+{region XV_102}
+	// OutfeedValve
+	XV_102(
+		OpenFbk	 	:= IO_list.XV_102_IO.OpenFbk,
+		CloseFbk 	:= IO_list.XV_102_IO.CloseFbk,
+		Ctrl		=> IO_list.XV_102_IO.Ctrl
+	);
+{endregion}
+
+{region P_101IL}
+	// Interlocks P_101
+	P_101IL(
+		In1 := NOT XV_100.bOpenFbk,
+		In2 := NOT XV_101.bOpenFbk,
+		In3 := ,
+		In4 := ,
+		In5 := ,
+		In6 := ,
+		In7 := ,
+		In8 := 
+		);
+{endregion}
+
+
+{region P_102IL}
+	// Interlocks P_102
+	P_102IL(
+		In1 := NOT XV_102.bOpenFbk,
+		In2 := ,
+		In3 := ,
+		In4 := ,
+		In5 := ,
+		In6 := ,
+		In7 := ,
+		In8 := 
+		);
+{endregion}
+
+
+{region XV_101}
+	// Infeed Valve
+	XV_101(
+		OpenFbk	 	:= IO_list.XV_101_IO.OpenFbk,
+		CloseFbk 	:= IO_list.XV_101_IO.CloseFbk,
+		Ctrl		=> IO_list.XV_101_IO.Ctrl
+	);
+{endregion}
+
+{region FIC_101}
+	// PID Controller FT_101
+	FIC_101(
+		PV := FT_101.V,
+		MV => P_101.RpmInt
+	);
+{endregion}
+
+
+// simulation requerd
+	IO_list.FIC_101_SP	:= FIC_101.SP;

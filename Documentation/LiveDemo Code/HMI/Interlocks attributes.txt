@@ -1,0 +1,5 @@
+Interlocks attributes:
+
+
+{    "data-tchmi-datasymbol": "%s%ADS.Tankmodule.GVL_MTP.P_101IL%/s%"  }
+{    "data-tchmi-datasymbol": "%s%ADS.Tankmodule.GVL_MTP.P_102IL%/s%"  }

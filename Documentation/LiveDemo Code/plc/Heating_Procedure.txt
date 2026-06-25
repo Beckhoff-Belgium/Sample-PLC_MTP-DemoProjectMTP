@@ -1,0 +1,68 @@
+===============================================
+Heating
+===============================================
+
+VAR
+	state				: INT;
+END_VAR
+
+
+//-----------------------------------------------
+// Completing
+//-----------------------------------------------
+EH_101.stop();
+M_101.Stop();
+
+Completing := TRUE;
+
+
+//-----------------------------------------------
+// Execute
+//-----------------------------------------------
+
+VAR
+	DelayOn		: ton;
+	Delayoff	: ton;
+END_VAR
+
+EH_101.Forward();
+
+CASE state OF
+
+	0:
+		DelayOn(IN := TRUE, PT := TO_TIME(HeatingAndMixing.MixingTime_HeatingAndMixing.VOut*1000));
+			M_101.Forward();
+		IF DelayOn.Q THEN
+			(* Off time elapsed -> go to ON phase *)
+			DelayOn(IN := FALSE);   (* reset timer *)
+			state := 1;
+		END_IF
+
+	1: (* ON phase *)
+		M_101.Stop();
+
+		(* Run the timer for OnTime *)
+		DelayOff(IN := TRUE, PT := TO_TIME(HeatingAndMixing.IdleTime_HeatingAndMixing.VOut*1000));
+
+		IF DelayOff.Q THEN
+			(* On time elapsed -> go to OFF phase *)
+			DelayOff(IN := FALSE);   (* reset timer *)
+			state := 0;
+		END_IF
+
+	ELSE
+		(* Failsafe: go back to OFF state *)
+		state := 0;
+END_CASE
+//-----------------------------------------------
+// starting
+//-----------------------------------------------
+
+
+SetProcParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
+HeatingAndMixing.SetConfigParamApplyEn(ApplyEn := TRUE, SyncOnly := TRUE);
+state:=0;
+
+
+// Ensure RequiredEquipment (including PIDCtrl) is Automatic / Internal
+Starting := SetReqEqAutomatic() AND SetReqEqInternal();

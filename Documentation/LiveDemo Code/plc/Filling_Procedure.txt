@@ -1,0 +1,54 @@
+===============================================
+FILLING
+===============================================
+//-----------------------------------------------
+// Completing
+//-----------------------------------------------
+IF HeatingAndMixing.StateCur = E_MTP_State.Execute THEN
+HeatingAndMixing.CommandInt	:= E_MTP_Command.Complete;
+ELSIF HeatingAndMixing.StateCur = E_MTP_State.Completed THEN
+	HeatingAndMixing.CommandInt := E_MTP_Command.Reset;
+END_IF
+
+
+
+
+
+Completing := 	XV_100.Close() AND
+				P_101.Stop() AND
+				XV_101.Close() AND 
+				 HeatingAndMixing.StateCur = E_MTP_State.Idle;
+
+
+//-----------------------------------------------
+// Execute
+//-----------------------------------------------
+
+
+FIC_101.SPInt := Filling.Flow_setpoint_Filling.VOut;
+XV_100.Open();
+xv_101.Open();
+P_101.Forward(FIC_101.MV);
+//heatingAndMixing.SetReqEqAutomatic();
+
+execute := LT_101.V >= Filling.Fill_level_Filling.VOut;
+
+//-----------------------------------------------
+// starting
+//-----------------------------------------------
+
+// Disable Apply-mechanism of synced ProcedureParameters and all synced ConfigurationParameters
+SetProcParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
+Filling.SetConfigParamApplyEn(ApplyEn := FALSE, SyncOnly := TRUE);
+
+HeatingAndMixing.ProcedureInt := E_MTP_P_HeatingAndMixing.Procedure_HeatingAndMixing;
+
+xv_100.Open();
+
+HeatingAndMixing.SetAutomaticInternal();
+HeatingAndMixing.ProcedureInt:= E_MTP_P_HeatingAndMixing.Procedure_HeatingAndMixing;
+HeatingAndMixing.CommandInt	:= E_MTP_Command.Start;
+
+
+// Ensure RequiredEquipment (including PIDCtrl) is Automatic / Internal
+Starting := SetReqEqAutomatic() AND SetReqEqInternal();
